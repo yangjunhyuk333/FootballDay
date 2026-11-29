@@ -1,5 +1,5 @@
 window.FOOTBALLDAY_DATA = {
-  "generatedAt": "2026-11-29T06:35:34.038Z",
+  "generatedAt": "2026-11-29T20:11:09.952Z",
   "windowDays": 7,
   "articles": [
     {
@@ -99,12 +99,26 @@ window.FOOTBALLDAY_DATA = {
       "pinned": true
     },
     {
-      "id": "c974271e572b55",
-      "title": "Work in progress but Liverpool find belief again with Iraola",
-      "summary": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
+      "id": "91cb7100ea8df2",
+      "title": "Impressive Bournemouth emerging as Champions League contenders",
+      "summary": "After beating Fulham to earn a sixth straight win in the Premier League, will Bournemouth disrupt the established order and qualify for the Champions League this season?",
       "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T06:08:23.000Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq5y1p52em4po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T20:00:30.000Z",
+      "category": "ucl",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Champions League"
+      ]
+    },
+    {
+      "id": "871e9eeac2b81d",
+      "title": "Everton hold Liverpool in entertaining Merseyside derby",
+      "summary": "Everton fight back after Dominik Szoboszlai gives Liverpool an early lead, putting on an impressive display at the Hill Dickinson Stadium to claim a well-earned point i...",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T20:00:29.000Z",
       "category": "league",
       "region": "england",
       "tags": [
@@ -112,434 +126,77 @@ window.FOOTBALLDAY_DATA = {
       ]
     },
     {
-      "id": "93279cc530db04",
-      "title": "What Farke is doing right at Leeds United",
-      "summary": "Kasper Schmeichel and Danny Murphy talk about how Daniel Farke has got Leeds United playing so well as they get another good win in the Premier League.",
+      "id": "1f33da24620178",
+      "title": "Arsenal and Man City play out controversy-filled draw",
+      "summary": "Jurrien Timber grabs a late equaliser for Arsenal as they share the spoils with Man City in match featuring VAR involvement in several key decisions.",
       "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T00:02:04.000Z",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T20:00:10.000Z",
       "category": "league",
       "region": "england",
       "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "d51e242dd275e9",
-      "title": "How 'clever' Damsgaard picked apart Man Utd",
-      "summary": "Danny Murphy and Kasper Schmeichel break down the starring role Mikkel Damsgaard played for Brentford in their 4-0 win at Manchester United in the Premier League.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T00:02:01.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "e42d36f2b9e294",
-      "title": "Wasteful, ill-disciplined - did England get ahead of themselves?",
-      "summary": "A week ago, England were being talked up as 2027 Rugby World Cup contenders after a comprehensive, near-flawless 25-point win over the All Blacks. Fast forward seven da...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/rugby-union/news/12040/13617804/england-8-26-new-zealand-wasteful-ill-disciplined-did-steve-borthwicks-side-get-ahead-of-themselves",
-      "publishedAt": "2026-11-28T23:00:00.000Z",
-      "category": "worldcup",
-      "region": "england",
-      "tags": [
-        "World Cup"
-      ]
-    },
-    {
-      "id": "5e73ad5219e569",
-      "title": "Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés",
-      "summary": "Jude Bellingham was sent off as Real Madrid were ⁠stunned 2-1 by Alavés in La Liga, ⁠their 10-game ⁠winning ​run in all competitions ending with their first home ⁠defea...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga",
-      "publishedAt": "2026-11-28T22:35:08.000Z",
-      "category": "league",
-      "region": "spain",
-      "tags": [
-        "Football",
-        "La Liga",
-        "Real Madrid"
-      ]
-    },
-    {
-      "id": "cb1bc4e7a13ca7",
-      "title": "La Liga condemns racist abuse of Williams brothers",
-      "summary": "Brothers Nico and Inaki Williams are allegedly racially abused during Athletic Club's 4-3 win at Malaga.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy5ngvg090o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T22:30:30.000Z",
-      "category": "league",
-      "region": "spain",
-      "tags": [
-        "La Liga"
-      ]
-    },
-    {
-      "id": "c30a2f7fbd91ba",
-      "title": "How much worse can it possibly get for Man Utd?",
-      "summary": "Mauricio Pochettino is new to this. It's not his fault. But one might argue there is a reason Joshua Zirkzee had not started a Premier League game since early May until...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13617797/manchester-united-get-worse-by-the-week-is-this-rock-bottom-or-can-new-levels-of-low-be-found-in-the-perils-of-the-premier-league-relegation-scrap",
-      "publishedAt": "2026-11-28T22:30:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "aef3ea79a05137",
-      "title": "Bellingham sent off as Alaves beat Real Madrid, Kimmich dismissed in Bayern draw",
-      "summary": "Bellingham sent off as Alaves beat Real Madrid, Kimmich dismissed in Bayern draw",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-      "publishedAt": "2026-11-28T21:59:00.000Z",
-      "category": "transfer",
-      "region": "spain germany",
-      "tags": [
-        "Real Madrid",
-        "Bayern"
-      ]
-    },
-    {
-      "id": "198b537aa0b462",
-      "title": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
-      "summary": "Chelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey,...",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T21:26:08.000Z",
-      "category": "transfer",
-      "region": "england spain",
-      "tags": [
-        "Chelsea",
-        "Barcelona"
-      ]
-    },
-    {
-      "id": "5f3a7933d55e66",
-      "title": "Premier League 2026/27 prize money calculated after Arsenal shatter record",
-      "summary": "Arsenal shattered the record for prize money earned in a single Premier League season, with Manchester United wasting a 2026/27 head start.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/premier-league-prize-money-table-2026-27",
-      "publishedAt": "2026-11-28T20:15:26.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Arsenal",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "80adea1d8aee40",
-      "title": "Will Aston Villa blame Manchester United again if Ipswich slip is ‘factor’ in failure?",
-      "summary": "Aston Villa are in a rut, unable to strike a balance between defence and attack – or, to the frustration of Unai Emery, ever beat Ipswich.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/will-aston-villa-blame-manchester-united-ipswich-slip-failure",
-      "publishedAt": "2026-11-28T20:01:52.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "990ce962f971a1",
-      "title": "City and co all huffing and puffing to keep pace with the Arsenal title juggernaut | Jonathan Wilson",
-      "summary": "Recent wobbles aside, Mikel Arteta’s supreme side are widening the gap to Liverpool, Brighton and Sunday’s vexed rivals Two draws in a row. Three draws and a shootout d...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/nov/28/city-and-co-all-huffing-and-puffing-to-keep-pace-with-the-arsenal-title-juggernaut",
-      "publishedAt": "2026-11-28T20:00:48.000Z",
-      "category": "league",
-      "region": "england germany",
-      "tags": [
-        "Football",
-        "Arsenal",
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "6e5aaaa600cfb8",
-      "title": "Pochettino's Man Utd in crisis after Brentford battering",
-      "summary": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Traf...",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T20:00:15.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "93ec63c8af69c3",
-      "title": "Longstaff scores twice as Leeds stay in hunt for Europe",
-      "summary": "Sean Longstaff scores two goals and sets up another as Leeds United cruises past Coventry City to boost their hopes of playing European football next season.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T20:00:12.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football"
-      ]
-    },
-    {
-      "id": "ce320f5d47949c",
-      "title": "Ipswich and Villa extend winless runs with draw",
-      "summary": "Ipswich hold Aston Villa to a draw in their Premier League clash, leaving the Tractor Boys six games without a win while Villa have yet to take victory in seven.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T20:00:03.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "bedab88a87f910",
-      "title": "European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week",
-      "summary": "Munich captain sent off in 0-0 at Hamburg Lazio beat Torino to maintain Serie A title charge Bayern Munich were held to a scoreless draw at Hamburg in the Bundesliga on...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
-      "publishedAt": "2026-11-28T19:59:41.000Z",
-      "category": "league",
-      "region": "italy france germany",
-      "tags": [
-        "Football",
-        "Serie A",
-        "Bundesliga",
-        "Psg"
-      ]
-    },
-    {
-      "id": "cdb276ddd1f522",
-      "title": "Lens striker Sima scores five goals in 38 minutes",
-      "summary": "Abdallah Sima becomes the first the first player to score five goals in a game in Europe’s big five leagues since 2018 as Lens beat Angers in Ligue 1.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T19:56:58.000Z",
-      "category": "league",
-      "region": "france",
-      "tags": [
-        "Ligue 1"
-      ]
-    },
-    {
-      "id": "4269949d2ed353",
-      "title": "Fabrizio Romano hints major INEOS change at Man Utd coming after spotting ‘problems’",
-      "summary": "Fabrizio Romano makes a stunning claim after Manchester United’s 4-0 defeat to Brentford at Old Trafford in the Premier League.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/manchester-united-ineos-change-fabrizio-romano-update",
-      "publishedAt": "2026-11-28T19:42:36.000Z",
-      "category": "transfer",
-      "region": "england italy",
-      "tags": [
-        "Premier League",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "1dfa100247acce",
-      "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
-      "summary": "Brentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T19:39:15.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "47fc283bcbdc7b",
-      "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
-      "summary": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T19:36:59.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "56f233e8135e31",
-      "title": "Ipswich twice fight back in exciting draw with Villa",
-      "summary": "Ipswich came from behind twice to pick up a 2-2 draw with Aston Villa, who extended their run of unbeaten Premier League games to eight.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/report/559559",
-      "publishedAt": "2026-11-28T19:30:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "2a2f5139d549cc",
-      "title": "Pochettino admits Man Utd job is tougher than he expected",
-      "summary": "Manchester United boss Mauricio Pochettino has admitted the job he faces at Old Trafford is \"tougher than expected\" after a humiliating 4-0 defeat to Brentford left his...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13617771/mauricio-pochettino-admits-manchester-united-job-tougher-than-expected-after-second-successive-4-0-premier-league-thrashing",
-      "publishedAt": "2026-11-28T19:00:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "521fdbda48a7c7",
-      "title": "From jeers to European dreams - how Farke transformed Leeds",
-      "summary": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T18:51:44.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "f4d11ad0d7a3d6",
-      "title": "Manchester United need it to be their darkest hour on the pitch to avoid unthinkable | Jonathan Wilson",
-      "summary": "Mauricio Pochettino desperately needs a breakthrough at Manchester United as the threat of relegation grows Presented with a fresh start, there is little fans can do ot...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
-      "publishedAt": "2026-11-28T18:44:38.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "42d708c6b75d9a",
-      "title": "Man Utd: Pochettino and Tielemans reveal players’ mood in ‘changing room’ after Brentford hammering",
-      "summary": "Manchester United suffered a 4-0 defeat at the hands of Brentford at Old Trafford in the Premier League on Saturday.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-pochettino-and-tielemans-reveal-players-mood-in-changing-room-after-brentford-hammering",
-      "publishedAt": "2026-11-28T18:07:49.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "39cb38873d2009",
-      "title": "Pochettino and Wilcox commit £614.2m sackable offences as Manchester United create abysmal history",
-      "summary": "Manchester United suffered maybe only their second worst ever 4-0 loss to Brentford – which should shame Mauricio Pochettino and many others.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/pochettino-wilcox-sackable-offences-manchester-united-create-abysmal-history",
-      "publishedAt": "2026-11-28T17:42:53.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "e88917bea54dd7",
-      "title": "Difficult to be positive after Brentford loss - Pochettino",
-      "summary": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matte...",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T17:42:12.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "b3d8252aabeefc",
-      "title": "Europe-chasing Leeds can 'dream big' - Farke",
-      "summary": "Leeds United manager Daniel Farke post match reaction as his side got a strong three goal win to keep in the hunt for European football for the first time since 2003.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwdr1k85kgexo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T17:23:45.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football"
-      ]
-    },
-    {
-      "id": "ac42a9d02bed10",
-      "title": "Viktor Gyokeres and Mikel Arteta reach full agreement over Arsenal January exit",
-      "summary": "Mikel Arteta and Viktor Gyokeres have decided whether or not the striker will leave Arsenal in the January transfer window.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/viktor-gyokeres-mikel-arteta-arsenal-january-2027-transfer-decision-reached",
-      "publishedAt": "2026-11-28T17:21:23.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Transfer",
         "Arsenal"
       ]
     },
     {
-      "id": "262f084d483bb3",
-      "title": "Whose Man Utd days look numbered? Player ratings v Brentford",
-      "summary": "Callum Wilson scored twice as Brentford secured their first victory at Old Trafford since 1937 and kept Manchester United in relegation trouble - how they rated.",
+      "id": "6860d5ee66dad3",
+      "title": "Bournemouth continue incredible run with win at Fulham",
+      "summary": "Bournemouth extend their Premier League win streak to six games following tight affair against Fulham, with substitute Justin Kluivert scoring the winner before seeing...",
       "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T17:04:43.000Z",
-      "category": "ratings",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "14d8e9f57d0017",
-      "title": "Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
-      "summary": "Utter despair for Mauricio Pochettino’s new Manchester United project; sheer deserving delight for Brentford who ended an 89-year wait to win here. They made this fine...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
-      "publishedAt": "2026-11-28T17:03:40.000Z",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6808dzdny75o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T20:00:05.000Z",
       "category": "league",
       "region": "england",
       "tags": [
-        "Football",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "c9fb1187590edc",
-      "title": "Sean Longstaff double fires Leeds past overwhelmed Coventry",
-      "summary": "Leeds are becoming the poster boys of evolutionary progress in the Premier League. In their second season back in the top flight, they sit sixth after almost a third of...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/nov/28/leeds-coventry-premier-league-match-report",
-      "publishedAt": "2026-11-28T16:54:51.000Z",
-      "category": "issue",
-      "region": "england",
-      "tags": [
-        "Football",
         "Premier League"
       ]
     },
     {
-      "id": "2a902ede62284e",
-      "title": "Liverpool tipped to sell Ryan Gravenberch with Trey Nyoni decision coming",
-      "summary": "Former Everton CEO Keith Wyness feels Liverpool will look to sell Ryan Gravenberch amid contract “regret,” with a decision coming on Trey Nyoni.",
+      "id": "61c4629555cbc4",
+      "title": "Man Utd want staggering transfer for Tottenham outcast in on-brand January signing",
+      "summary": "Man Utd are weighing up a January transfer window move to sign Tottenham outcast Richarlison, according to reports.",
       "source": "Football365",
-      "url": "https://www.football365.com/news/ryan-gravenberch-sale-trey-nyoni-decision-liverpool",
-      "publishedAt": "2026-11-28T16:13:41.000Z",
+      "url": "https://www.football365.com/news/man-utd-shock-transfer-tottenham-richarlison",
+      "publishedAt": "2026-11-29T19:57:35.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer"
+      ]
+    },
+    {
+      "id": "bca9a1b53d34f3",
+      "title": "'We made life very difficult for ourselves' - Arteta",
+      "summary": "Arsenal manager Mikel Arteta is left to rue mistakes his side made in their draw with Man City, both on the ball and in front of goal, saying he doesn't know why they o...",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmd71yq0e71qo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T19:46:05.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "a63db0e59de7cd",
+      "title": "Arsenal 2-2 Man City: Four pundits blast ‘disgraceful decision’ as ‘blatant’ call goes against City",
+      "summary": "Gary Neville and Micah Richards were among the pundits to criticise VAR’s decision to not award a penalty to Man City as they drew at Arsenal.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/arsenal-man-city-neville-keane-wright-blast-disgraceful-decision-gyokeres",
+      "publishedAt": "2026-11-29T19:29:32.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "b1f9f00a88c4e6",
+      "title": "Liverpool remain in transition as Maddison's magic helping Spurs revival",
+      "summary": "Liverpool remain in transition as Maddison's magic helping Spurs revival",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13618057/liverpool-remain-in-transition-as-magic-james-maddison-keeps-spurs-moving-upwards-premier-league-hits-and-misses",
+      "publishedAt": "2026-11-29T19:00:00.000Z",
       "category": "transfer",
       "region": "england",
       "tags": [
@@ -547,12 +204,278 @@ window.FOOTBALLDAY_DATA = {
       ]
     },
     {
-      "id": "b7af205250fddd",
-      "title": "Xabi Alonso sack: Chelsea pick preferred successor after admitting wrong appointment",
-      "summary": "Chelsea already have a manager in mind should they decide to get rid of Xabi Alonso as the boss, according to a report.",
+      "id": "316c19a98563d4",
+      "title": "Timber earns Arsenal dramatic draw with Manchester City before late VAR controversy",
+      "summary": "Manchester City are not in the best position to talk about injustice. Their breaches of more than 100 of the Premier League’s financial rules have seen to that. They co...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report",
+      "publishedAt": "2026-11-29T18:54:34.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League",
+        "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "a2db1b7621c156",
+      "title": "Arsenal rescue draw vs Man City in controversy-packed game",
+      "summary": "FREE TO WATCH: Highlights from the Premier League match between Arsenal and Manchester City.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/watch/video/13618142/arsenal-2-2-man-city-premier-league-highlights",
+      "publishedAt": "2026-11-29T18:53:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "23e241c4254b4f",
+      "title": "Arsenal, Man City classic overshadowed by VAR bottlejob after Gyokeres’ ‘natural position’ save",
+      "summary": "A breathless 2-2 draw between Arsenal and Man City was overshadowed by VAR after Viktor Gyokeres made an actual save in the box.",
       "source": "Football365",
-      "url": "https://www.football365.com/news/xabi-alonso-chelsea-sack-cesc-fabregas-replacement",
-      "publishedAt": "2026-11-28T15:36:02.000Z",
+      "url": "https://www.football365.com/news/opinion-arsenal-man-city-classic-overshadowed-var-bottlejob-gyokeres-handball",
+      "publishedAt": "2026-11-29T18:46:57.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "e4890a53142a2d",
+      "title": "Brilliant Bouaddi and Anderson impress - Arsenal v Man City player ratings",
+      "summary": "How Arsenal and Man City players rated in Sunday's Premier League match.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn7060pjkreo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T18:34:56.000Z",
+      "category": "ratings",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "4b17146de839bd",
+      "title": "'Shocker', 'Disgrace', 'Unbelievable' - Pundits analyse VAR penalty controversy",
+      "summary": "Manchester City were denied by a \"shocking\" stoppage-time VAR decision over handball in their 2-2 draw with Arsenal.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13618120/man-city-denied-by-shocking-var-decision-over-handball-in-thrilling-draw-at-arsenal",
+      "publishedAt": "2026-11-29T18:29:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "b50c4fe726939b",
+      "title": "Arsenal vs Man City: PL explain why Jurrien Timber avoided red card as Keane, Wright react",
+      "summary": "It has been explained why Arsenal defender Jurrien Timber avoided a red card in their 2-2 Premier League draw against Man City on Sunday.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/arsenal-man-city-jurrien-timber-red-card-neville-keane-wright",
+      "publishedAt": "2026-11-29T18:28:16.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "6d6218416942f7",
+      "title": "Man City denied late penalty by VAR in stormy draw with Arsenal",
+      "summary": "Manchester City were controversially denied a stoppage-time penalty in an incident-packed 2-2 draw with Premier League leaders Arsenal at the Emirates Stadium.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554",
+      "publishedAt": "2026-11-29T18:15:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "cdb1a439289762",
+      "title": "Bayern keeper Neuer to retire at end of season",
+      "summary": "Injured Bayern Munich goalkeeper Manuel Neuer says he expects to retire at the end of this season.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T17:58:44.000Z",
+      "category": "league",
+      "region": "germany",
+      "tags": [
+        "Bayern"
+      ]
+    },
+    {
+      "id": "50dd213e915cbb",
+      "title": "Man Utd boost as top target ‘made for’ Pochettino’s side ‘loses £10m off his fee’",
+      "summary": "Man Utd transfer target Calvin Bassey shaved £10m off his price tag on Sunday as Fulham lost 2-1 to Bournemouth in the Premier League.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-transfer-boost-bassey-pochettino-loses-10m-fee",
+      "publishedAt": "2026-11-29T17:54:30.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Transfer"
+      ]
+    },
+    {
+      "id": "c3580a3cab73c7",
+      "title": "When is a hair pull not a hair pull? Why Timber didn't see red for Arsenal",
+      "summary": "Manchester City were furious when Jurrien Timber escaped a red card for pulling Jeremy Doku's hair. Were they right?",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T17:52:23.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "c7247240c15536",
+      "title": "European football: Raphinha scores hat-trick as five-star Barcelona thrash Deportivo",
+      "summary": "Barcelona move five points clear at La Liga summit Napoli’s faltering season continues against Sassuolo Raphinha hit a ⁠second-half hat-trick as Barcelona crushed ⁠ Dep...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
+      "publishedAt": "2026-11-29T17:42:42.000Z",
+      "category": "league",
+      "region": "spain italy germany",
+      "tags": [
+        "Football",
+        "La Liga",
+        "Barcelona",
+        "Juventus"
+      ]
+    },
+    {
+      "id": "dc6b8573a4b524",
+      "title": "Wasteful, ill-disciplined Sunderland are own worst enemies",
+      "summary": "It never rains but it pours for Sunderland – and that's not just a comment on winter in the north east of England.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T17:33:55.000Z",
+      "category": "league",
+      "region": "italy",
+      "tags": [
+        "Inter"
+      ]
+    },
+    {
+      "id": "f64b00a01b0f83",
+      "title": "The biggest question in the Premier League right now: Are Spurs actually… good?",
+      "summary": "James Maddison scored twice to give Spurs another win secured with another clean sheet. But are they actually any good, or what?",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/spurs-actually-good-premier-league-key-question",
+      "publishedAt": "2026-11-29T17:22:13.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": "17d0ec399c060e",
+      "title": "Crystal Palace need to strengthen in January - Frank",
+      "summary": "Crystal Palace manager Thomas Frank says his side have improvements to make in the January transfer window as his first home Premier League match in charge of the Eagle...",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c65y13nqyx1jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T17:06:28.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Transfer"
+      ]
+    },
+    {
+      "id": "e8a002ab87858c",
+      "title": "A privilege to have 'special' Maddison - De Zerbi",
+      "summary": "Tottenham head coach Roberto De Zerbi praises the performance of James Maddison, who scored twice in their win at Sunderland in the Premier League.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqdj12vmg1vxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T16:54:41.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": "d986c944dd9f66",
+      "title": "Rose delights in 'remarkable' Bournemouth winning run",
+      "summary": "Bournemouth head coach Marco Rose highlights the \"quality\" and \"togetherness\" of his side in their sixth successive victory in the Premier League, this time defeating F...",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c39w9yzx1dj7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T16:48:06.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": "eb850b5e9a9357",
+      "title": "Arsenal vs Man City: Why Rice and Cherki are absent for huge Premier League clash",
+      "summary": "Mikel Arteta and Enzo Maresca have explained why Declan Rice and Rayan Cherki are absent as Arsenal and Manchester City clash.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/arsenal-man-city-rice-cherki-reasons-absent",
+      "publishedAt": "2026-11-29T16:42:20.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "f6f8cd0f5b70b6",
+      "title": "Newcastle taking sweet time to reach potential but form against high-flyers bodes well",
+      "summary": "After drawing with first-placed Arsenal, Newcastle have beaten second-placed Brighton. But they still have work to do to reach that level themselves.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/newcastle-taking-time-form-bodes-well-brighton-premier-league",
+      "publishedAt": "2026-11-29T16:26:51.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "b6b2b7a0cf3f06",
+      "title": "Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton",
+      "summary": "Liverpool head coach says draw ‘not a good point for us’ David Moyes pleased with ‘a committed performance’ Andoni Iraola lamented a lack of “cleanness and sharpness” f...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/nov/29/liverpool-everton-andoni-iraola-david-moyes-merseyside-derby-premier-league",
+      "publishedAt": "2026-11-29T15:54:34.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "518ea4b0438b1f",
+      "title": "Chelsea: Alonso ‘will lose his job’ at Stamford Bridge unless ONE thing changes",
+      "summary": "Chelsea boss Xabi Alonso is set to “lose his job” at Stamford Bridge unless he makes one tactical “tweak” in the coming weeks.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/chelsea-xabi-alonso-sack-one-tweak",
+      "publishedAt": "2026-11-29T15:29:20.000Z",
       "category": "transfer",
       "region": "england",
       "tags": [
@@ -560,25 +483,105 @@ window.FOOTBALLDAY_DATA = {
       ]
     },
     {
-      "id": "d4f5af44582496",
-      "title": "Pochettino sends Ratcliffe strong Jason Wilcox message ahead of Man Utd vs Brentford",
-      "summary": "Pochettino has sent a damning message to Ratcliffe concerning Wilcox’s work as Man Utd’s director of football ahead the clash with Brentford.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/pochettino-ratcliffe-strong-jason-wilcox-message-man-utd-brentford",
-      "publishedAt": "2026-11-28T15:07:51.000Z",
-      "category": "transfer",
+      "id": "6d05e05f0f25f8",
+      "title": "Police called to Manchester United’s training ground after fan protest",
+      "summary": "GMP called to Carrington training complex on Sunday No arrests after protest ‘passed peacefully and dispersed’ Police were called to attend a protest outside Manchester...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/nov/29/police-called-manchester-united-training-ground-fan-protest",
+      "publishedAt": "2026-11-29T15:20:07.000Z",
+      "category": "issue",
       "region": "england",
       "tags": [
-        "Football"
+        "Football",
+        "Manchester"
       ]
     },
     {
-      "id": "6351ad8a7ec504",
-      "title": "Gerrard credits two men for Florian Wirtz change at Liverpool – ‘He makes you feel taller’",
-      "summary": "Steven Gerrard has given two men credit for the recent improvement in Florian Wirtz’s performances for Liverpool.",
+      "id": "55876c122f1538",
+      "title": "'100% sure there was contact' - Bellingham denies diving",
+      "summary": "Jude Bellingham denies diving after he was sent off during Real Madrid's 2-1 defeat by Alaves in La Liga on Saturday.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T15:11:52.000Z",
+      "category": "league",
+      "region": "spain",
+      "tags": [
+        "La Liga",
+        "Real Madrid"
+      ]
+    },
+    {
+      "id": "8b2675a274a650",
+      "title": "Police at Man Utd training ground over fan protest",
+      "summary": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T14:59:24.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "2abb82cd814fcd",
+      "title": "Liverpool: Iraola, Szoboszlai agree as they issue one-word verdict on Everton draw – ‘we lacked this’",
+      "summary": "Liverpool head coach Andoni Iraola and midfielder Dominik Szoboszlai have given their thoughts on Sunday’s 1-1 draw against Everton.",
       "source": "Football365",
-      "url": "https://www.football365.com/news/gerrard-credits-two-men-florian-wirtz-change-liverpool",
-      "publishedAt": "2026-11-28T14:14:35.000Z",
+      "url": "https://www.football365.com/news/liverpool-iraola-szoboszlai-agree-issue-one-word-verdict-everton-draw",
+      "publishedAt": "2026-11-29T14:52:54.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "732f342c5b13ab",
+      "title": "Liverpool slammed for ‘baffling decision’ which led to Everton goal in Merseyside Derby",
+      "summary": "Liverpool have been questioned for their “baffling decision” to allow Jeremie Frimpong to mark Everton defender Jake O’Brien.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/liverpool-slammed-baffling-decision-frimpong-everton",
+      "publishedAt": "2026-11-29T14:52:03.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "5b33c76d431c02",
+      "title": "Point not good enough for Liverpool - Iraola",
+      "summary": "Liverpool's Andoni Iraola says a draw was not \"a good result for us\" after the Merseyside derby finished 1-1.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqd01d9k4k0zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T14:45:28.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "4401b9a6e2aa9a",
+      "title": "Liverpool: Steven Gerrard reveals ‘one small criticism’ of Reds star stopping him ‘going to the next level’",
+      "summary": "Steven Gerrard has revealed his thoughts on Bradley Barcola’s start at Liverpool, while he has been criticised for his performance against Everton.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/liverpool-steven-gerrard-reveals-one-small-criticism-reds-star",
+      "publishedAt": "2026-11-29T14:21:37.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "9dc21b1059b6db",
+      "title": "Liverpool’s contrasting recruitment laid bare in entertaining Merseyside derby draw",
+      "summary": "Liverpool’s contrasting recruitment was on full display as Jeremie Frimpong struggled and Jeremy Jacquet starred in a 1-1 draw at Everton.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/opinion-liverpools-recruitment-merseyside-derby-everton-jacquet-frimpong",
+      "publishedAt": "2026-11-29T14:14:56.000Z",
       "category": "transfer",
       "region": "england",
       "tags": [
