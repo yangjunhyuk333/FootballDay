@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:11:09.952Z",
+  "generatedAt": "2026-11-30T07:17:15.733Z",
   "windowDays": 7,
   "articles": [
     {
@@ -99,6 +99,215 @@
       "pinned": true
     },
     {
+      "id": "659a32b3e1d661",
+      "title": "Andoni Iraola is doing an excellent job with a Liverpool squad not built for him",
+      "summary": "Liverpool are starting to click under Andoni Iraola, with Alexander Isak and Florian Wirtz finding their places. Bradley Barcola next…",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/andoni-iraola-excellent-job-liverpool-squad-not-built",
+      "publishedAt": "2026-11-30T06:51:22.000Z",
+      "category": "worldcup",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "238b8370de55c3",
+      "title": "Underdogs Wales aim to take down 'top dogs' Norway",
+      "summary": "Wales forward Mared Griffiths believes they can shock \"top dogs\" Norway in their World Cup play-off, with the first leg in Cardiff on Tuesday.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3y0xq4050z5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T05:19:59.000Z",
+      "category": "worldcup",
+      "region": "england",
+      "tags": [
+        "World Cup"
+      ]
+    },
+    {
+      "id": "4feea2d92b26d2",
+      "title": "Football Daily",
+      "summary": "Dale Johnson, Adam Crafton & Lars Sivertsen join Rick & Lloyd after Arsenal v Man City.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pqk4wf?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T01:06:00.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "7899aca0ac896b",
+      "title": "Did Gabriel foul Donnarumma on Arsenal equaliser?",
+      "summary": "Match of the Day's Shay Given believes that Arsenal's second goal should not have stood, as he says Gabriel fouled Man City goalkeeper Gianluigi Donnarumma in an incide...",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2mx322z5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T00:05:05.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "3817a851da23ec",
+      "title": "'Clear as day!' - pundits baffled by Gyokeres handball call",
+      "summary": "Match of the Day's Gabby Logan, Conor Coady and Shay Given question the decision not to award a penalty for handball by Viktor Gyokeres in Arsenal's draw with Man City.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck4gnjw29lw8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T00:05:03.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "c7247240c15536",
+      "title": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+      "summary": "Deportivo 1-5 Barcelona, Dortmund 1-2 Leverkusen Como outclass Juventus, Napoli held at Sassuolo Raphinha hit a ⁠second-half hat-trick as Barcelona crushed ⁠ Deportivo...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
+      "publishedAt": "2026-11-29T23:09:40.000Z",
+      "category": "league",
+      "region": "spain italy germany",
+      "tags": [
+        "Football",
+        "La Liga",
+        "Barcelona",
+        "Juventus"
+      ]
+    },
+    {
+      "id": "f598f15a226ce5",
+      "title": "Who is the top scorer of 2026? Injured Harry Kane now just five clear of Raphinha",
+      "summary": "Harry Kane is miles clear as the leading scorer in 2026 among players from Europe’s top leagues, scoring his Bayern Munich goals at a daft rate.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/top-scorers-2026-mbappe-haaland-kane",
+      "publishedAt": "2026-11-29T22:05:59.000Z",
+      "category": "transfer",
+      "region": "germany",
+      "tags": [
+        "Bayern"
+      ]
+    },
+    {
+      "id": "084ea2074c30b1",
+      "title": "Gyökeres hands us the perfect finale to a Premier League age of rage classic | Barney Ronay",
+      "summary": "Humdinger between Arsenal and Manchester City was the ideal game for now, with everything happening but nothing changing Was this a great game of football? By the end o...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-viktor-gyokeres-handball-penalty-premier-league",
+      "publishedAt": "2026-11-29T21:50:01.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League",
+        "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "36da74fb94ad95",
+      "title": "The ridiculous stats of Erling Haaland: More Premier League goals than Lukaku or Gerrard",
+      "summary": "Erling Haaland has now played against 25 different teams in the Premier League for Manchester City, and scored against every one of them.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/erling-haaland-ridiculous-stats-half-decent-start-premier-league-life",
+      "publishedAt": "2026-11-29T21:44:20.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "9898488a34ed5b",
+      "title": "16 Conclusions from Arsenal 2-2 Man City: Haaland, Havertz, hair-pulling, housery, howlers and handball",
+      "summary": "A brilliant, nonsense-filled 2-2 draw between Arsenal and Man City will nevertheless be dominated by an absurd late non-decision from VAR.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/arsenal-man-city-gyokeres-penalty-controversy-haaland-havertz-hair-handball-16-conclusions",
+      "publishedAt": "2026-11-29T21:38:57.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "7717d2cef76e81",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T21:32:07.000Z",
+      "category": "ratings",
+      "region": "england",
+      "tags": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": "7cbbc4dc29ef1e",
+      "title": "Richarlison on Man Utd's radar for January - Monday's gossip",
+      "summary": "Manchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from Aston Villa and three Serie A clubs are eyeing Joshua Zirkzee.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T21:16:24.000Z",
+      "category": "league",
+      "region": "england italy",
+      "tags": [
+        "Serie A",
+        "Chelsea",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "c3580a3cab73c7",
+      "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+      "summary": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T20:44:18.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "3bbad2dc87d0ae",
+      "title": "Arsenal not at their best - but do they have realistic title rivals?",
+      "summary": "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T20:30:23.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "2cd09027250df8",
+      "title": "Raphinha scores hat-trick in five-star Barcelona win",
+      "summary": "Raphinha stars for Barcelona as they thrash Deportivo in their La Liga clash, leaving Hansi Flick's side five points clear at the top of the table following Real Madrid...",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c804wgpyddzqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T20:12:13.000Z",
+      "category": "league",
+      "region": "spain",
+      "tags": [
+        "La Liga",
+        "Barcelona",
+        "Real Madrid"
+      ]
+    },
+    {
       "id": "91cb7100ea8df2",
       "title": "Impressive Bournemouth emerging as Champions League contenders",
       "summary": "After beating Fulham to earn a sixth straight win in the Premier League, will Bournemouth disrupt the established order and qualify for the Champions League this season?",
@@ -178,6 +387,20 @@
       ]
     },
     {
+      "id": "125ed4e06a1bf2",
+      "title": "Jamie Carragher and Gary Neville stumped by City pen decision",
+      "summary": "Speaking on The Gary Neville Podcast, Jamie Carragher and Gary Neville discuss why they believe Manchester City should have been awarded a penalty late on against Arsen...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/watch/video/13618164/gary-neville-podcast-jamie-carragher-and-gary-neville-stumped-by-manchester-city-pen-decision",
+      "publishedAt": "2026-11-29T19:32:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
       "id": "a63db0e59de7cd",
       "title": "Arsenal 2-2 Man City: Four pundits blast ‘disgraceful decision’ as ‘blatant’ call goes against City",
       "summary": "Gary Neville and Micah Richards were among the pundits to criticise VAR’s decision to not award a penalty to Man City as they drew at Arsenal.",
@@ -192,8 +415,8 @@
     },
     {
       "id": "b1f9f00a88c4e6",
-      "title": "Liverpool remain in transition as Maddison's magic helping Spurs revival",
-      "summary": "Liverpool remain in transition as Maddison's magic helping Spurs revival",
+      "title": "Liverpool remain in transition as Maddison's magic helps Spurs revival",
+      "summary": "Liverpool remain in transition as Maddison's magic helps Spurs revival",
       "source": "Sky Sports Football",
       "url": "https://www.skysports.com/football/news/12040/13618057/liverpool-remain-in-transition-as-magic-james-maddison-keeps-spurs-moving-upwards-premier-league-hits-and-misses",
       "publishedAt": "2026-11-29T19:00:00.000Z",
@@ -201,37 +424,6 @@
       "region": "england",
       "tags": [
         "Liverpool"
-      ]
-    },
-    {
-      "id": "316c19a98563d4",
-      "title": "Timber earns Arsenal dramatic draw with Manchester City before late VAR controversy",
-      "summary": "Manchester City are not in the best position to talk about injustice. Their breaches of more than 100 of the Premier League’s financial rules have seen to that. They co...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report",
-      "publishedAt": "2026-11-29T18:54:34.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Premier League",
-        "Arsenal",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "a2db1b7621c156",
-      "title": "Arsenal rescue draw vs Man City in controversy-packed game",
-      "summary": "FREE TO WATCH: Highlights from the Premier League match between Arsenal and Manchester City.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/watch/video/13618142/arsenal-2-2-man-city-premier-league-highlights",
-      "publishedAt": "2026-11-29T18:53:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Arsenal",
-        "Manchester"
       ]
     },
     {
@@ -264,7 +456,7 @@
     {
       "id": "4b17146de839bd",
       "title": "'Shocker', 'Disgrace', 'Unbelievable' - Pundits analyse VAR penalty controversy",
-      "summary": "Manchester City were denied by a \"shocking\" stoppage-time VAR decision over handball in their 2-2 draw with Arsenal.",
+      "summary": "Manchester City were denied by a \"shocking\" stoppage-time VAR decision over handball in their 2-2 draw with Arsenal .",
       "source": "Sky Sports Football",
       "url": "https://www.skysports.com/football/news/12040/13618120/man-city-denied-by-shocking-var-decision-over-handball-in-thrilling-draw-at-arsenal",
       "publishedAt": "2026-11-29T18:29:00.000Z",
@@ -332,36 +524,6 @@
       ]
     },
     {
-      "id": "c3580a3cab73c7",
-      "title": "When is a hair pull not a hair pull? Why Timber didn't see red for Arsenal",
-      "summary": "Manchester City were furious when Jurrien Timber escaped a red card for pulling Jeremy Doku's hair. Were they right?",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T17:52:23.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Arsenal",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "c7247240c15536",
-      "title": "European football: Raphinha scores hat-trick as five-star Barcelona thrash Deportivo",
-      "summary": "Barcelona move five points clear at La Liga summit Napoli’s faltering season continues against Sassuolo Raphinha hit a ⁠second-half hat-trick as Barcelona crushed ⁠ Dep...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
-      "publishedAt": "2026-11-29T17:42:42.000Z",
-      "category": "league",
-      "region": "spain italy germany",
-      "tags": [
-        "Football",
-        "La Liga",
-        "Barcelona",
-        "Juventus"
-      ]
-    },
-    {
       "id": "dc6b8573a4b524",
       "title": "Wasteful, ill-disciplined Sunderland are own worst enemies",
       "summary": "It never rains but it pours for Sunderland – and that's not just a comment on winter in the north east of England.",
@@ -425,167 +587,6 @@
       "region": "england",
       "tags": [
         "Premier League"
-      ]
-    },
-    {
-      "id": "eb850b5e9a9357",
-      "title": "Arsenal vs Man City: Why Rice and Cherki are absent for huge Premier League clash",
-      "summary": "Mikel Arteta and Enzo Maresca have explained why Declan Rice and Rayan Cherki are absent as Arsenal and Manchester City clash.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/arsenal-man-city-rice-cherki-reasons-absent",
-      "publishedAt": "2026-11-29T16:42:20.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Arsenal",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "f6f8cd0f5b70b6",
-      "title": "Newcastle taking sweet time to reach potential but form against high-flyers bodes well",
-      "summary": "After drawing with first-placed Arsenal, Newcastle have beaten second-placed Brighton. But they still have work to do to reach that level themselves.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/newcastle-taking-time-form-bodes-well-brighton-premier-league",
-      "publishedAt": "2026-11-29T16:26:51.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "b6b2b7a0cf3f06",
-      "title": "Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton",
-      "summary": "Liverpool head coach says draw ‘not a good point for us’ David Moyes pleased with ‘a committed performance’ Andoni Iraola lamented a lack of “cleanness and sharpness” f...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/nov/29/liverpool-everton-andoni-iraola-david-moyes-merseyside-derby-premier-league",
-      "publishedAt": "2026-11-29T15:54:34.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "518ea4b0438b1f",
-      "title": "Chelsea: Alonso ‘will lose his job’ at Stamford Bridge unless ONE thing changes",
-      "summary": "Chelsea boss Xabi Alonso is set to “lose his job” at Stamford Bridge unless he makes one tactical “tweak” in the coming weeks.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/chelsea-xabi-alonso-sack-one-tweak",
-      "publishedAt": "2026-11-29T15:29:20.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Chelsea"
-      ]
-    },
-    {
-      "id": "6d05e05f0f25f8",
-      "title": "Police called to Manchester United’s training ground after fan protest",
-      "summary": "GMP called to Carrington training complex on Sunday No arrests after protest ‘passed peacefully and dispersed’ Police were called to attend a protest outside Manchester...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/nov/29/police-called-manchester-united-training-ground-fan-protest",
-      "publishedAt": "2026-11-29T15:20:07.000Z",
-      "category": "issue",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "55876c122f1538",
-      "title": "'100% sure there was contact' - Bellingham denies diving",
-      "summary": "Jude Bellingham denies diving after he was sent off during Real Madrid's 2-1 defeat by Alaves in La Liga on Saturday.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T15:11:52.000Z",
-      "category": "league",
-      "region": "spain",
-      "tags": [
-        "La Liga",
-        "Real Madrid"
-      ]
-    },
-    {
-      "id": "8b2675a274a650",
-      "title": "Police at Man Utd training ground over fan protest",
-      "summary": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T14:59:24.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "2abb82cd814fcd",
-      "title": "Liverpool: Iraola, Szoboszlai agree as they issue one-word verdict on Everton draw – ‘we lacked this’",
-      "summary": "Liverpool head coach Andoni Iraola and midfielder Dominik Szoboszlai have given their thoughts on Sunday’s 1-1 draw against Everton.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/liverpool-iraola-szoboszlai-agree-issue-one-word-verdict-everton-draw",
-      "publishedAt": "2026-11-29T14:52:54.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "732f342c5b13ab",
-      "title": "Liverpool slammed for ‘baffling decision’ which led to Everton goal in Merseyside Derby",
-      "summary": "Liverpool have been questioned for their “baffling decision” to allow Jeremie Frimpong to mark Everton defender Jake O’Brien.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/liverpool-slammed-baffling-decision-frimpong-everton",
-      "publishedAt": "2026-11-29T14:52:03.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "5b33c76d431c02",
-      "title": "Point not good enough for Liverpool - Iraola",
-      "summary": "Liverpool's Andoni Iraola says a draw was not \"a good result for us\" after the Merseyside derby finished 1-1.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqd01d9k4k0zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T14:45:28.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "4401b9a6e2aa9a",
-      "title": "Liverpool: Steven Gerrard reveals ‘one small criticism’ of Reds star stopping him ‘going to the next level’",
-      "summary": "Steven Gerrard has revealed his thoughts on Bradley Barcola’s start at Liverpool, while he has been criticised for his performance against Everton.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/liverpool-steven-gerrard-reveals-one-small-criticism-reds-star",
-      "publishedAt": "2026-11-29T14:21:37.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "9dc21b1059b6db",
-      "title": "Liverpool’s contrasting recruitment laid bare in entertaining Merseyside derby draw",
-      "summary": "Liverpool’s contrasting recruitment was on full display as Jeremie Frimpong struggled and Jeremy Jacquet starred in a 1-1 draw at Everton.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/opinion-liverpools-recruitment-merseyside-derby-everton-jacquet-frimpong",
-      "publishedAt": "2026-11-29T14:14:56.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Liverpool"
       ]
     }
   ],
