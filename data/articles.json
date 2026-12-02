@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T01:31:10.494Z",
+  "generatedAt": "2026-12-02T01:45:10.614Z",
   "windowDays": 7,
   "articles": [
     {
@@ -99,12 +99,38 @@
       "pinned": true
     },
     {
-      "id": "256a745a38bc67",
-      "title": "Papers: Palace and Sunderland eye Spurs' Richarlison",
-      "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
+      "id": "fd0929d194deb8",
+      "title": "Neymar 'never wanted to leave' PSG after Mbappe fallout",
+      "summary": "Neymar says he never wanted to leave Paris St-Germain and that his deteriorating relationship with Kylian Mbappe contributed to his exit in 2023.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-02T00:07:32.000Z",
+      "category": "ratings",
+      "region": "france",
+      "tags": [
+        "Psg"
+      ]
+    },
+    {
+      "id": "818e1e66a21da3",
+      "title": "From non-league to Premier League - Thomas-Asante relishes fairytale rise",
+      "summary": "Coventry City striker Brandon Thomas-Asante scores his first Premier League goals against Ipswich to complete fairytale rise from non-league.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-01T23:44:40.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": "b8e488e304c1de",
+      "title": "Papers: Garnacho offered Aston Villa exit by LaLiga club",
+      "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
       "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13618590/richarlison-transfer-news-crystal-palace-and-sunderland-eye-january-move-for-spurs-striker",
-      "publishedAt": "2026-11-30T23:00:00.000Z",
+      "url": "https://www.skysports.com/football/news/12040/13618823/aston-villa-transfer-news-alejandro-garnacho-offered-way-out-of-villa-park-by-spanish-side-getafe-paper-talk",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
       "category": "transfer",
       "region": "england",
       "tags": [
@@ -112,55 +138,54 @@
       ]
     },
     {
-      "id": "f389dc9aef8bbc",
-      "title": "Man City FFP: Cherki pushed to Liverpool by Lyon ally after Premier League relegation",
-      "summary": "Could Rayan Cherki be persuaded to Liverpool if Manchester City are relegated from the Premier League?",
+      "id": "20c4b4f55939e3",
+      "title": "Thomas-Asante double earns Coventry win over Ipswich",
+      "summary": "Brandon Thomas-Asante's double secures a vital win for Coventry City over Ipswich Town in the Premier League. The Sky Blues move up to 14th place and six points clear o...",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-01T22:54:12.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": "243fd7408a3e73",
+      "title": "Ratcliffe told Man Utd will get relegated without three Pochettino signings in January – ‘time is ticking’",
+      "summary": "Emmanuel Petit has explained why he thinks Mauricio Pochettino needs three signings to keep Manchester United in the Premier League.",
       "source": "Football365",
-      "url": "https://www.football365.com/news/man-city-ffp-cherki-liverpool-lyon-ally-premier-league-relegation",
-      "publishedAt": "2026-11-30T22:54:21.000Z",
+      "url": "https://www.football365.com/news/ratcliffe-told-man-utd-relegated-without-three-pochettino-signings-in-january",
+      "publishedAt": "2026-12-01T22:52:39.000Z",
       "category": "transfer",
-      "region": "england france",
+      "region": "england",
       "tags": [
         "Premier League",
-        "Liverpool",
         "Manchester"
       ]
     },
     {
-      "id": "331a4ba2f23a20",
-      "title": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
-      "summary": "Tottenham forward Richarlison is the subject of more interest from Premier League clubs, Brighton eye two rising stars from Barcelona, Brentford are keen on Polish stri...",
+      "id": "8886463ea6f376",
+      "title": "Bayern still want Ngumoha deal - Wednesday's gossip",
+      "summary": "Bayern Munich remain keen on Rio Ngumoha, Manchester United interested in Spain striker and Getafe would consider Alejandro Garnacho return.",
       "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crwy45v0x139o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-30T22:31:20.000Z",
-      "category": "league",
-      "region": "england spain italy",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-01T22:51:38.000Z",
+      "category": "transfer",
+      "region": "england italy germany",
       "tags": [
-        "Premier League",
-        "Barcelona",
+        "Manchester",
+        "Bayern",
         "Inter"
       ]
     },
     {
-      "id": "ae102c7d233b39",
-      "title": "Fabregas exposes his right-wing fealty as Alonso leaves Chelsea caught between the aisles",
-      "summary": "Cesc Fabregas has joined Donald Trump and Nigel Farage in celebrating the right-wing victory in Spain. Do Chelsea stick with their liberal lefty or plump for the righti...",
+      "id": "0d3e37a15c50ac",
+      "title": "Aston Villa vs Everton prediction: Jackson and Barry to score at Villa Park",
+      "summary": "All the team news and predictions ahead of the Premier League clash between Aston Villa and Everton.",
       "source": "Football365",
-      "url": "https://www.football365.com/news/fabregas-exposes-right-wing-fealty-alonso-chelsea-caught-between-aisles",
-      "publishedAt": "2026-11-30T22:00:43.000Z",
-      "category": "ratings",
-      "region": "england",
-      "tags": [
-        "Chelsea"
-      ]
-    },
-    {
-      "id": "8201fb1a1de7e0",
-      "title": "Man City v Leeds prediction: Whites to make a point on return to scene of transformation",
-      "summary": "All the team news and predictions ahead of the Premier League clash between Man City and Leeds.",
-      "source": "Football365",
-      "url": "https://www.football365.com/match-preview/man-city-v-leeds-prediction-whites-to-make-a-point-on-return-to-scene-of-transformation",
-      "publishedAt": "2026-11-30T21:43:28.000Z",
+      "url": "https://www.football365.com/match-preview/aston-villa-vs-everton-prediction-jackson-and-barry-to-score-at-villa-park",
+      "publishedAt": "2026-12-01T22:36:09.000Z",
       "category": "transfer",
       "region": "england",
       "tags": [
@@ -168,54 +193,12 @@
       ]
     },
     {
-      "id": "d375e5ffc5f8c4",
-      "title": "Liverpool vs Sunderland prediction: Wirtz to star against depleted Black Cats",
-      "summary": "All the team news and predictions ahead of the Premier League clash between Liverpool and Sunderland.",
-      "source": "Football365",
-      "url": "https://www.football365.com/match-preview/liverpool-vs-sunderland-prediction-wirtz-to-star-against-depleted-black-cats",
-      "publishedAt": "2026-11-30T21:26:46.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "380289a39b8e23",
-      "title": "Football Daily",
-      "summary": "Mark Chapman is joined by Chris Sutton, Andros Townsend and Rory Smith.",
+      "id": "390ff22eb28888",
+      "title": "Bullish Wilkinson says Wales can still reach World Cup",
+      "summary": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final first leg.",
       "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pqpyml?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-30T21:23:00.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football"
-      ]
-    },
-    {
-      "id": "da5c04e584a5cb",
-      "title": "VAR is not going to go away and it may have just done Manchester City a favour | Barney Ronay",
-      "summary": "Rather than bemoan a system that broadcasters love in age of endless content, City should use their rage over the Gyökeres incident to fuel their season “The monkey’s o...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/nov/30/var-is-not-going-to-go-away-and-it-may-have-just-done-manchester-city-a-favour",
-      "publishedAt": "2026-11-30T21:00:40.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Arsenal",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "89ef0cd8b796bb",
-      "title": "Three key questions as Lionesses' prepare for pivotal World Cup playoff",
-      "summary": "There are three questions looming over the England squad going into this must-win World Cup playoff against Ukraine.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13618501/lionesses-reporter-notebook-three-key-questions-ahead-of-pivotal-world-cup-playoff-with-ukraine",
-      "publishedAt": "2026-11-30T20:50:00.000Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-01T22:35:45.000Z",
       "category": "worldcup",
       "region": "england",
       "tags": [
@@ -223,25 +206,133 @@
       ]
     },
     {
-      "id": "ad0bcec0df3e67",
-      "title": "Chelsea insider reveals two summer signings ‘not respected’ as Alonso set for sack after Palace defeat",
-      "summary": "A Chelsea insider has revealed two summer signings are “not respected” by other members of the Blues squad as Alonso faces the sack should the Blues lose to Palace.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/chelsea-two-summer-signings-not-respected-alonso-sack-palace",
-      "publishedAt": "2026-11-30T20:41:48.000Z",
-      "category": "transfer",
+      "id": "fbd8770d0fc5f6",
+      "title": "Premier League news: Arteta insists Arsenal are ‘owed a lot’ over referee decisions",
+      "summary": "Manager points to several calls that have gone against Arsenal, while Xabi Alonso is wary of relegation scrap Continue reading...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/01/premier-league-news-mikel-arteta-arsenal-referees-liverpool-chelsea-everton",
+      "publishedAt": "2026-12-01T22:30:02.000Z",
+      "category": "league",
       "region": "england",
       "tags": [
+        "Football",
+        "Premier League",
+        "Arsenal",
         "Chelsea"
       ]
     },
     {
-      "id": "de92bc5fa95918",
-      "title": "Rio Ferdinand names Arsenal man as most ‘influential’ PL player as ‘Messi-esque’ star hailed after City draw",
-      "summary": "Rio Ferdinand named an Arsenal star as the most “influential” Premier League player after Arsenal’s 2-2 draw with Man City on Sunday.",
+      "id": "5cc6478012b855",
+      "title": "Highlights: Scotland 0-2 Sweden",
+      "summary": "Scotland face an uphill task in their Women's World Cup play-off after losing the first leg at home to Sweden.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/videos/c3wy0pqzv992o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-01T22:21:46.000Z",
+      "category": "worldcup",
+      "region": "england",
+      "tags": [
+        "World Cup"
+      ]
+    },
+    {
+      "id": "53c37cf7a9aa03",
+      "title": "Man Utd really could get relegated as Coventry, Ipswich proving Tottenham repeat won’t happen",
+      "summary": "Coventry City and Ipswich Town are proving that Manchester United could really get relegated this season without a get-out-of-jail-free card…",
       "source": "Football365",
-      "url": "https://www.football365.com/news/ferdinand-arsenal-influential-player-messi-esque-star",
-      "publishedAt": "2026-11-30T20:03:54.000Z",
+      "url": "https://www.football365.com/news/opinion-man-utd-relegated-coventry-ipswich-proving-tottenham-repeat-wont-happen",
+      "publishedAt": "2026-12-01T22:16:21.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "f3df98ff77842c",
+      "title": "Ireland win but Wales and Scotland beaten in World Cup qualifying play-offs",
+      "summary": "Wales were beaten 2-1 by Norway in the first leg of their Women's World Cup qualifying round two play-off first leg at the Cardiff City Stadium.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13618908/womens-world-cup-qualifying-play-offs-wales-and-scotland-beaten-but-republic-of-ireland-win-in-poland",
+      "publishedAt": "2026-12-01T22:00:00.000Z",
+      "category": "worldcup",
+      "region": "england",
+      "tags": [
+        "World Cup"
+      ]
+    },
+    {
+      "id": "aef0d467e87107",
+      "title": "Coventry move six points clear of drop zone with win over Ipswich",
+      "summary": "Coventry moved six points clear of the Premier League relegation zone as Brandon Thomas-Asante's double gave them a 2-0 win over fellow newly promoted side Ipswich.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/coventry-city-vs-ipswich-town/report/559568",
+      "publishedAt": "2026-12-01T22:00:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": "169c15d8fa324e",
+      "title": "Scotland face struggle to qualify for Women’s World Cup after Vinberg lifts Sweden",
+      "summary": "Scotland 0-2 Sweden (Olsson 42, Vinberg 81) Hosts not guaranteed place even if they win second leg Melissa Andreatta passionately insisted it is “only half-time” as she...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/01/scotland-sweden-womens-world-cup-playoff-first-leg-match-report",
+      "publishedAt": "2026-12-01T21:51:24.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Football",
+        "World Cup"
+      ]
+    },
+    {
+      "id": "6622325ff0fd1f",
+      "title": "Norway comeback sinks Wales in World Cup play-off",
+      "summary": "Watch highlights as Norway hit back to beat Wales in World Cup qualification in Cardiff.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c51k9p48l1zko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-01T21:39:47.000Z",
+      "category": "worldcup",
+      "region": "england",
+      "tags": [
+        "World Cup"
+      ]
+    },
+    {
+      "id": "c145aa7947b4a7",
+      "title": "Have England made most of lengthy World Cup qualification?",
+      "summary": "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-01T21:38:17.000Z",
+      "category": "worldcup",
+      "region": "england",
+      "tags": [
+        "World Cup"
+      ]
+    },
+    {
+      "id": "84c9681b1da3ba",
+      "title": "Republic of Ireland's first-leg display 'deserves credit' - Ward",
+      "summary": "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/articles/cwvg2k15nve0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-01T21:24:15.000Z",
+      "category": "worldcup",
+      "region": "england",
+      "tags": [
+        "World Cup"
+      ]
+    },
+    {
+      "id": "bd4a2e1f868703",
+      "title": "Brentford vs Arsenal prediction: The Gunners to drop points against in-form hosts",
+      "summary": "All the team news and predictions ahead of the Premier League clash between Brentford and Arsenal.",
+      "source": "Football365",
+      "url": "https://www.football365.com/match-preview/brentford-vs-arsenal-prediction-the-gunners-to-drop-points-against-in-form-hosts",
+      "publishedAt": "2026-12-01T20:48:12.000Z",
       "category": "transfer",
       "region": "england",
       "tags": [
@@ -250,163 +341,190 @@
       ]
     },
     {
-      "id": "c8ffee1fbc96d3",
-      "title": "Chelsea vs Crystal Palace prediction: Expect goals galore in London derby",
-      "summary": "All the team news and predictions ahead of the Premier League clash between Chelsea and Crystal Palace.",
-      "source": "Football365",
-      "url": "https://www.football365.com/match-preview/chelsea-vs-crystal-palace-prediction-expect-goals-galore-in-london-derby",
-      "publishedAt": "2026-11-30T20:03:18.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Chelsea"
-      ]
-    },
-    {
-      "id": "d51f55207ae266",
-      "title": "A World Cup walkover? Five big questions before England’s playoff against Ukraine | Suzanne Wrack",
-      "summary": "The Lionesses are firm favourites but Sarina Wiegman has much to ponder as injuries have opened the door for less experienced players Without wanting to be disrespectfu...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/nov/30/england-women-world-cup-playoff-ukraine-qualifiers-sarina-wiegman-lionesses",
-      "publishedAt": "2026-11-30T19:20:01.000Z",
-      "category": "worldcup",
-      "region": "england",
-      "tags": [
-        "Football",
-        "World Cup"
-      ]
-    },
-    {
-      "id": "2489c574e0c737",
-      "title": "BBC Women's Football Weekly",
-      "summary": "Ben Haines, Fran Kirby, Lisa Evans & Nia Jones preview a big week of World Cup play-offs!",
+      "id": "9dc730437f3dbe",
+      "title": "Football Daily",
+      "summary": "Reaction to Jason Wilcox's sacking from Manchester United.",
       "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pqplqd?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-30T19:14:00.000Z",
-      "category": "worldcup",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pqxdqh?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-01T20:11:00.000Z",
+      "category": "league",
       "region": "england",
       "tags": [
         "Football",
-        "World Cup"
-      ]
-    },
-    {
-      "id": "d961f4fc0e4ac6",
-      "title": "Man City complain about five incidents in draw at Arsenal",
-      "summary": "Manchester City have complained about five separate incidents from their 2-2 draw at Arsenal in a formal letter written to Pro Ref on Monday, Sky Sports News understands.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13618539/man-city-complain-to-pro-ref-about-five-separate-incidents-in-controversial-arsenal-draw",
-      "publishedAt": "2026-11-30T18:51:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Arsenal",
         "Manchester"
       ]
     },
     {
-      "id": "077e74ad319431",
-      "title": "The making of Yassir Zabiri: how Racing Santander found La Liga’s latest sensation",
-      "summary": "A chance conversation on a flight to Uruguay, a three-minute video and a loan move to northern Spain has transformed the career of the striker Lounging in his chair and...",
+      "id": "5c0a766ac5514c",
+      "title": "Wilcox the latest fall guy under Ratcliffe as exit exposes cracks at Manchester United | Jamie Jackson",
+      "summary": "Director of football was reduced to a well-paid minion by minority owner and his removal will not solve club’s ills Twenty-four hours before Jason Wilcox departed as di...",
       "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker",
-      "publishedAt": "2026-11-30T18:31:18.000Z",
+      "url": "https://www.theguardian.com/football/2026/dec/01/wilcox-the-latest-fall-guy-under-ratcliffe-as-exit-exposes-cracks-at-manchester-united",
+      "publishedAt": "2026-12-01T19:55:53.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "3abf34b1554147",
+      "title": "Erling Haaland: Man City star tells agents to close 2027 transfer for chosen next move – ‘time has come’",
+      "summary": "Manchester City superstar Erling Haaland has reportedly told his agents to ‘close’ a move to FC Barcelona in 2027.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/erling-haaland-man-city-star-tells-agents-close-2027-transfer-chosen-next-move",
+      "publishedAt": "2026-12-01T19:39:39.000Z",
       "category": "transfer",
+      "region": "england spain",
+      "tags": [
+        "Transfer",
+        "Manchester",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "42c012ee2b38af",
+      "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
+      "summary": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-01T19:34:05.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "ee0439222a5a56",
+      "title": "Brentford latest: Wilson ruled out of Arsenal game",
+      "summary": "Brentford latest: Wilson ruled out of Arsenal game",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/live-blog/12040/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "publishedAt": "2026-12-01T19:30:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "1fe03324424843",
+      "title": "England close on Women’s World Cup after Stanway double in Ukraine playoff",
+      "summary": "Ukraine 0-4 England (Olkhova 45og, Russo 63, Stanway 80 83) Stanway brace all but ensures place at Brazil 2027 England are 90 minutes away from securing their place at...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/01/ukraine-england-womens-world-cup-playoff-first-leg-match-report",
+      "publishedAt": "2026-12-01T19:09:55.000Z",
+      "category": "worldcup",
+      "region": "england",
+      "tags": [
+        "Football",
+        "World Cup"
+      ]
+    },
+    {
+      "id": "71ccac102ffb6e",
+      "title": "Man Utd: Three huge summer signings Wilcox wanted before Ratcliffe ‘killed transfers’ revealed",
+      "summary": "Jason Wilcox reportedly ‘wanted’ three marquee summer signings for Manchester United before Sir Jim Ratcliffe ‘killed transfers’.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-three-huge-summer-signings-wilcox-wanted-ratcliffe-killed-transfers-revealed",
+      "publishedAt": "2026-12-01T19:01:38.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "24e63a171cef3d",
+      "title": "England take control of World Cup destiny with dominant Ukraine win",
+      "summary": "England took control of their Women's World Cup qualifying campaign by beating Ukraine 4-0 in the first leg of their second-round play-off tie.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/ukraine-women-vs-england-women/report/578866",
+      "publishedAt": "2026-12-01T19:00:00.000Z",
+      "category": "worldcup",
+      "region": "england",
+      "tags": [
+        "World Cup"
+      ]
+    },
+    {
+      "id": "2d492097fa7f95",
+      "title": "Highlights: Northern Ireland beat Greece in friendly",
+      "summary": "Watch highlights as Northern Ireland beat Greece 4-1 in a friendly international at Inver Park.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm04wvn0n41po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-01T18:56:56.000Z",
+      "category": "league",
+      "region": "italy",
+      "tags": [
+        "Inter"
+      ]
+    },
+    {
+      "id": "204317520ac586",
+      "title": "Manager ins and outs - 2026-27",
+      "summary": "BBC Sport tracks all the manager ins and outs in the Premier League, Scottish Premiership, Women's Super League, English Football League and National League.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-01T18:16:46.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League"
+      ]
+    },
+    {
+      "id": "c7a7e16e7a2d7c",
+      "title": "Man Utd reach verdict on signing Richarlison in January as green light given to land Tottenham outcast",
+      "summary": "Manchester United reportedly have a green light to sign Tottenham Hotspur outcast Richarlison, but the deal will not happen in January.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-reach-verdict-signing-richarlison-january-green-light-tottenham-outcast",
+      "publishedAt": "2026-12-01T18:00:27.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "5a997731097a8b",
+      "title": "Paul Mitchell reaches decision on joining Man Utd to replace Wilcox as Pochettino picks successor",
+      "summary": "Paul Mitchell reportedly wants to replace former director of football Jason Wilcox at Manchester United in a potential double boost.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/mitchell-reaches-decision-joining-man-utd-replace-wilcox-pochettino-chooses-top-target",
+      "publishedAt": "2026-12-01T17:26:55.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "bf4b4303fded03",
+      "title": "'Bellingham would never lie' - Mourinho defends red card",
+      "summary": "Jose Mourinho says Jude Bellingham \"would never lie\" to him as Real Madrid hope to have his red card against Alaves overturned.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw7v2men5pnyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-01T17:21:50.000Z",
+      "category": "league",
       "region": "spain",
       "tags": [
-        "Football",
-        "La Liga"
+        "Real Madrid"
       ]
     },
     {
-      "id": "5a037b630fdeb8",
-      "title": "Tactics, January spending and financial fears as Man Utd face relegation fight",
-      "summary": "Manchester United are second bottom of the Premier League and haven't won since August - it is time to start thinking about what would happen if they went down?",
+      "id": "402e4464287411",
+      "title": "Chelsea fans 'entitled' to boo Fofana, says boss Alonso",
+      "summary": "Chelsea manager Xabi Alonso says their fans are \"entitled to those reactions\" after booing Wesley Fofana during Friday's loss at Nottingham Forest.",
       "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-30T18:28:53.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "5cf4ac320ca721",
-      "title": "Pochettino: We need to stop being toxic at Man Utd",
-      "summary": "Mauricio Pochettino has called on everyone at Manchester United to \"stop being toxic\".",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13618521/man-utd-boss-mauricio-pochettino-wants-to-rid-old-trafford-of-toxic-thinking-and-create-different-reality",
-      "publishedAt": "2026-11-30T18:23:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "2d5f35d855e69a",
-      "title": "Man City contact Pro Ref over five incidents in Arsenal draw",
-      "summary": "Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-30T18:08:40.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Arsenal",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "154d78db088f1b",
-      "title": "How to follow Women's World Cup play-off qualifiers on BBC",
-      "summary": "Our Ask Me Anything team tell you how to follow the Women's World Cup play-off qualifiers on the BBC.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm702rn9n4l4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-30T17:54:33.000Z",
-      "category": "worldcup",
-      "region": "england",
-      "tags": [
-        "World Cup"
-      ]
-    },
-    {
-      "id": "5682e45e0a5873",
-      "title": "New football project set up in honour of Diogo Jota",
-      "summary": "The project has been funded by the money raised by football fans after Jota's death.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyl102yz8po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-30T16:42:30.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football"
-      ]
-    },
-    {
-      "id": "e371265c6b6344",
-      "title": "Returning Grainger aims to prolong Wales' World Cup wait",
-      "summary": "Gemma Grainger came agonisingly close to taking Wales to their first Women's World Cup but now wants to end their hopes as Norway boss.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-30T16:42:14.000Z",
-      "category": "worldcup",
-      "region": "england",
-      "tags": [
-        "World Cup"
-      ]
-    },
-    {
-      "id": "bbfb22a98defcc",
-      "title": "Why Chelsea are backing Alonso despite another difficult run",
-      "summary": "Xabi Alonso's start at Chelsea has drawn comparisons to predecessor Liam Rosenior, but despite some concerns over performances and tactics, the club's hierarchy remain...",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv0l37ke4k7do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-30T16:33:34.000Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6gm3ny71ydxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-01T17:19:10.000Z",
       "category": "league",
       "region": "england",
       "tags": [
@@ -414,186 +532,59 @@
       ]
     },
     {
-      "id": "0508952d846a91",
-      "title": "Nice are enjoying a revival, but fans are still staying away",
-      "summary": "Six wins in the past eight league matches has left the president frustrated that fans only show up for big games By Get French Football News Nice’s 4-1 win against Troy...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/nov/30/ligue-1-nice-revival-season-fans-big-games",
-      "publishedAt": "2026-11-30T15:41:20.000Z",
-      "category": "league",
+      "id": "d09e642660f5f0",
+      "title": "Konsa relishing Saliba competition as Arteta faces 'headache'",
+      "summary": "Ezri Konsa has welcomed the healthy competition William Saliba will bring as he returns from injury - and says Mikel Arteta has a \"headache\" in terms of Arsenal centre-...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13618826/ezri-konsa-arsenal-defender-discusses-competition-with-the-returning-william-saliba-and-importance-of-mikel-arteta",
+      "publishedAt": "2026-12-01T17:11:00.000Z",
+      "category": "issue",
       "region": "england",
       "tags": [
-        "Football"
-      ]
-    },
-    {
-      "id": "15bc08fa046c7b",
-      "title": "Arsenal, Manchester City and the absurd pursuit of referee conspiracies",
-      "summary": "VAR creates an unrealistic expectation of perfection, but it’s also clear there’s a need for better decision-making Sign up for our free newsletter here Refereeing disc...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/nov/30/manchester-city-arsenal-premier-league-refereeing",
-      "publishedAt": "2026-11-30T15:30:07.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Soccer",
-        "Premier League",
         "Arsenal"
       ]
     },
     {
-      "id": "0cd46b07f64109",
-      "title": "Mauricio Pochettino warns Manchester United must halt ‘snowball’ of bad form",
-      "summary": "‘We need to improve in all areas,’ says head coach Two defenders and maybe a forward sought in January Mauricio Pochettino has called on Manchester United’s players to...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/nov/30/mauricio-pochettino-manchester-united-snowball-bad-form-january-signings",
-      "publishedAt": "2026-11-30T15:00:02.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Premier League",
-        "Liverpool",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "236ae4cc8fe08d",
-      "title": "Man Utd are in a relegation battle but can they adjust to that reality?",
-      "summary": "Manchester United are not too good to go down. But they are playing the football of a team who believe they are. That could be a problem if they are unable to adjust th...",
+      "id": "a665c1a74fd902",
+      "title": "Walker, 14, retains school title at Lakeside in just over seven minutes",
+      "summary": "Fourteen-year-old Jayden Walker defeated Owen Bryceland 5-0 to retain his International Darts School League (IDSL) Finals title at Lakeside on Tuesday.",
       "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13618326/man-utd-are-in-a-relegation-battle-under-mauricio-pochettino-but-are-not-playing-like-a-team-who-realise-it-time-to-adapt",
-      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "url": "https://www.skysports.com/darts/news/12040/13618807/jayden-walker-14-retains-international-darts-school-league-title-at-lakeside-with-unstoppable-performance",
+      "publishedAt": "2026-12-01T17:02:00.000Z",
       "category": "transfer",
-      "region": "england",
+      "region": "italy",
       "tags": [
-        "Football",
-        "Manchester"
+        "Inter"
       ]
     },
     {
-      "id": "24993a09a497e0",
-      "title": "Attempted murder investigation into Marseille violence",
-      "summary": "Bulgarian prosecutors open an attempted murder investigation after violence at a Europa League match between Levski Sofia and Marseille in France.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmlydkkg344ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-30T14:48:06.000Z",
-      "category": "issue",
-      "region": "france",
-      "tags": [
-        "Europa League"
-      ]
-    },
-    {
-      "id": "3f21595e2d11ba",
-      "title": "Richarlison reaches decision on joining Man Utd from Tottenham in January",
-      "summary": "Man Utd are ready to approach Spurs regarding a winter window swoop for Richarlison after the Brazilian indicated he’d love to join the Red Devils.",
+      "id": "e66c58d37fbf7a",
+      "title": "Chelsea: Petit reveals what he’s heard on internal chaos as squad do not respect two summer signings",
+      "summary": "Emmanuel Petit has revealed what he has heard about the behind-the-scenes issues at Chelsea regarding two summer signings.",
       "source": "Football365",
-      "url": "https://www.football365.com/news/richarlison-reaches-decision-joining-man-utd-from-tottenham-january",
-      "publishedAt": "2026-11-30T14:29:44.000Z",
+      "url": "https://www.football365.com/news/chelsea-petit-reveals-heard-internal-chaos-squad-do-not-respect-two-summer-signings",
+      "publishedAt": "2026-12-01T17:00:04.000Z",
       "category": "transfer",
       "region": "england italy",
       "tags": [
+        "Chelsea",
         "Inter"
       ]
     },
     {
-      "id": "70d880aac14dfd",
-      "title": "Man City star Erling Haaland digs out ‘bald’ cameraman with four-word order after Arsenal draw",
-      "summary": "Man City striker Erling Haaland told a “bald” cameraman to film the referee instead of him after they were held to a draw against Arsenal.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-city-erling-haaland-bald-cameraman-four-word-order-arsenal-gyokeres",
-      "publishedAt": "2026-11-30T14:23:59.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "c1a4d9a5795cf1",
-      "title": "Pochettino, Fofana and Palace slammed in Premier League winners and losers",
-      "summary": "Mauricio Pochettino, Wesley Fofana and Crystal Palace have had better weekends; it is better news for Brentford, Bournemouth and Oliver Glasner.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/premier-league-winners-losers-pochettino-fofana-palace-slammed",
-      "publishedAt": "2026-11-30T14:01:46.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "5f3a7933d55e66",
-      "title": "Premier League 2026/27 prize money calculated after Arsenal shatter record",
-      "summary": "Arsenal shattered the record for prize money earned in a single Premier League season, with Manchester United wasting a 2026/27 head start.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/premier-league-prize-money-table-2026-27",
-      "publishedAt": "2026-11-30T14:01:26.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Arsenal",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "b6bae910f56281",
-      "title": "Arsenal 2-2 Manchester City: a breathless and controversial cracker | Football Weekly – video",
-      "summary": "Max Rushden is joined by Barry Glendenning , Jonathan Wilson and Dan Bardell as Arsenal and Manchester City play out a 2-2 draw that ended with a controversial late dec...",
+      "id": "4a46c1e59b4cf4",
+      "title": "Clubs could receive vital windfalls for developing Champions League stars",
+      "summary": "Early proposals made for compensation scheme at EFC Well over 1,000 lower-league clubs could benefit The clubs which develop men’s Champions League stars could receive...",
       "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/video/2026/nov/30/arsenal-2-2-manchester-city-a-breathless-and-controversial-cracker-football-weekly-video",
-      "publishedAt": "2026-11-30T13:56:57.000Z",
-      "category": "league",
-      "region": "england",
+      "url": "https://www.theguardian.com/football/2026/dec/01/clubs-could-receive-vital-windfalls-for-developing-champions-league-stars",
+      "publishedAt": "2026-12-01T16:44:54.000Z",
+      "category": "ucl",
+      "region": "italy",
       "tags": [
         "Football",
-        "Arsenal",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "8a7f397d34f9e7",
-      "title": "Which Arsenal players have scored the most Premier League goals against the Big Six?",
-      "summary": "Kai Havertz has drawn level with Alexis Sanchez for Premier League goals scored against fellow Big Six teams for Arsenal.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/arsenal-top-scorers-games-premier-league-big-six-giroud-sanchez",
-      "publishedAt": "2026-11-30T13:53:45.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "feb1795b4cdeef",
-      "title": "Which Manchester City players have scored the most goals against the Big Six?",
-      "summary": "Erling Haaland has pipped Kevin de Bruyne for Manchester City Premier League goals against the Big Six, with an obvious leader in front.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/manchester-city-top-scorers-games-premier-league-big-six-aguero-haaland",
-      "publishedAt": "2026-11-30T13:52:25.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "a1b02f59331210",
-      "title": "Sutton's predictions v Radio 1 DJ Jack Saunders",
-      "summary": "BBC Sport football expert Chris Sutton takes on Radio 1 DJ Jack Saunders, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mvprw0r7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-30T13:47:22.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Premier League"
+        "Champions League",
+        "Uefa",
+        "Milan"
       ]
     }
   ],
