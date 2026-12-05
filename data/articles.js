@@ -1,5 +1,5 @@
 window.FOOTBALLDAY_DATA = {
-  "generatedAt": "2026-12-04T20:31:53.609Z",
+  "generatedAt": "2026-12-05T06:54:55.541Z",
   "windowDays": 7,
   "articles": [
     {
@@ -99,6 +99,149 @@ window.FOOTBALLDAY_DATA = {
       "pinned": true
     },
     {
+      "id": "ef11b44e3c3555",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your football knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr4gnv1ld82no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T06:53:35.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football"
+      ]
+    },
+    {
+      "id": "1c09e36396de63",
+      "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
+      "summary": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T06:47:58.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "3070be77f39104",
+      "title": "Liverpool ‘actively working’ on midfielder deal – Fabrizio Romano",
+      "summary": "Fabrizio Romano brings an update on Liverpool’s quest to convince a midfielder to continue to play at Anfield.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/alexis-mac-allister-new-liverpool-contract-fabrizio-romano-update",
+      "publishedAt": "2026-12-04T23:36:40.000Z",
+      "category": "transfer",
+      "region": "england italy",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "4c2b33dbd6bf4e",
+      "title": "European football: Bayern scrape past Paderborn as Bologna hand Roma first defeat",
+      "summary": "Olise strike helps Bayern reclaim top spot in Bundesliga Pobega earns Bologna 1-0 win against Roma in Serie A Bayern Munich scraped past promoted Paderborn 1-0 on Frida...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
+      "publishedAt": "2026-12-04T23:05:26.000Z",
+      "category": "league",
+      "region": "italy france germany",
+      "tags": [
+        "Football",
+        "Serie A",
+        "Bundesliga",
+        "Psg"
+      ]
+    },
+    {
+      "id": "76ab983c8bae94",
+      "title": "Papers: Real Madrid amused by Man Utd pursuit of highly-touted starlet",
+      "summary": "The top stories and transfer rumours from Saturday's newspapers...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk",
+      "publishedAt": "2026-12-04T23:00:00.000Z",
+      "category": "transfer",
+      "region": "spain",
+      "tags": [
+        "Transfer",
+        "Real Madrid"
+      ]
+    },
+    {
+      "id": "7d2520999dc487",
+      "title": "European giants eye Donnarumma - Saturday's gossip",
+      "summary": "Manchester City look to retain Gianluigi Donnarumma amid European interest, Liverpool weigh up whether to sign Ronald Araujo permanently and Napoli eye Aston Villa's Ta...",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T22:51:24.000Z",
+      "category": "transfer",
+      "region": "england italy",
+      "tags": [
+        "Liverpool",
+        "Manchester",
+        "Inter"
+      ]
+    },
+    {
+      "id": "de7e5056489ff5",
+      "title": "Van Dijk feels club museum visit helps players learn ‘good things and tragedy’ at Liverpool",
+      "summary": "Captain organised tour for entire first-team squad Trey Nyoni rewarded for form with six-year contract Virgil van Dijk has explained his thinking behind organising a vi...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/04/virgil-van-dijk-club-museum-visit-helps-players-learn-liverpool",
+      "publishedAt": "2026-12-04T22:34:18.000Z",
+      "category": "worldcup",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "8651af433bd2df",
+      "title": "Premier League news: Maresca tells Pro Ref to release tapes; Moyes restricted in hunt for striker",
+      "summary": "Enzo Maresca has called for the VAR audio recordings from last weekend’s Arsenal match to be released, while David Moyes says Everton need reinforcements up front Conti...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/04/premier-league-news-the-talk-manchester-city-arsenal-tottenham",
+      "publishedAt": "2026-12-04T22:31:02.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League",
+        "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "de5b8d71593fbe",
+      "title": "Saudi official Alalshikh to revive interest in Derby takeover",
+      "summary": "Saudi Arabia government official Turki Alalshikh prepares to revive his interest in completing a takeover of Championship side Derby County.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T21:58:19.000Z",
+      "category": "league",
+      "region": "italy",
+      "tags": [
+        "Inter"
+      ]
+    },
+    {
+      "id": "deec7370b7c77f",
+      "title": "Man Utd decide how much they want to sell Joshua Zirkzee in January",
+      "summary": "Manchester United are willing to sell Netherlands international forward Joshua Zirkzee in the January transfer window for a modest fee.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-decide-how-much-they-want-for-joshua-zirkzee-in-january",
+      "publishedAt": "2026-12-04T21:55:11.000Z",
+      "category": "transfer",
+      "region": "england italy",
+      "tags": [
+        "Transfer",
+        "Manchester",
+        "Inter"
+      ]
+    },
+    {
       "id": "73947767154332",
       "title": "Manchester United should be relegated. It would be good for football and good for the world | Barney Ronay",
       "summary": "The club is just an idea that used to feel irresistible. In reality it’s only there as long as anyone cares enough to make it work Are Manchester United in a relegation...",
@@ -164,86 +307,6 @@ window.FOOTBALLDAY_DATA = {
       "region": "england",
       "tags": [
         "Manchester"
-      ]
-    },
-    {
-      "id": "96ed31caf64fd3",
-      "title": "Pochettino says he doesn't have 'magic touch' to turn Man United around",
-      "summary": "Mauricio Pochettino has said he doesn't have a \"magic touch\" and insists it will take time to turn things around at Manchester United.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50684410/pochettino-no-magic-touch-turn-manchester-united-around",
-      "publishedAt": "2026-12-04T19:01:28.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "b168354c915bbd",
-      "title": "Senegal formally protest Morocco's wins at awards ceremony",
-      "summary": "Football officials of Africa men's champions Senegal said on Friday they filed a formal protest about Morocco's wins at the continent's annual awards ceremony",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50685604/senegal-formally-protest-morocco-wins-awards-ceremony",
-      "publishedAt": "2026-12-04T19:01:28.000Z",
-      "category": "league",
-      "region": "global",
-      "tags": [
-        "Football"
-      ]
-    },
-    {
-      "id": "1d3cb819e932d1",
-      "title": "Man City boss Maresca: Let fans hear audio of VAR decision-making",
-      "summary": "Enzo Maresca wants fans to hear the discussion between officials during VAR decisions after the controversial draw between Manchester City and Arsenal.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50683392/enzo-maresca-man-city-transfers",
-      "publishedAt": "2026-12-04T19:01:28.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Arsenal",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "34dda24ec6a433",
-      "title": "Yamal injury absence 'not easy' for Barcelona - Flick",
-      "summary": "Barcelona coach Hansi Flick says it will not be easy to manage December without Lamine Yamal after the forward was sidelined with a hamstring injury.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50684096/lamine-yamal-injury-barcelona-hansi-flick-la-liga",
-      "publishedAt": "2026-12-04T19:01:28.000Z",
-      "category": "issue",
-      "region": "spain",
-      "tags": [
-        "Barcelona"
-      ]
-    },
-    {
-      "id": "ae4f8140e13819",
-      "title": "Spain vs. Argentina at U17 World Cup, set up by Barça star",
-      "summary": "Young Barcelona star Ebrima Tunkara scored again as Spain beat Ireland to set up a grudge match with Argentina in the quarterfinal of the under-17 World Cup.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50683520/ebrima-tunkara-spain-argentina-17-world-cup-final",
-      "publishedAt": "2026-12-04T19:01:28.000Z",
-      "category": "worldcup",
-      "region": "spain",
-      "tags": [
-        "World Cup",
-        "Barcelona"
-      ]
-    },
-    {
-      "id": "08df164cc5c6b1",
-      "title": "🤔Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby",
-      "summary": "Tottenham Hotspur host Arsenal on Sunday in the 200th competitive match between the two clubs. So why isn't it the 200th North London derby?",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50663565/arsenal-tottenham-hotspur-north-london-derby",
-      "publishedAt": "2026-12-04T19:01:28.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Arsenal"
       ]
     },
     {
@@ -375,33 +438,6 @@ window.FOOTBALLDAY_DATA = {
       ]
     },
     {
-      "id": "f617722b87f3f2",
-      "title": "Man United's January transfer targets assessed: Who could help avoid relegation?",
-      "summary": "Manchester United are battling against relegation and need to use the January transfer window to land a center back, left back and forward. But which of those linked co...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50673819/manchester-united-premier-league-relegation-transfers-january",
-      "publishedAt": "2026-12-04T17:29:25.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Transfer",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "40af549e5a3c3d",
-      "title": "Pochettino's Manchester United nightmare is only getting worse",
-      "summary": "Mauricio Pochettino's poor start has compounded United's relegation fears.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league",
-      "publishedAt": "2026-12-04T17:29:24.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
       "id": "d675ed2a781e56",
       "title": "Alejandro Garnacho: Chelsea winger told only way to save his career with perfect next move after Villa",
       "summary": "Chelsea winger Alejandro Garnacho has been told the “only way” to save his career once his failed loan spell at Aston Villa ends.",
@@ -438,36 +474,6 @@ window.FOOTBALLDAY_DATA = {
       "region": "england",
       "tags": [
         "Arsenal"
-      ]
-    },
-    {
-      "id": "c9c5d837c28c2b",
-      "title": "Transfer rumors: Premier League trio line up for Paz",
-      "summary": "Manchester United, Manchester City and Arsenal are in regular contact with the representatives of Como midfielder Nico Paz. Transfer Talk has the latest.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz",
-      "publishedAt": "2026-12-04T16:42:23.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Transfer",
-        "Arsenal",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "251dded9ee1148",
-      "title": "Grading Premier League summer transfers: Which clubs, players have been hits?",
-      "summary": "With the midseason point ahead, Bill Connelly assesses which Premier League team has benefited the most from summer transfers, who has suffered far more than expected a...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50674582/premier-league-transfer-grades-ratings-analysis",
-      "publishedAt": "2026-12-04T16:41:39.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Transfer"
       ]
     },
     {
@@ -555,20 +561,6 @@ window.FOOTBALLDAY_DATA = {
       ]
     },
     {
-      "id": "de7e5056489ff5",
-      "title": "Van Dijk feels club museum visit helps players learn ‘good things and tragedy’ at Liverpool",
-      "summary": "Captain organised tour for entire first-team squad Trey Nyoni rewarded for form with six-year contract Virgil van Dijk has explained his thinking behind organising a vi...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/04/virgil-van-dijk-club-museum-visit-helps-players-learn-liverpool",
-      "publishedAt": "2026-12-04T15:32:24.000Z",
-      "category": "worldcup",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Liverpool"
-      ]
-    },
-    {
       "id": "eb957ace31faaa",
       "title": "Pochettino reveals two benchmarks keeping Cunha and Mbeumo out of Man Utd team",
       "summary": "Mauricio Pochettino has revealed why Matheus Cunha and Bryan Mbeumo are being overlooked by the Manchester United boss.",
@@ -592,6 +584,19 @@ window.FOOTBALLDAY_DATA = {
       "region": "england",
       "tags": [
         "Premier League"
+      ]
+    },
+    {
+      "id": "67fb774eac4fc3",
+      "title": "Fernandes needs to show calmness and manners with officials - Pochettino",
+      "summary": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T15:14:51.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Manchester"
       ]
     }
   ],
