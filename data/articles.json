@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:07:31.222Z",
+  "generatedAt": "2026-12-07T07:14:39.631Z",
   "windowDays": 7,
   "articles": [
     {
@@ -99,16 +99,224 @@
       "pinned": true
     },
     {
+      "id": "eaeb48535cfe51",
+      "title": "Are we finally seeing the best of De Zerbi's Spurs?",
+      "summary": "Match of the Day's Danny Murphy speaks on how impressive Tottenham Hotspur played against Arsenal.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crvg20e9pjnzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T00:03:40.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "2d30ff4f562930",
+      "title": "Can anyone catch Arsenal in Premier League title race?",
+      "summary": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip...",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T23:45:07.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "d989f726be00bd",
+      "title": "Football Daily",
+      "summary": "Joe Smith and Laurie Whitwell join Rick and Lloyd to discuss the Man United fan protests",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sounds/play/p0prvbqn?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T23:34:00.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football"
+      ]
+    },
+    {
+      "id": "3bc3cc9077ed53",
+      "title": "European football: Betis strike late to seal incredible 6-5 win over Atlético",
+      "summary": "Atlético and Real Madrid drop points in pursuit of Barça Fan clashes mar Dortmund win, Lazio draw with Atalanta Ez Abde struck in the final seconds to earn Real Betis a...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus",
+      "publishedAt": "2026-12-06T23:27:30.000Z",
+      "category": "league",
+      "region": "spain italy germany",
+      "tags": [
+        "Football",
+        "La Liga",
+        "Real Madrid",
+        "Juventus"
+      ]
+    },
+    {
+      "id": "80f8a255c8bd83",
+      "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
+      "summary": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T23:27:20.000Z",
+      "category": "ucl",
+      "region": "england",
+      "tags": [
+        "Champions League",
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "9abe01527cafdf",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T22:06:07.000Z",
+      "category": "ratings",
+      "region": "england",
+      "tags": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": "49a7148442b925",
+      "title": "‘Disguised funding’ and ‘unreliable witnesses’: Premier League’s full verdict on Manchester City’s rule breaches",
+      "summary": "The 958-page document of the commission considering the charges brought against City has shed more light on its findings On Sunday afternoon came the latest instalment...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/06/disguised-funding-and-unreliable-witnesses-premier-leagues-full-verdict-on-manchester-citys-rule-breaches",
+      "publishedAt": "2026-12-06T22:00:07.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "0fa0598063ded9",
+      "title": "Arsenal: Arteta told to stop ‘punishing’ Dowman as Williams-Barnett proves what could be",
+      "summary": "Alex Crook feels there’s a sense that Mikel Arteta is ‘punishing’ Max Dowman, but Tottenham teen Luca Williams-Barnett is proving why the talent should be starting for...",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/mikel-arteta-stop-punishing-max-dowman-luca-williams-barnett-tottenham",
+      "publishedAt": "2026-12-06T21:53:10.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "a5ee48f57c9ff9",
+      "title": "16 Conclusions from Tottenham 1-1 Arsenal: Kudus, LWB, Robertson, New Spurs and Old Arsenal",
+      "summary": "At the risk of getting splinters in the backside, is it okay to think that maybe both Spurs and Arsenal can feel quite good about a point?",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/spurs-1-1-arsenal-north-london-derby-draw-kudus-lwb-robertson",
+      "publishedAt": "2026-12-06T21:40:52.000Z",
+      "category": "transfer",
+      "region": "england italy",
+      "tags": [
+        "Arsenal",
+        "Inter"
+      ]
+    },
+    {
+      "id": "bd20b71009d5f4",
+      "title": "Kroupi on Arsenal's radar - Monday's gossip",
+      "summary": "Arsenal have Eli Junior Kroupi and Antonio Nusa on their radar, Bayern Munich are leading the race for Phil Foden, Chelsea want to keep hold of Estevao, plus more.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq5v75pgl4po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T21:38:23.000Z",
+      "category": "league",
+      "region": "england germany",
+      "tags": [
+        "Arsenal",
+        "Chelsea",
+        "Bayern"
+      ]
+    },
+    {
+      "id": "9bfe9e2e44189e",
+      "title": "Williams-Barnett’s roving menace for Spurs shakes risk-averse Arsenal | Barney Ronay",
+      "summary": "Tottenham’s sparkling teenager outshone attacking counterpart Max Dowman in a team full of ambition against the champions of caution Five in five, count ’em. Here he co...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/06/luca-williams-barnett-tottenham-arsenal-premier-league-mikel-arteta",
+      "publishedAt": "2026-12-06T21:36:37.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League",
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "7580ff99a6489e",
+      "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
+      "summary": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the t...",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T21:31:26.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "baa90c26750974",
+      "title": "Gary Neville on Man Utd fan protest",
+      "summary": "Gary Neville says the Manchester United supporters' protest \"must matter\" to the club's hierarchy and believes the scenes at Carrington will \"go down in folklore\".",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13620946/gary-neville-says-man-utd-fan-protest-will-go-down-in-history-and-must-have-had-an-impact-on-owners",
+      "publishedAt": "2026-12-06T21:30:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "7162b39805edc9",
+      "title": "Arteta defends Arsenal's winless run amid calls for January signings",
+      "summary": "Mikel Arteta has defended Arsenal's five-match winless streak - stating \"tell me a team in Europe that has lost just once by December\" - following the Premier League ch...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13620989/arsenal-boss-mikel-arteta-defends-gunners-five-match-winless-run-amid-calls-for-signings-in-january-transfer-window",
+      "publishedAt": "2026-12-06T21:15:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "a52f61b83c06d2",
+      "title": "Diogo Dalot ready to ditch Man Utd with sights set on Euro juggernaut move",
+      "summary": "Manchester United full-back Diogo Dalot is believed to be disillusioned with the project at the club and therefore wants to leave for a top European team, per an X acco...",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/diogo-dalot-ditch-man-united",
+      "publishedAt": "2026-12-06T20:32:05.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
       "id": "f8e7c221a9ab5b",
-      "title": "Gabriel late header rescues point for Arsenal against Spurs",
-      "summary": "Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham Hotspur. The Gunners extend their lead at th...",
+      "title": "Late Gabriel header rescues point for Arsenal against Spurs",
+      "summary": "Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham.",
       "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-06T20:00:11.000Z",
       "category": "league",
       "region": "england",
       "tags": [
-        "Premier League",
         "Arsenal"
       ]
     },
@@ -209,7 +417,7 @@
     },
     {
       "id": "bcc2af1d93179c",
-      "title": "Gabriel second-half header cancels out Kudus wonder strike in dramatic derby draw",
+      "title": "Gabriel cancels out Kudus wonder strike in dramatic derby draw",
       "summary": "FREE TO WATCH: Highlights from Spurs’ match against Arsenal in the Premier League.",
       "source": "Sky Sports Football",
       "url": "https://www.skysports.com/watch/video/13620940/spurs-1-1-arsenal-premier-league-highlights",
@@ -223,8 +431,8 @@
     },
     {
       "id": "8a8fdbfe4ef4f1",
-      "title": "Gabriel rescues derby point for Arsenal after Kudus’ spectacular Spurs strike",
-      "summary": "For the first time in a number of years, Tottenham brought hope into this bitter-neighbour spat. They were in form, Roberto De Zerbi’s methods taking effect and the que...",
+      "title": "Gabriel rescues derby point for Arsenal after Kudus’s spectacular Spurs strike",
+      "summary": "For the first time in a number of years, Tottenham brought hope into this bitter neighbour spat. They were in form, Roberto De Zerbi’s methods taking effect and the que...",
       "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/06/tottenham-arsenal-premier-league-match-report",
       "publishedAt": "2026-12-06T18:36:05.000Z",
@@ -263,22 +471,6 @@
       ]
     },
     {
-      "id": "3bc3cc9077ed53",
-      "title": "European football: Real Madrid held at Athletic Club after Tchouaméni sees red",
-      "summary": "Madrid trail Barça by eight points after 1-1 Bilbao draw Dortmund back on top; unbeaten Lazio rally to draw Real Madrid stumbled to a 1-1 draw at Athletic Club on Sunda...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus",
-      "publishedAt": "2026-12-06T18:24:13.000Z",
-      "category": "transfer",
-      "region": "spain italy germany",
-      "tags": [
-        "Football",
-        "Barcelona",
-        "Real Madrid",
-        "Juventus"
-      ]
-    },
-    {
       "id": "7bf583feedee37",
       "title": "Gabriel heads home Rice free-kick to equalise!",
       "summary": "Spurs vs Arsenal: Gabriel heads home Rice free-kick to equalise!",
@@ -292,19 +484,6 @@
       ]
     },
     {
-      "id": "65f19af896a64d",
-      "title": "Hamilton: Abu Dhabi a 'stark reminder' of 'big' Ferrari deficit",
-      "summary": "Lewis Hamilton says the season-ending Abu Dhabi Grand Prix was a \"stark reminder\" to Ferrari about the \"big deficit\" they need to close over the winter.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/f1/news/12040/13620688/lewis-hamilton-says-abu-dhabi-grand-prix-was-a-stark-reminder-of-big-ferrari-deficit-to-overcome-before-2027-formula-1-season",
-      "publishedAt": "2026-12-06T17:30:00.000Z",
-      "category": "transfer",
-      "region": "italy",
-      "tags": [
-        "Inter"
-      ]
-    },
-    {
       "id": "03ec156ce1e7cb",
       "title": "Man Utd told to make bold captaincy decision amid Bruno Fernandes ‘silly money’ claim",
       "summary": "Manchester United have been told to make a bold captaincy call amid claims on the future of incumbent Bruno Fernandes, with a number of links away from the club.",
@@ -315,19 +494,6 @@
       "region": "england",
       "tags": [
         "Manchester"
-      ]
-    },
-    {
-      "id": "2345ca970ce041",
-      "title": "Kudus acrobatic wonder strike fires Spurs ahead in the NLD!",
-      "summary": "Spurs vs Arsenal: Kudus acrobatic wonder strike fires Spurs ahead in the NLD!",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/watch/video/13620893/goal-m-kudus-37-tottenham-hotspur-1-0-arsenal",
-      "publishedAt": "2026-12-06T17:15:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Arsenal"
       ]
     },
     {
@@ -399,21 +565,6 @@
       ]
     },
     {
-      "id": "8d9c90ed07f090",
-      "title": "Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment",
-      "summary": "Document says ‘highest level’ at club knew about the scheme City: ruling has ‘clear material errors, of law, principle and fact’ The independent commission that found M...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment",
-      "publishedAt": "2026-12-06T14:51:44.000Z",
-      "category": "ratings",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Premier League",
-        "Manchester"
-      ]
-    },
-    {
       "id": "c95ec8bebbc3c2",
       "title": "All you need to know about 2027 Women's World Cup",
       "summary": "Our Ask Me Anything team take a look at everything you need to know for the 2027 Women's World Cup.",
@@ -427,20 +578,6 @@
       ]
     },
     {
-      "id": "be4ef37b407fe5",
-      "title": "Premier League releases full judgement behind Man City guilty verdict",
-      "summary": "Manchester City executives \"repeatedly lied\" to and \"sought to mislead\" an independent commission into financial irregularities against Premier League rules, according...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement",
-      "publishedAt": "2026-12-06T13:50:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Manchester"
-      ]
-    },
-    {
       "id": "d81c9e63380aa3",
       "title": "Iraola ‘does not fancy’ Liverpool duo with ‘green light’ arriving for first new signing",
       "summary": "Liverpool boss Andoni Iraola ‘does not fancy’ Wataru Endo with Monaco’s Lamine Camara being ‘extensively tracked’, says James Pearce.",
@@ -451,149 +588,6 @@
       "region": "england france",
       "tags": [
         "Liverpool"
-      ]
-    },
-    {
-      "id": "2a8c2bf4533939",
-      "title": "Ferguson endorses Man Utd appointing 52y/o transfer mastermind as Wilcox replacement",
-      "summary": "INEOS are reportedly looking to replace Jason Wilcox with a transfer chief who has been credited with several excellent signings",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-new-director-of-football-dougie-freedman-sir-alex-ferguson",
-      "publishedAt": "2026-12-06T13:41:26.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Transfer"
-      ]
-    },
-    {
-      "id": "1caf7437bdfc2b",
-      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-      "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T12:58:27.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "c057e3949792e3",
-      "title": "Liverpool: Romano reveals Bournemouth decision on selling Rayan to Reds in January",
-      "summary": "Liverpool could have to wait until the summer transfer window to sign Bournemouth forward Rayan, according to reports.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/liverpool-romano-decision-sell-rayan-january",
-      "publishedAt": "2026-12-06T12:23:38.000Z",
-      "category": "transfer",
-      "region": "england italy",
-      "tags": [
-        "Transfer",
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "7925eb0a8065f7",
-      "title": "Tottenham vs Arsenal prediction: Gunners to set a new record with another derby win",
-      "summary": "All the team news and predictions ahead of the Premier League clash between Tottenham and Arsenal.",
-      "source": "Football365",
-      "url": "https://www.football365.com/match-preview/tottenham-vs-arsenal-prediction-gunners-to-set-a-new-record-with-another-derby-win",
-      "publishedAt": "2026-12-06T12:17:43.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "7afefaf1099e25",
-      "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
-      "summary": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T11:59:19.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "8c9cbdbd595858",
-      "title": "Antonio Nusa picks between Arsenal, Man Utd and PSG",
-      "summary": "Arsenal, Manchester United and Paris Saint-Germain are interested in signing Norway international attacking midfielder Antonio Nusa from RB Leipzig.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/manchester-united-arsenal-psg-rb-leipzig-antonio-nusa-january-transfer-latest",
-      "publishedAt": "2026-12-06T11:52:22.000Z",
-      "category": "transfer",
-      "region": "england italy france germany",
-      "tags": [
-        "Arsenal",
-        "Manchester",
-        "Psg",
-        "Inter"
-      ]
-    },
-    {
-      "id": "b63cb95d4b3e88",
-      "title": "Liverpool set sights on Bayern Munich starter with £54m release clause",
-      "summary": "The Reds have joined Real Madrid and Barcelona in expressing interest in the 28-year-old star, as per a report",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/liverpool-transfer-news-dayot-upamecano-bayern-munich-54-million-release-clause",
-      "publishedAt": "2026-12-06T11:41:32.000Z",
-      "category": "transfer",
-      "region": "england spain italy germany",
-      "tags": [
-        "Liverpool",
-        "Barcelona",
-        "Real Madrid",
-        "Bayern"
-      ]
-    },
-    {
-      "id": "9206314844da5f",
-      "title": "What does missing World Cup mean for women's football in Scotland?",
-      "summary": "Amy Canavan explores the ramifications as a campaign full of promise ends in familiar frustration, with Scotland missing out on a place at the Women's World Cup.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T11:31:32.000Z",
-      "category": "worldcup",
-      "region": "england",
-      "tags": [
-        "Football",
-        "World Cup"
-      ]
-    },
-    {
-      "id": "496b847db73996",
-      "title": "Van Dijk makes mind up on Liverpool exit amid interest from Barcelona",
-      "summary": "Liverpool captain Virgil van Dijk is ready to stay at Anfield for at least another season amid interest from Barcelona, according to reports.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/liverpool-van-dijk-makes-mind-up-exit-barcelona",
-      "publishedAt": "2026-12-06T10:53:08.000Z",
-      "category": "transfer",
-      "region": "england spain italy",
-      "tags": [
-        "Liverpool",
-        "Barcelona",
-        "Inter"
-      ]
-    },
-    {
-      "id": "4f24ff09211945",
-      "title": "Avram Glazer concedes Manchester United protesting fans have the right to be ‘frustrated’",
-      "summary": "Coventry match kick-off was delayed by 95 minutes Co-owner refuses to say whether family will leave club Avram Glazer has said he did not blame Manchester United fans f...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/06/manchester-united-coventry-protest-glazer-family-jim-ratcliffe",
-      "publishedAt": "2026-12-06T10:51:43.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Manchester"
       ]
     }
   ],
