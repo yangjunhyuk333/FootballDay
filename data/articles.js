@@ -1,5 +1,5 @@
 window.FOOTBALLDAY_DATA = {
-  "generatedAt": "2026-12-08T17:55:39.400Z",
+  "generatedAt": "2026-12-09T03:30:33.564Z",
   "windowDays": 7,
   "articles": [
     {
@@ -99,6 +99,337 @@ window.FOOTBALLDAY_DATA = {
       "pinned": true
     },
     {
+      "id": "091baa91599869",
+      "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
+      "summary": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their...",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T00:07:34.000Z",
+      "category": "ucl",
+      "region": "england spain",
+      "tags": [
+        "Champions League",
+        "Manchester",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "f2d28d9415207f",
+      "title": "Football Daily",
+      "summary": "Kelly Cates hosts reaction to Tuesday’s Champions League games.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sounds/play/p0ps6r8z?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T23:56:00.000Z",
+      "category": "ucl",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Champions League"
+      ]
+    },
+    {
+      "id": "043edeede7cf53",
+      "title": "No protests, but no win - Man Utd continue with baby steps",
+      "summary": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T23:51:39.000Z",
+      "category": "ucl",
+      "region": "england germany",
+      "tags": [
+        "Champions League",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "50ba97f2856ef7",
+      "title": "Alarming stats highlight Man Utd's need for defensive signings in January",
+      "summary": "Manchester United's urgent need for defensive reinforcements in the January transfer window was laid bare in the 1-1 Champions League draw with RB Leipzig.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13621591/man-utd-1-1-rb-leipzig-alarming-defensive-stats-highlight-mauricio-pochettinos-need-for-signings-in-january-transfer-window",
+      "publishedAt": "2026-12-08T23:51:00.000Z",
+      "category": "transfer",
+      "region": "england germany",
+      "tags": [
+        "Champions League",
+        "Transfer",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "30bb0a91c5c4ef",
+      "title": "Champions League: Bayern Munich stunned in eight-goal Slavia Prague thriller",
+      "summary": "Czech side win first game in competition for 19 years AEK Athens and Galatasaray players clash in 3-3 draw Bayern Munich ’s hopes of booking a top-eight place in the Ch...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/08/champions-league-bayern-munich-stunned-in-eight-goal-slavia-prague-thriller",
+      "publishedAt": "2026-12-08T23:04:22.000Z",
+      "category": "ucl",
+      "region": "germany",
+      "tags": [
+        "Football",
+        "Bundesliga",
+        "Champions League",
+        "Bayern"
+      ]
+    },
+    {
+      "id": "433fa026b68a14",
+      "title": "Man Utd: Pochettino reveals Ferguson private chat on January transfers with ‘most important’ factor",
+      "summary": "New Manchester United boss Mauricio Pochettino has revealed that he has had a conversation with Sir Alex Ferguson about January transfers.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-pochettino-reveals-ferguson-private-chat-january-transfers-most-important-factor",
+      "publishedAt": "2026-12-08T22:56:07.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "6d9caffcef51b2",
+      "title": "Pochettino should ignore Man Utd DNA and go full firefighter for now",
+      "summary": "Mauricio Pochettino should risk making himself unpopular for now to be a long-term success at Manchester United…",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-1-1-rb-leipzig-champions-league-pochettino-defence",
+      "publishedAt": "2026-12-08T22:41:25.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "ab2a444e62e25a",
+      "title": "Papers: Liverpool 'increasingly likely' to re-sign defender",
+      "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13621710/liverpool-transfer-news-reds-increasingly-likely-to-re-sign-jarell-quansah-from-bayer-leverkusen-paper-talk",
+      "publishedAt": "2026-12-08T22:30:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer",
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "57415ef072fbef",
+      "title": "Man City have FFP reprieve but Barcelona loss proves painful outcome is inevitable",
+      "summary": "Manchester City have welcome respite in the Champions League, but they would be set for more pain in this competition even without the FFP saga…",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-city-have-ffp-reprieve-but-barcelona-loss-proves-painful-outcome-is-inevitable",
+      "publishedAt": "2026-12-08T22:22:31.000Z",
+      "category": "ucl",
+      "region": "england spain",
+      "tags": [
+        "Champions League",
+        "Manchester",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "aa118819bc3cbe",
+      "title": "Raphinha sinks Manchester City after Haaland makes impression at Barcelona",
+      "summary": "The best striker in the world isn’t even a striker, or so it goes, but there is still no stopping him. On the night when Erling Haaland made his Camp Nou debut and did...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-report",
+      "publishedAt": "2026-12-08T22:05:59.000Z",
+      "category": "ucl",
+      "region": "england spain",
+      "tags": [
+        "Football",
+        "Champions League",
+        "Manchester",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "f9c2296dbd8844",
+      "title": "Willan Pacho rescues European champions PSG to force Aston Villa draw",
+      "summary": "In the claret-and-blue corner, Prince William was on his feet applauding in the directors’ box when Leon ­Goretzka was withdrawn to a near-universal standing ovation on...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/08/aston-villa-paris-saint-germain-psg-champions-league-match-report",
+      "publishedAt": "2026-12-08T22:02:13.000Z",
+      "category": "league",
+      "region": "france germany",
+      "tags": [
+        "Football",
+        "Psg",
+        "Bayern"
+      ]
+    },
+    {
+      "id": "70dbf0ff2394b6",
+      "title": "Victor Montagliani to be re-elected unopposed as Concacaf president",
+      "summary": "Mexico is lone holdout of 41 federations to endorse Canadian opted not to challenge Infantino for Fifa job Victor Montagliani will be re-elected unopposed as president...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/08/victor-montagliani-reelected-concacaf-president",
+      "publishedAt": "2026-12-08T22:00:49.000Z",
+      "category": "worldcup",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Fifa"
+      ]
+    },
+    {
+      "id": "90da7347c5037d",
+      "title": "Raphinha fires Barcelona to statement victory over Man City",
+      "summary": "Barcelona delivered a statement of their Champions League credentials as Raphinha's winner secured a 2-1 victory over Manchester City.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/barcelona-vs-manchester-city/report/577689",
+      "publishedAt": "2026-12-08T22:00:00.000Z",
+      "category": "ucl",
+      "region": "england spain",
+      "tags": [
+        "Champions League",
+        "Manchester",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "6cd92d1127c674",
+      "title": "Late PSG leveller denies Villa memorable win",
+      "summary": "Aston Villa were cruelly denied a memorable Champions League win over Paris Saint-Germain as Willian Pacho's late goal earned the holders a 1-1 draw.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/aston-villa-vs-paris-saint-germain/report/577688",
+      "publishedAt": "2026-12-08T22:00:00.000Z",
+      "category": "ucl",
+      "region": "france",
+      "tags": [
+        "Champions League",
+        "Psg"
+      ]
+    },
+    {
+      "id": "986342f151b7c9",
+      "title": "Man Utd battle to valiant draw with RB Leipzig despite conceding 28 shots",
+      "summary": "Manchester United battled to a valiant 1-1 draw with RB Leipzig in the Champions League despite spending the majority of the game under immense pressure and conceding a...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/report/577691",
+      "publishedAt": "2026-12-08T22:00:00.000Z",
+      "category": "ucl",
+      "region": "england germany",
+      "tags": [
+        "Champions League",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "df1d0512428feb",
+      "title": "Jose's medal joke with Bernardo Silva over 2018 Premier League title",
+      "summary": "Jose Mourinho has told Bernardo Silva that \"he can give me his medal in the dressing room\" if Manchester City are stripped of their 2018 Premier League title.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13621684/man-city-verdicts-jose-mourinho-jokes-bernardo-silva-can-give-me-his-medal-if-club-stripped-of-2018-premier-league-title",
+      "publishedAt": "2026-12-08T21:10:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "5c01a40f2af2d4",
+      "title": "José Mourinho claims 2018 title should go to his Manchester United side after City verdict",
+      "summary": "‘I joke with Bernardo … he can give me his medal’ Madrid manager rails at ‘corruption’ favouring Barcelona José Mourinho believes the ­Premier League ought to consider...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/08/jose-mourinho-claims-2018-title-should-go-to-his-manchester-united-side-after-city-verdict",
+      "publishedAt": "2026-12-08T20:56:34.000Z",
+      "category": "ucl",
+      "region": "england spain",
+      "tags": [
+        "Football",
+        "Premier League",
+        "Champions League",
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "da4712edff51ef",
+      "title": "Man Utd: Damning real reasons Glazers decided to block Harry Kane, Declan Rice signings revealed",
+      "summary": "Former Manchester United assistant Steve McClaren claims the Glazer family had two reasons for not signing Harry Kane and Declan Rice in 2023.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-damning-real-reasons-glazers-decided-block-kane-rice-signings-revealed",
+      "publishedAt": "2026-12-08T19:55:53.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "4b3d23d64a89ee",
+      "title": "Arsenal told to sign Nusa over Vinicius as Romano claims January transfer to happen on one condition",
+      "summary": "Arsenal have been told to prioritise Antonio Nusa over Vinicius Junior, while Fabrizio Romano claims a January transfer could happen.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/arsenal-told-sign-nusa-vinicius-romano-claims-january-transfer-happen-one-condition",
+      "publishedAt": "2026-12-08T19:25:49.000Z",
+      "category": "transfer",
+      "region": "england italy",
+      "tags": [
+        "Transfer",
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "738699006f8c11",
+      "title": "‘We need to always remember Diogo’: Alisson’s Jota pledge before Anfield tribute",
+      "summary": "Liverpool and Porto to pay tribute before Champions League match Forward, who died in 2025, played for both clubs Alisson Becker has said football should always remembe...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/08/we-need-to-always-remember-diogo-alissons-jota-pledge-before-anfield-tribute",
+      "publishedAt": "2026-12-08T18:53:13.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Champions League",
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "31b76c5a1d04fd",
+      "title": "Emi Martinez fires brutal dig over Aston Villa exit, reveals real reason for Chelsea transfer – ‘it’s horrible’",
+      "summary": "Chelsea goalkeeper Emiliano Martinez has revealed the real reason behind his decision to leave Aston Villa in a remarkable interview.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/emi-martinez-fires-brutal-dig-aston-villa-exit-reveals-real-reason-chelsea-transfer-horrible",
+      "publishedAt": "2026-12-08T18:39:13.000Z",
+      "category": "transfer",
+      "region": "england italy",
+      "tags": [
+        "Transfer",
+        "Chelsea",
+        "Inter"
+      ]
+    },
+    {
+      "id": "6fffedd8bb05d2",
+      "title": "Keane in talks over New York City FC head coach job",
+      "summary": "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T18:38:32.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Soccer"
+      ]
+    },
+    {
+      "id": "acd4019c94ccb7",
+      "title": "Man Utd takeover: Glazer family to sell on one condition as Saudi bidders receive ‘sufficient encouragement’",
+      "summary": "The Glazer family have reportedly given potential bidders ‘sufficient encouragement’ about a potential full Manchester United takeover.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-takeover-glazer-family-sell-one-condition-saudi-bidders-encouragement",
+      "publishedAt": "2026-12-08T18:09:58.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
       "id": "becfc97cb04fdb",
       "title": "Man City FFP: Huge ‘concern’ over new investigation revealed amid ‘desire’ for action against owners",
       "summary": "A new report has revealed that some EFL clubs are ‘concerned’ about the potential impact of a new investigation against Manchester City.",
@@ -107,47 +438,6 @@ window.FOOTBALLDAY_DATA = {
       "publishedAt": "2026-12-08T17:32:51.000Z",
       "category": "issue",
       "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "4b8204eb0a68b0",
-      "title": "The emails that first revealed how Man City planned to falsify their accounts",
-      "summary": "Manchester City's plan to falsify their financial accounts was hatched at the start of 2010 when senior executives realised their expenditure was hugely outweighing the...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13621588/man-city-charges-the-emails-that-first-revealed-how-club-planned-to-falsify-their-accounts",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "category": "issue",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "7f2e4394eb6099",
-      "title": "Transfer rumors, news: Vinícius Júnior to leave Real Madrid for Arsenal?",
-      "summary": "Real Madrid would let Vinícius Júnior leave the club in January if they received an offer of €130 million. Transfer Talk has the latest.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal",
-      "publishedAt": "2026-12-08T16:59:34.000Z",
-      "category": "transfer",
-      "region": "england spain",
-      "tags": [
-        "Transfer",
-        "Arsenal",
-        "Real Madrid"
-      ]
-    },
-    {
-      "id": "3f1f136d1bc32a",
-      "title": "Man Utd fan group rules out protest before Leipzig game",
-      "summary": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campai...",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T16:59:05.000Z",
-      "category": "league",
-      "region": "england germany",
       "tags": [
         "Manchester"
       ]
@@ -164,145 +454,6 @@ window.FOOTBALLDAY_DATA = {
       "tags": [
         "Premier League",
         "Manchester"
-      ]
-    },
-    {
-      "id": "a9be2c99fed739",
-      "title": "One flaw for every Champions League front-runner: Why might they not win it all?",
-      "summary": "There's no obvious favorite to win the UEFA Champions League this season anymore.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50717378/champions-league-arsenal-barcelona-madrid-psg-bayern",
-      "publishedAt": "2026-12-08T16:44:55.000Z",
-      "category": "ucl",
-      "region": "global",
-      "tags": [
-        "Champions League",
-        "Uefa"
-      ]
-    },
-    {
-      "id": "ceb62d897f779e",
-      "title": "Champions League live updates: Barcelona host Man City in huge clash",
-      "summary": "Matchday 6 of the UEFA Champions League begins, with huge matches such as Barcelona vs. Manchester City and Paris Saint-Germain vs. Aston Villa.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
-      "publishedAt": "2026-12-08T16:44:55.000Z",
-      "category": "ucl",
-      "region": "england spain",
-      "tags": [
-        "Champions League",
-        "Uefa",
-        "Manchester",
-        "Barcelona"
-      ]
-    },
-    {
-      "id": "fcb6c1b144e576",
-      "title": "Rice pens new Arsenal contract as he seeks second Premier League title",
-      "summary": "Arsenal midfielder Declan Rice has signed a new long-term contract, the club confirmed on Tuesday.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50130964/declan-rice-arsenal-contract-premier-league",
-      "publishedAt": "2026-12-08T16:44:14.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "ba1616a9a03e7c",
-      "title": "Messi commits to Inter Miami's MLS sprint season amid possible move reports",
-      "summary": "Lionel Messi confirmed his commitment to Inter Miami for the 2027 sprint season, targeting two titles, including the Concacaf Champions Cup, early next year.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50718135/messi-reaffirms-inter-miami-commitment-2027-sprint-season",
-      "publishedAt": "2026-12-08T16:44:14.000Z",
-      "category": "league",
-      "region": "italy",
-      "tags": [
-        "Inter"
-      ]
-    },
-    {
-      "id": "a56838665d7875",
-      "title": "Real Madrid president Pérez ruptures Achilles, undergoes surgery",
-      "summary": "Florentino Pérez has undergone surgery on a ruptured Achilles tendon, Real Madrid have announced.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50721192/real-madrid-florentino-perez-achilles",
-      "publishedAt": "2026-12-08T16:44:14.000Z",
-      "category": "league",
-      "region": "spain",
-      "tags": [
-        "Real Madrid"
-      ]
-    },
-    {
-      "id": "a093602bec4a1c",
-      "title": "Arteta sidesteps questions about Vinícius Júnior's future",
-      "summary": "Mikel Arteta has sidestepped questions on Vinícius Júnior's future after Arsenal failed with a move to sign the Real Madrid winger last summer.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50722349/arsenal-vinicius-junior-real-madrid-transfer-rumours",
-      "publishedAt": "2026-12-08T16:44:14.000Z",
-      "category": "transfer",
-      "region": "england spain",
-      "tags": [
-        "Arsenal",
-        "Real Madrid"
-      ]
-    },
-    {
-      "id": "86c53d21b5952d",
-      "title": "Alisson confirms Liverpool contract talks, says club want him to stay",
-      "summary": "Alisson Becker has confirmed talks remain ongoing with Liverpool over a new contract and says the club have shown they want him to stay at Anfield.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50722249/alisson-liverpool-premier-league",
-      "publishedAt": "2026-12-08T16:44:14.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "b301c6791274b7",
-      "title": "FA Cup draw: United to face Chelsea in blockbuster tie, Liverpool get Forest",
-      "summary": "Mauricio Pochettino will return to Chelsea with his struggling Manchester United side in the third round of the FA Cup while Liverpool will face fellow Premier League o...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50715521/fa-cup-draw-liverpool-man-united-chelsea",
-      "publishedAt": "2026-12-08T16:44:14.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Chelsea",
-        "Liverpool",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "10efd271379781",
-      "title": "Pochettino: Man United pre-match plans unchanged after fan protest",
-      "summary": "Mauricio Pochettino has said Manchester United will stick to their pre-match plans before facing RB Leipzig despite having their preparations disrupted before playing C...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50714433/mauricio-pochettino-man-united-match-plans-fan-protest",
-      "publishedAt": "2026-12-08T16:44:14.000Z",
-      "category": "league",
-      "region": "england germany",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "74ddc038b073c7",
-      "title": "📈 Ranking every Women's World Cup mascot",
-      "summary": "As Zanara is revealed as the face of Brazil 2027, here's our ranking of every mascot ever used for a Women's World Cup, from worst to first.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027",
-      "publishedAt": "2026-12-08T16:44:14.000Z",
-      "category": "worldcup",
-      "region": "global",
-      "tags": [
-        "World Cup"
       ]
     },
     {
@@ -432,21 +583,6 @@ window.FOOTBALLDAY_DATA = {
       ]
     },
     {
-      "id": "651ccdad6da0cf",
-      "title": "Manchester United fan group rules out Carrington protest before Leipzig game",
-      "summary": "Pochettino says preparations will not change United face RB Leipzig in the Champions League The organisers of the protest at Manchester United’s training ground insist...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/08/manchester-united-fan-group-rules-out-carrington-protest-before-leipzig-game",
-      "publishedAt": "2026-12-08T15:28:39.000Z",
-      "category": "ucl",
-      "region": "england germany",
-      "tags": [
-        "Football",
-        "Champions League",
-        "Manchester"
-      ]
-    },
-    {
       "id": "d591718c5329a9",
       "title": "Premier League Power Rankings: Haaland top, Fernandes and Gabriel rise",
       "summary": "Football365’s Premier League Power Rankings return for 2026/27 and Manchester City striker Erling Haaland remains on top.",
@@ -472,128 +608,6 @@ window.FOOTBALLDAY_DATA = {
       "region": "england",
       "tags": [
         "Manchester"
-      ]
-    },
-    {
-      "id": "de02a86983d3d6",
-      "title": "Man Utd register interest in cheap eight-goal striker who ‘works like an animal’",
-      "summary": "Premier League giants Man Utd have registered their interest in signing Espanyol striker Roberto Fernandez, according to reports.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-register-interest-fernandez-espanyol-animal",
-      "publishedAt": "2026-12-08T15:01:49.000Z",
-      "category": "transfer",
-      "region": "england italy",
-      "tags": [
-        "Premier League",
-        "Inter"
-      ]
-    },
-    {
-      "id": "a46c69eee624e8",
-      "title": "Paul Scholes issues brutal verdict on Arsenal leading star and Mikel Arteta – ‘it’s f***ing boring’",
-      "summary": "Manchester United legend Paul Scholes has delivered a brutal assessment of Arsenal’s Martin Odegaard and Mikel Arteta.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/paul-scholes-issues-brutal-verdict-arsenal-leading-star-arteta-its-fing-boring",
-      "publishedAt": "2026-12-08T14:50:47.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Arsenal",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "a032866a9f2bd0",
-      "title": "Liverpool reach decisions on Alisson, Mamardashvili as Napoli put on red alert",
-      "summary": "The Reds have two top goalkeepers to choose from and have now made their decision, a report has revealed",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/liverpool-transfer-news-reach-decisions-alisson-mamardashvili-napoli-red-alert",
-      "publishedAt": "2026-12-08T14:50:26.000Z",
-      "category": "transfer",
-      "region": "england italy",
-      "tags": [
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "57deae6ce324fa",
-      "title": "Arsenal vs Real Madrid: Fabregas makes stunning Champions League prediction",
-      "summary": "Cesc Fabregas reckons Arsenal have a “big chance” to beat Real Madrid in their Champions League clash at the Emirates Stadium.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/arsenal-real-madrid-fabregas-champions-league-prediction",
-      "publishedAt": "2026-12-08T14:27:29.000Z",
-      "category": "ucl",
-      "region": "england spain",
-      "tags": [
-        "Champions League",
-        "Arsenal",
-        "Real Madrid"
-      ]
-    },
-    {
-      "id": "7b7e4ae83cd85e",
-      "title": "Man Utd: Huge claim on 2027 takeover revealed as Glazer family tipped to ‘sell the lot’ for two reasons",
-      "summary": "The Glazer family have been tipped to sell all of their Manchester United stakes in 2027 for two main reasons.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-huge-claim-2027-takeover-revealed-glazer-family-tipped-sell-lot-two-reasons",
-      "publishedAt": "2026-12-08T14:23:36.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "fc5c186773c117",
-      "title": "Florian Wirtz joins Morgan Rogers in Premier League top 10 for distance covered",
-      "summary": "Florian Wirtz and Morgan Rogers are putting in the graft to prove themselves worthy of their price tags…",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/premier-league-player-distance-covered-stats-top-10-2026-27",
-      "publishedAt": "2026-12-08T14:17:08.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "6a846a55b9383d",
-      "title": "Liverpool latest: Alisson reiterates desire to extend contract",
-      "summary": "Liverpool latest: Alisson reiterates desire to extend contract",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "publishedAt": "2026-12-08T14:00:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "a7ebaeae66ce88",
-      "title": "Man Utd: Poch starter has already agreed January transfer as director plans UK trip",
-      "summary": "Man Utd striker Joshua Zirkzee has already agreed a move to Serie A side Napoli in the January transfer window, according to reports.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-pochettino-already-agreed-january-transfer-director-flight",
-      "publishedAt": "2026-12-08T13:05:24.000Z",
-      "category": "transfer",
-      "region": "italy",
-      "tags": [
-        "Serie A",
-        "Transfer"
-      ]
-    },
-    {
-      "id": "7171e936e62953",
-      "title": "Football's hidden climate costs - could clubs go out of business?",
-      "summary": "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a...",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T12:54:30.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football"
       ]
     }
   ],
