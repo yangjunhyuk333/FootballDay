@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:49:25.981Z",
+  "generatedAt": "2026-12-16T05:44:21.179Z",
   "windowDays": 7,
   "articles": [
     {
@@ -99,80 +99,124 @@
       "pinned": true
     },
     {
-      "id": "c820e23acb3a8a",
-      "title": "Trent Alexander-Arnold: Romano reveals Liverpool decision on Anfield ‘comeback’ after exit call",
-      "summary": "Fabrizio Romano brings the latest on a potential Liverpool move for Real Madrid right-back Trent Alexander-Arnold in January.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/liverpool-real-madrid-fabrizio-romano-trent-alexander-arnold-update",
-      "publishedAt": "2026-12-15T09:45:33.000Z",
+      "id": "191f26a30fcda6",
+      "title": "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match",
+      "summary": "Fans throw stones and break windows as bus travels to stadium Spanish champions shrug off trouble to win 3-0 and advance Barcelona’s team bus was attacked before their...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/15/barcelona-bus-attacked-by-real-zaragoza-fans-on-way-to-copa-del-rey-match",
+      "publishedAt": "2026-12-15T23:32:39.000Z",
       "category": "transfer",
-      "region": "england spain italy",
+      "region": "spain",
       "tags": [
-        "Liverpool",
-        "Real Madrid"
-      ]
-    },
-    {
-      "id": "713914fd80d046",
-      "title": "Man Utd told price for first Pochettino signing after speedy star’s eye-catching display",
-      "summary": "Man Utd are interested in signing Viktoria Plzen full-back Amar Memic in the January transfer window, according to reports.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-price-first-pochettino-signing-memic-viktoria-plzen",
-      "publishedAt": "2026-12-15T09:39:46.000Z",
-      "category": "transfer",
-      "region": "italy",
-      "tags": [
-        "Transfer",
-        "Inter"
-      ]
-    },
-    {
-      "id": "a8ca0d909e31e2",
-      "title": "Which Premier League players are close to yellow-card suspensions?",
-      "summary": "A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T09:19:45.000Z",
-      "category": "issue",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "c47e5ddeaed88f",
-      "title": "Liverpool: Araujo now ‘has doubts’ about joining permanently as three giants circle",
-      "summary": "Liverpool loan star Ronald Araujo is having ‘doubts’ about leaving Barcelona and joining the Reds permanently, according to reports.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/liverpool-araujo-transfer-doubts-barcelona",
-      "publishedAt": "2026-12-15T08:51:01.000Z",
-      "category": "transfer",
-      "region": "england spain",
-      "tags": [
-        "Liverpool",
+        "Football",
         "Barcelona"
       ]
     },
     {
-      "id": "5a70f31cd19aff",
-      "title": "Man Utd will NOT be relegated but ‘ratty’ captain needs to go…",
-      "summary": "The consensus is that Manchester United will not get relegated, though they might have to get rid of Bruno Fernandes.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-not-relegated-bruno-fernandes-mailbox",
-      "publishedAt": "2026-12-15T08:38:07.000Z",
-      "category": "transfer",
+      "id": "e9e8af34e8eee8",
+      "title": "Cherki's perfect response serves as reminder of magical talent",
+      "summary": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T23:20:06.000Z",
+      "category": "league",
       "region": "england",
       "tags": [
         "Manchester"
       ]
     },
     {
-      "id": "7bc983c786f565",
-      "title": "Transfer Centre LIVE! Nusa, Stones, Man Utd latest ahead of January window",
-      "summary": "Transfer Centre LIVE! Nusa, Stones, Man Utd latest ahead of January window",
+      "id": "260f2cda231073",
+      "title": "'He's top of their wish list' - Ornstein provides update on Arsenal's Nusa pursuit",
+      "summary": "Speaking on Paper Talk, David Ornstein revealed Antonio Nusa is on top of Arsenal's Wishlist for attacking reinforcement.",
       "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "publishedAt": "2026-12-15T08:25:00.000Z",
+      "url": "https://www.skysports.com/watch/video/13624273/hes-top-of-their-arsenals-wishlist-david-ornstein-provides-update-on-mikel-artetas-sides-pursuit-for-antonio-nusa",
+      "publishedAt": "2026-12-15T23:13:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "0098985f4b516a",
+      "title": "Antonio Nusa reaches decision on joining Arsenal ASAP as ‘one thing for certain’ on Chelsea hijack",
+      "summary": "RB Leipzig standout Antonio Nusa reportedly decided to prioritise a move to Arsenal over Chelsea in the January transfer window.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/antonio-nusa-reaches-decision-joining-arsenal-asap-one-thing-certain-chelsea-hijack",
+      "publishedAt": "2026-12-15T22:54:31.000Z",
+      "category": "transfer",
+      "region": "england germany",
+      "tags": [
+        "Transfer",
+        "Arsenal",
+        "Chelsea"
+      ]
+    },
+    {
+      "id": "d6170a0ed2b502",
+      "title": "Prince William claims Premier League financial rules are ‘not fit for purpose’",
+      "summary": "Prince of Wales ‘frustrated’ by impact on Aston Villa Sale of Jacob Ramsey to Newcastle was ‘bitter pill’ The Prince of Wales has said Premier League financial rules ar...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/15/prince-william-claims-premier-league-financial-rules-are-not-fit-for-purpose",
+      "publishedAt": "2026-12-15T22:37:01.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League",
+        "Europa League",
+        "Transfer"
+      ]
+    },
+    {
+      "id": "7d6e297a95acaf",
+      "title": "Ex-Man Utd star makes huge relegation prediction as five January transfers demanded – ‘they have to’",
+      "summary": "Ex-Manchester United star Ashley Young thinks his former club will get relegated if they do not make five transfers in January.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/ex-man-utd-star-huge-relegation-prediction-five-january-transfers-demanded",
+      "publishedAt": "2026-12-15T22:33:15.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "9b76bf5e28ed3f",
+      "title": "Liverpool eye Newcastle's Willock - Wednesday's gossip",
+      "summary": "Newcastle midfielder Joe Willock is on Liverpool's radar, Arsenal are told the asking price for RB Leipzig's Antonio Nusa, Spurs consider forward options, plus more.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmpdwgznex4lo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T22:28:00.000Z",
+      "category": "league",
+      "region": "england germany",
+      "tags": [
+        "Arsenal",
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "198a7e851fa252",
+      "title": "'The new Cantona!?' - Given gives BOLD Cherki comparison to PL Hall of Famer",
+      "summary": "Shay Given gives bold Rayan Cherki comparison to Premier League Hall of Famer Eric Cantona after his Player-of-the-Match performance against Bradford in League Cup.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/watch/video/13624259/shay-given-gives-bold-rayan-cherki-comparison-to-premier-league-hall-of-famer-eric-cantona",
+      "publishedAt": "2026-12-15T22:14:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": "bc908a96e8e67a",
+      "title": "Tottenham ‘offered’ £84m striker as Jacobs reveals chances of January signing with top target chosen",
+      "summary": "Tottenham Hotspur have reportedly been ‘offered’ the chance to sign Porto striker Samu Omorodion in the January transfer window.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/tottenham-offered-84m-striker-jacobs-chances-january-signing-top-target-chosen",
+      "publishedAt": "2026-12-15T22:04:57.000Z",
       "category": "transfer",
       "region": "england",
       "tags": [
@@ -180,315 +224,26 @@
       ]
     },
     {
-      "id": "17f6439250bddc",
-      "title": "Arsenal reach Ollie Watkins transfer verdict as they decide to listen to offers for Gyokeres",
-      "summary": "Arsenal are reportedly ready to listen to offers for Viktor Gyokeres in January if they can get a deal for Ollie Watkins over the line.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/arsenal-ollie-watkins-transfer-verdict-gyokeres-decision",
-      "publishedAt": "2026-12-15T08:23:36.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Transfer",
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "7431c4b4d3b375",
-      "title": "Man Utd transfer news: Fabrizio Romano drops Scott McTominay update",
-      "summary": "Fabrizio Romano has revealed whether Scott McTominay could leave Napoli in the January transfer window, amid claims that Manchester United want to bring the midfielder...",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/scott-mctominay-manchester-united-napoli-update-fabrizio-romano-latest",
-      "publishedAt": "2026-12-15T08:08:06.000Z",
-      "category": "transfer",
-      "region": "england italy",
-      "tags": [
-        "Transfer",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "1f2ed8ba1d74c2",
-      "title": "Still no table-topping Arsenal players in Premier League XI of the season so far",
-      "summary": "Brighton have three players in the Premier League XI of the season so far, which is three more than Arsenal.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/premier-league-team-of-the-season-so-far-2026-27",
-      "publishedAt": "2026-12-15T08:07:35.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "ed6151effb7c68",
-      "title": "The Irishman thriving in Norway after leaving Liverpool",
-      "summary": "Trent Kone-Doherty speaks to BBC Sport about leaving Liverpool, his move to Norway and his ambitions to play for the Republic of Ireland.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T07:51:12.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "30a1e70be5f8c4",
-      "title": "Man Utd survival hope abounds in top 10 relegation-dodging January transfers",
-      "summary": "It might look like Manchester United are simply beyond hope, but Premier League history is littered with January-window-inspired great escapes.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-survival-top-10-relegation-beating-january-transfers",
-      "publishedAt": "2026-12-15T07:50:08.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Transfer",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "9840c0fe896419",
-      "title": "Arsenal reach decision on selling Kai Havertz to Bayern Munich amid Harry Kane injury",
-      "summary": "Arsenal are open to selling Kai Havertz to Bayern Munich if they can raise £65m to sell the Germany international, according to reports.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/arsenal-reach-decision-selling-havertz-bayern-munich-harry-kane-injury",
-      "publishedAt": "2026-12-15T07:38:40.000Z",
-      "category": "issue",
-      "region": "england italy germany",
-      "tags": [
-        "Arsenal",
-        "Bayern",
-        "Inter"
-      ]
-    },
-    {
-      "id": "83a3c88463e09b",
-      "title": "Carabao Cup quarter-finalists ranked by how much they should care",
-      "summary": "It’s Carabao Cup quarter-finals week. Eight teams remain, including six from the Premier League, but which of them should give a…",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/carabao-cup-quarter-finalists-ranked-how-much-should-go-for-it",
-      "publishedAt": "2026-12-15T07:29:43.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "432c81126803c1",
-      "title": "What has happened to Alexander Isak? Liverpool’s £125m striker looks a shadow of his Newcastle self",
-      "summary": "With no goals in his last five Premier League matches, is Liverpool’s Alexander Isak still an elite level striker?",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/alexander-isak-liverpool-125m-striker-shadow-newcastle",
-      "publishedAt": "2026-12-15T07:14:12.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "1d2c0067d66b9f",
-      "title": "How Premier League teams qualify for 2027/28 Champions League and Europa competitions",
-      "summary": "Nine Premier League teams have qualified for Europe in 2026/27. Could that happen again next season? It could actually be 11.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/how-premier-league-teams-qualify-for-2027-28-champions-league-and-europa-competitions",
-      "publishedAt": "2026-12-15T07:01:04.000Z",
-      "category": "ucl",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Champions League"
-      ]
-    },
-    {
-      "id": "bb27f36a923936",
-      "title": "Scottish Women's Football reported to Uefa over handling of bullying claims at club",
-      "summary": "The accusations relate to the actions of coaches at Gartcairn Women FC.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T06:21:58.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Uefa"
-      ]
-    },
-    {
-      "id": "b2c44a343f0414",
-      "title": "PSG rival Arsenal for Nusa - Tuesday's gossip",
-      "summary": "Arsenal will face competition from Paris St-Germain for RB Leipzig's Antonio Nusa, while Victor Osimhen is keen to join Manchester United.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T23:25:21.000Z",
-      "category": "league",
-      "region": "england france germany",
-      "tags": [
-        "Arsenal",
-        "Manchester",
-        "Psg"
-      ]
-    },
-    {
-      "id": "b755e89cf5bfc4",
-      "title": "Is unpredictable Premier League low on quality or harder than ever?",
-      "summary": "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T23:10:23.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "357afdfd48f9df",
-      "title": "Two big mistakes cost Spurs in defeat by Hull - De Zerbi",
-      "summary": "Tottenham manager Roberto De Zerbi says \"two big mistakes\" gifted Hull a 2-0 Premier League win at the MKM Stadium.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmkg5xp2r0wxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T23:06:09.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "4cdfec493f0378",
-      "title": "Who has made Troy's Premier League team of the week?",
-      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T23:05:20.000Z",
-      "category": "ratings",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "90ef12f1a827c0",
-      "title": "Hull punish Spurs' early errors to extend unbeaten run",
-      "summary": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper An...",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T22:32:57.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "4a9ed5bc6829b1",
-      "title": "Hull move sixth with big win over wasteful Spurs",
-      "summary": "FREE TO WATCH: Highlights from Hull City’s match against Tottenham Hotspur in the Premier League.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/watch/video/13623935/hull-city-2-0-spurs-premier-league-highlights",
-      "publishedAt": "2026-12-14T22:09:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "4cbf0e26f497eb",
-      "title": "'Brain team & the professor' - how Hull City are defying the odds",
-      "summary": "After Hull City beat Tottenham to move sixth, BBC Sport looks at how the Tigers have defied the odds since winning promotion to the Premier League.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T22:00:38.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "8caa7608c105e0",
-      "title": "Toothless Tottenham hand Hull win as Tigers move up to sixth",
-      "summary": "Surprise package Hull moved up to sixth in the Premier League with a 2-0 home win over toothless Tottenham, who gifted the Tigers their two goals.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/hull-city-vs-tottenham-hotspur/report/559589",
-      "publishedAt": "2026-12-14T22:00:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "e73e619c176f29",
-      "title": "Carragher slams Maguire for doing ‘one of the worst things in football’ – Man Utd trio right to be ‘furious’",
-      "summary": "Jamie Carragher has torn into Harry Maguire for doing “one of the worst things in football” on two occasions during Manchester United’s 2-1 defeat to Crystal Palace.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-trio-furious-maguire-one-of-worst-things-football-carragher",
-      "publishedAt": "2026-12-14T20:08:41.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "7558a703fb6060",
-      "title": "Carra: Man Utd must stop trying to play like a top team away from home",
-      "summary": "Jamie Carragher says Manchester United have to stop trying to play like a top team away from home if they are to improve their form after they lost at bottom club Cryst...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13623900/manchester-united-have-got-to-stop-playing-like-a-top-team-away-from-home-and-need-to-play-like-a-relegation-side-says-jamie-carragher",
-      "publishedAt": "2026-12-14T20:04:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "750fac712f3139",
-      "title": "Gerrard tells Arne Slot to keep his mouth shut after ex-Liverpool boss moans about Reds sacking",
-      "summary": "Steven Gerrard has advised Arne Slot to keep his thoughts to himself after the former Liverpool boss complained about his Anfield sacking.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/gerrard-arne-slot-keep-mouth-shut-ex-liverpool-boss-moaned-reds-sacking",
-      "publishedAt": "2026-12-14T19:30:06.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "bd82bddf6a5782",
-      "title": "Only two Fifa council members took chance to read World Cup sell-off documents",
-      "summary": "Viewing possible only in Zurich and with signing of NDA Hewitt and Montagliani the two from 35 eligible members Only two of 35 eligible Fifa council members read the co...",
+      "id": "598232b93d4210",
+      "title": "Cherki runs show as Manchester City rout 10-man Bradford to reach semis",
+      "summary": "As a third-tier club facing the modern day kings of the Carabao Cup, some old football truisms felt relevant to Bradford’s task: keep it tight, nothing silly early on,...",
       "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/14/only-two-fifa-council-members-took-chance-to-read-world-cup-sell-off-documents",
-      "publishedAt": "2026-12-14T19:00:01.000Z",
-      "category": "transfer",
+      "url": "https://www.theguardian.com/football/2026/dec/15/manchester-city-bradford-carabao-cup-quarter-final-match-report",
+      "publishedAt": "2026-12-15T22:00:26.000Z",
+      "category": "league",
       "region": "england",
       "tags": [
         "Football",
-        "World Cup",
-        "Fifa",
-        "Uefa"
+        "Manchester"
       ]
     },
     {
-      "id": "c391b959550ee2",
-      "title": "Pochettino slammed for ‘swanning around’ at Man Utd as Merson insists ‘I can keep this team up’",
-      "summary": "Paul Merson has ripped into Pochettino for “swanning around” at Old Trafford and insists Manchester United will “end up just being an also-ran team”.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/pochettino-slammed-swanning-around-mna-utd-merson-i-can-keep-this-team-up",
-      "publishedAt": "2026-12-14T18:39:19.000Z",
+      "id": "b8517528135032",
+      "title": "Man City hammer 10-man Bradford to reach Carabao Cup semis",
+      "summary": "Manchester City cruised into the semi-finals of the Carabao Cup as they hammered 10-man Bradford City 5-0.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/manchester-city-vs-bradford-city/report/579051",
+      "publishedAt": "2026-12-15T21:30:00.000Z",
       "category": "transfer",
       "region": "england",
       "tags": [
@@ -496,83 +251,186 @@
       ]
     },
     {
-      "id": "a90a85cc387733",
-      "title": "Charity renews calls for temporary concussion subs",
-      "summary": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.",
+      "id": "73aae792e633d4",
+      "title": "Man Utd choose top priority January signing as five transfer targets, five stars available for sale revealed",
+      "summary": "Manchester United have reportedly identified a leading left-back target for January among five potential signings and five players to sell.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-choose-top-priority-january-signing-five-transfer-targets-five-stars-sale-revealed",
+      "publishedAt": "2026-12-15T21:17:49.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "991408d224d1ac",
+      "title": "Chelsea latest: Blues unlikely to sign midfielder in January",
+      "summary": "Chelsea latest: Blues unlikely to sign midfielder in January",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "publishedAt": "2026-12-15T21:00:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Chelsea"
+      ]
+    },
+    {
+      "id": "afd12a0b357550",
+      "title": "Diallo asks for Fifa electoral commission chair to step down over neutrality worries",
+      "summary": "Bruno Chiomento is longstanding associate of Infantino Diallo letter calls for steps to guarantee fair election The Fifa presidential candidate Philippe Diallo has aske...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/15/diallo-asks-for-fifa-electoral-commission-chair-to-step-down-amid-neutrality-worries",
+      "publishedAt": "2026-12-15T20:52:32.000Z",
+      "category": "worldcup",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Fifa"
+      ]
+    },
+    {
+      "id": "0b485a7f623cbd",
+      "title": "Prince William criticises football finance regulations",
+      "summary": "The Prince of Wales criticises football's financial regulations, saying they are \"not fit for purpose\" for all clubs.",
       "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T18:33:28.000Z",
-      "category": "issue",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmz6q50np066o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T20:35:36.000Z",
+      "category": "league",
       "region": "england",
       "tags": [
         "Football"
       ]
     },
     {
-      "id": "9ffe451021c49f",
-      "title": "Champions League jeopardy - Women's Football Weekly podcast",
-      "summary": "Was WSL rivalry between Chelsea and London City Lionesses built up too soon?",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pt7dsp?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T18:09:00.000Z",
+      "id": "4971802e1e73b5",
+      "title": "Football latest: Toney breaks Ronaldo's SPL season-scoring record",
+      "summary": "Football latest: Toney breaks Ronaldo's SPL season-scoring record",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/live-blog/12040/12507208/football-latest-news-gossip",
+      "publishedAt": "2026-12-15T20:00:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Football"
+      ]
+    },
+    {
+      "id": "d51eb8ec7b3018",
+      "title": "Victor Osimhen responds to Man Utd interest amid claim he has said yes on joining – ‘really p*ssed off’",
+      "summary": "Galatasaray striker Victor Osimhen has responded to reports suggesting he is in favour of joining Manchester United.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/victor-osimhen-responds-to-man-utd-interest-claim-said-yes-joining-really-pssed-off",
+      "publishedAt": "2026-12-15T18:35:01.000Z",
+      "category": "transfer",
+      "region": "england italy",
+      "tags": [
+        "Manchester",
+        "Inter"
+      ]
+    },
+    {
+      "id": "f44357215217bf",
+      "title": "2026/27 Premier League player stats: Doku most dribbles, Tzolakis most saves, Haaland top scorer",
+      "summary": "From goals prevented to expected goals, we have the leaders (or losers) across a whopping 41 metrics, last updated after matchday 15.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/premier-league-player-stats-leaders-2026-27-season",
+      "publishedAt": "2026-12-15T18:03:20.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": "af507bf44704db",
+      "title": "Liverpool reach decision on signing Newcastle star in January after Reds make contact for shock signing",
+      "summary": "Liverpool have reportedly reached a verdict on whether to sign Newcastle United star Joe Willock in January after making contact.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/liverpool-reach-decision-signing-newcastle-star-january-reds-contact-shock-signing",
+      "publishedAt": "2026-12-15T18:01:29.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "1bb77a47c1ca45",
+      "title": "Carpenter ready for Chelsea's ‘must-win’ match in Champions League",
+      "summary": "Carpenter ready for Chelsea's ‘must-win’ match in Champions League",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/live-blog/12040/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
       "category": "ucl",
       "region": "england",
       "tags": [
-        "Football",
         "Champions League",
         "Chelsea"
       ]
     },
     {
-      "id": "ad7fd2f993e9f5",
-      "title": "Vinicius Junior: Euro expert drops Real Madrid ‘divorce’ bombshell as Arsenal set new asking price",
-      "summary": "Vinicius Junior and Real Madrid are poised for an “amicable divorce” according to European football expert Andy Brassell.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/vinicius-junior-european-expert-real-madrid-divorce-coming-arsenal-new-asking-price",
-      "publishedAt": "2026-12-14T17:38:19.000Z",
-      "category": "transfer",
-      "region": "england spain",
-      "tags": [
-        "Football",
-        "Arsenal",
-        "Real Madrid"
-      ]
-    },
-    {
-      "id": "5a6492b8500e6c",
-      "title": "Papers: PSG join race for Arsenal target Nusa",
-      "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13623854/arsenal-transfer-news-psg-join-race-for-gunners-target-rb-leipzig-winger-antonio-nusa-paper-talk",
-      "publishedAt": "2026-12-14T17:18:00.000Z",
-      "category": "transfer",
-      "region": "england france",
-      "tags": [
-        "Transfer",
-        "Arsenal",
-        "Psg"
-      ]
-    },
-    {
-      "id": "1dba9da22ae16a",
-      "title": "Getafe’s bad boys have lost their bite – and José Bordalás is losing patience",
-      "summary": "Club’s once-distinctive identity is unravelling and the man who made them Spain’s great footballing disruptors is struggling to recognise his own team “That’s football,...",
+      "id": "61151558d1d209",
+      "title": "Rui Pinto to lose safe house after Portuguese authorities confirm end of protected status",
+      "summary": "Whistleblower had appealed against initial decision He exposed financial wrongdoing at Manchester City Rui Pinto is to lose the protection afforded to him by the Portug...",
       "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/14/jose-bordalas-getafe-crisis-relegation-la-liga",
-      "publishedAt": "2026-12-14T17:09:41.000Z",
+      "url": "https://www.theguardian.com/football/2026/dec/15/rui-pinto-lose-safe-house-portuguese-authorities-end-protected-witness-status-whistleblower-manchester-city",
+      "publishedAt": "2026-12-15T17:54:46.000Z",
       "category": "league",
       "region": "england",
       "tags": [
-        "Football"
+        "Football",
+        "Manchester"
       ]
     },
     {
-      "id": "ec854d1bd92f3c",
-      "title": "Man City FFP: Lord Pannick delivers bullish three-word appeal message as PL told to fear relegation",
-      "summary": "Man City lawyer Lord Pannick KC delivered a bullish three-word message as City’s appeal against their 114 breaches of Premier League rules began on Monday.",
+      "id": "1580658061bbc2",
+      "title": "Liverpool vs Bournemouth prediction: Gakpo to fire Reds into the Carabao Cup semi-finals",
+      "summary": "All the team news and predictions ahead of the Carabao Cup quarter-final clash between Liverpool and Bournemouth.",
       "source": "Football365",
-      "url": "https://www.football365.com/news/man-city-ffp-lord-pannish-bullish-three-word-appeal-message-man-utd-relegation-fears",
-      "publishedAt": "2026-12-14T16:46:16.000Z",
+      "url": "https://www.football365.com/match-preview/liverpool-vs-bournemouth-prediction-gakpo-to-fire-reds-into-the-carabao-cup-semi-finals",
+      "publishedAt": "2026-12-15T17:50:37.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "7c36e0b1577001",
+      "title": "Man Utd takeover: Expected Glazers exit date revealed in ‘most likely scenario’ amid Ratcliffe ‘agreement’",
+      "summary": "The Glazer family could reportedly be gone from Manchester United next summer, with a full sale currently the ‘most likely scenario’.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-takeover-expected-glazers-exit-date-most-likely-ratcliffe-agreement",
+      "publishedAt": "2026-12-15T17:05:16.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "e4d51dfe1475be",
+      "title": "Why Liverpool and Iraola must restore Anfield fear factor",
+      "summary": "Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T16:58:53.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "d591718c5329a9",
+      "title": "Premier League Power Rankings: Odegaard, Jackson, Wirtz rise; Fernandes drops again",
+      "summary": "Erling Haaland has topped the Premier League Power Rankings since day one of 2026/27, keeping Declan Rice at bay.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/premier-league-power-rankings-2026-27-haaland",
+      "publishedAt": "2026-12-15T16:50:41.000Z",
       "category": "transfer",
       "region": "england",
       "tags": [
@@ -580,18 +438,157 @@
       ]
     },
     {
-      "id": "ff461fbea89af5",
-      "title": "Man Utd given John Stones transfer on a plate as Sky Sports confirm deal on",
-      "summary": "Man Utd have been gifted a golden chance to sign John Stones after Sky Sports confirmed Inter Milan have opened the doors to the centre-back’s sale in January",
+      "id": "d0db66f00e65e1",
+      "title": "Man Utd gearing up for Barcelona swap deal as Lisandro Martinez is done",
+      "summary": "Manchester United are reportedly willing to allow Lisandro Martinez to head to Barcelona if they can get one of the Spanish side’s stars in return.",
       "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-john-stones-transfer-sky-sports-confirm-deal-on",
-      "publishedAt": "2026-12-14T16:20:55.000Z",
+      "url": "https://www.football365.com/news/man-utd-lisandro-martinez-alejandro-balde-swap",
+      "publishedAt": "2026-12-15T16:44:40.000Z",
+      "category": "transfer",
+      "region": "england spain",
+      "tags": [
+        "Manchester",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "99368f212b499d",
+      "title": "Liverpool reach verdict on selling Virgil van Dijk in January and signing Ronald Araujo permanently",
+      "summary": "Journalist Gianluca Di Marzio has revealed Liverpool’s stance on selling Virgil van Dijk in January and signing Ronald Araujo permanently.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/liverpool-reach-verdict-selling-van-dijk-in-january-signing-araujo-permanently",
+      "publishedAt": "2026-12-15T16:14:20.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "b8e95124d0318d",
+      "title": "Papers: Man Utd ponder £70m move for Championship striker",
+      "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13624147/man-utd-transfer-news-middlesbrough-striker-will-lankshear-monitored-ahead-of-70m-january-move-paper-talk",
+      "publishedAt": "2026-12-15T16:13:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer"
+      ]
+    },
+    {
+      "id": "7a71a02584413d",
+      "title": "Tottenham plans to raid rivals Chelsea for Estevao revealed – report",
+      "summary": "Tottenham reportedly have plans to go after Chelsea winger Estevao amid the chase for him from a number of top sides ahead of January.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/tottenham-plans-raid-chelsea-estevao-revealed",
+      "publishedAt": "2026-12-15T15:27:29.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Chelsea"
+      ]
+    },
+    {
+      "id": "1e789518349ef4",
+      "title": "Man Utd target stunning £70m deal for on-fire striker with 18 goals this season",
+      "summary": "United are prepared to sell Joshua Zirkzee, and a report has suggested that a lethal centre-forward could replace the Dutchman this winter",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-transfer-news-will-lankshear-middlesbrough-january-striker-deal",
+      "publishedAt": "2026-12-15T15:18:55.000Z",
       "category": "transfer",
       "region": "italy",
       "tags": [
+        "Inter"
+      ]
+    },
+    {
+      "id": "927bb15c4fc286",
+      "title": "Hurry up and wait: twin burden of speed and accuracy puts VAR on the spot | William Ralston",
+      "summary": "The Premier League is driving to speed up decision-making but a top VAR says time pressure can contribute to mistakes Judging by Bastian Dankert’s grin, you would think...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/15/video-assistant-referees-var-speed-accuracy-football-var",
+      "publishedAt": "2026-12-15T15:18:51.000Z",
+      "category": "worldcup",
+      "region": "england italy",
+      "tags": [
+        "Football",
+        "Premier League",
+        "Champions League",
+        "World Cup"
+      ]
+    },
+    {
+      "id": "22e3651ee8e5b3",
+      "title": "Keep it tight? There are more early goals than ever in this Premier League season | Andrew Beasley",
+      "summary": "Risky high lines are proving costly – and Ipswich give themselves more mountains to climb than anyone else You cannot afford to arrive late to a Premier League game. Th...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/15/keep-it-tight-there-are-more-early-goals-than-ever-in-this-premier-league-season",
+      "publishedAt": "2026-12-15T15:15:27.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League"
+      ]
+    },
+    {
+      "id": "3f22eec3d869cd",
+      "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
+      "summary": "Forward has been out since April after rupturing tendon Van Dijk and Gravenberch to miss Bournemouth tie Andoni Iraola has said Hugo Ekitiké is taking longer than expec...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola",
+      "publishedAt": "2026-12-15T15:03:39.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Champions League",
+        "World Cup",
+        "Transfer"
+      ]
+    },
+    {
+      "id": "98972e03b93acc",
+      "title": "Man Utd told £10m offer for potential new full-back in January would be accepted",
+      "summary": "Manchester United have reportedly been informed that they can sign a new full-back for only £10m in the January transfer window.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-told-10m-offer-new-full-back-january-accepted",
+      "publishedAt": "2026-12-15T14:48:54.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
         "Transfer",
-        "Inter",
-        "Milan"
+        "Manchester"
+      ]
+    },
+    {
+      "id": "15e77759975821",
+      "title": "Spurs softened up by Tigers and what next for Trent in Madrid? | Football Weekly – video",
+      "summary": "Max Rushden is joined by Barry Glendenning , Lars Sivertsen and Archie Rhind-Tutt to discuss Monday’s Premier League game, and the latest from around Europe Continue re...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/video/2026/dec/15/spurs-softened-up-by-tigers-and-what-next-for-trent-in-madrid-football-weekly-video",
+      "publishedAt": "2026-12-15T14:39:00.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League"
+      ]
+    },
+    {
+      "id": "609e1cc27e5b62",
+      "title": "Erling Haaland: Reliable journalist reveals stunning Man City exit update after Pimienta talks",
+      "summary": "Man City striker Erling Haaland is ‘open to joining’ Barcelona with the Norway international ‘not ruling out a move next summer’.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/erling-haaland-reliable-journalist-stunning-man-city-exit-update-pimienta-talks",
+      "publishedAt": "2026-12-15T14:37:26.000Z",
+      "category": "transfer",
+      "region": "spain italy",
+      "tags": [
+        "Barcelona",
+        "Inter"
       ]
     }
   ],
