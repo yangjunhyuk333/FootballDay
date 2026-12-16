@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:54:04.956Z",
+  "generatedAt": "2026-12-16T23:52:26.828Z",
   "windowDays": 7,
   "articles": [
     {
@@ -99,6 +99,247 @@
       "pinned": true
     },
     {
+      "id": "eb4ea26abdca94",
+      "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
+      "summary": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T23:24:15.000Z",
+      "category": "league",
+      "region": "england germany",
+      "tags": [
+        "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "f50a2ea8975226",
+      "title": "Redknapp: Nyoni could be Liverpool's No 6 for next decade",
+      "summary": "Jamie Redknapp believes Trey Nyoni is already making himself \"almost indispensable\" in the Liverpool midfield and has tipped the teenager to establish himself as the cl...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13624655/trey-nyoni-could-be-liverpools-no-6-for-next-decade-after-outstanding-performance-vs-bournemouth-says-jamie-redknapp",
+      "publishedAt": "2026-12-16T23:11:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "2522c3594a5940",
+      "title": "Papers: Man Utd make Dortmund defender prime January target",
+      "summary": "The top stories and transfer rumours from Thursday's newspapers...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13624651/xxxx-paper-talk",
+      "publishedAt": "2026-12-16T23:00:00.000Z",
+      "category": "transfer",
+      "region": "germany",
+      "tags": [
+        "Transfer"
+      ]
+    },
+    {
+      "id": "61fcfb159ed901",
+      "title": "Rio Ngumoha struggles highlighted by superb Liverpool pair in Bournemouth victory",
+      "summary": "James McConnell and Trey Nyoni were superb in midfield for Liverpool, but it’s time we had a chat about Rio Ngumoha…",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/opinion-rio-ngumoha-struggles-highlighted-superb-liverpool-pair-bournemouth-victory",
+      "publishedAt": "2026-12-16T22:23:33.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "d7603e6dd683d2",
+      "title": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
+      "summary": "Manchester City had to settle for a playoff spot despite concluding the league phase in the Women’s Champions League with a solid victory over Austria Vienna, as wins f...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
+      "publishedAt": "2026-12-16T22:02:35.000Z",
+      "category": "worldcup",
+      "region": "england germany",
+      "tags": [
+        "Football",
+        "Champions League",
+        "Chelsea",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "5c4581620d1dd0",
+      "title": "Man City drop into WCL play-offs despite Austria Wien victory",
+      "summary": "Man City dropped into the Women's Champions League play-offs for a place in the quarter-finals despite a 3-0 win over Austria Wien at the Joie Stadium.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/manchester-city-women-vs-austria-wien-women/report/578280",
+      "publishedAt": "2026-12-16T22:00:00.000Z",
+      "category": "ucl",
+      "region": "england",
+      "tags": [
+        "Champions League"
+      ]
+    },
+    {
+      "id": "4bc0169c2e2f1c",
+      "title": "Chelsea emphatically secure WCL quarters spot with big win in Belgium",
+      "summary": "Chelsea sealed an automatic spot in the Women's Champions League quarter-finals with an emphatic 4-0 win at OH Leuven to finish third in the league phase standings.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/oud-heverlee-leuven-ladies-vs-chelsea-women/report/578281",
+      "publishedAt": "2026-12-16T22:00:00.000Z",
+      "category": "ucl",
+      "region": "england",
+      "tags": [
+        "Champions League",
+        "Chelsea"
+      ]
+    },
+    {
+      "id": "ca31cc8442fb31",
+      "title": "Russo nets hat-trick as Arsenal earn place in WCL knockout play-offs",
+      "summary": "Alessia Russo scored a hat-trick as Arsenal ended the league phase of the Women's Champions League in style with a 6-1 win at Inter Milan.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/report/578279",
+      "publishedAt": "2026-12-16T22:00:00.000Z",
+      "category": "ucl",
+      "region": "england italy",
+      "tags": [
+        "Champions League",
+        "Arsenal",
+        "Inter",
+        "Milan"
+      ]
+    },
+    {
+      "id": "5afc9a86bfa8c0",
+      "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
+      "summary": "The lineup may have changed but Liverpool vented frustrations that have been stored up over several weeks to reach the League Cup semi-finals for a 21st time . Andoni I...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
+      "publishedAt": "2026-12-16T21:58:46.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "ccdb58bb49cd1f",
+      "title": "Munoz scores twice to help Liverpool into Carabao Cup semi-finals",
+      "summary": "Victor Munoz scored twice as Liverpool’s young guns delivered in an entertaining 4-2 win over Bournemouth in the quarter-final of the Carabao Cup at Anfield.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050",
+      "publishedAt": "2026-12-16T21:57:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "182884e33d60b0",
+      "title": "Intercontinental Cup masks real game played by football’s powerbrokers in Doha",
+      "summary": "Paris Saint-Germain beat Mamelodi Sundowns 2-0 to end a week that gave glimpses of football’s past and future On a stage in the outer reaches of Doha, Gianni Infantino...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/16/intercontinental-cup-football-powerbrokers-doha-paris-saint-germain-psg-mamelodi-sundowns",
+      "publishedAt": "2026-12-16T20:00:11.000Z",
+      "category": "worldcup",
+      "region": "italy france",
+      "tags": [
+        "Football",
+        "Fifa",
+        "Psg",
+        "Inter"
+      ]
+    },
+    {
+      "id": "e565840714b182",
+      "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+      "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T19:05:54.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Transfer",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "b38618fb824381",
+      "title": "Some football clubs have looked to profit from associated charities, report claims",
+      "summary": "Concerns over charges to charities and transparency Calls for independent regulator to become involved Some clubs have been seeking to make money from their associated...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/16/some-football-clubs-have-looked-to-profit-from-associated-charities-report-claims",
+      "publishedAt": "2026-12-16T17:56:32.000Z",
+      "category": "issue",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "db09f342c6206e",
+      "title": "Ollie Watkins reaches decision on joining Man Utd in January as Red Devils ‘come knocking’ for Saudi pair",
+      "summary": "Ollie Watkins and a fellow Saudi Pro League star are open to joining Man Utd in the January transfer window as the Red Devils ‘come knocking’.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/ollie-watkins-reaches-decision-on-joining-man-utd-in-january-as-red-devils-come-knocking-for-saudi-pair",
+      "publishedAt": "2026-12-16T17:40:35.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer"
+      ]
+    },
+    {
+      "id": "e10ad8a8735b76",
+      "title": "Arsenal agree deal to appoint Cushing as manager",
+      "summary": "Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T17:22:44.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "51abc7cb1abfd1",
+      "title": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach",
+      "summary": "Cushing poised to take charge after winter break He won WSL with Manchester City in 2016 Arsenal Women have agreed a deal with ­Denver Summit that will allow Nick Cushi...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit",
+      "publishedAt": "2026-12-16T17:17:47.000Z",
+      "category": "transfer",
+      "region": "england italy",
+      "tags": [
+        "Football",
+        "Arsenal",
+        "Manchester",
+        "Inter"
+      ]
+    },
+    {
+      "id": "2d099846302140",
+      "title": "Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts",
+      "summary": "Old Trafford head coach becomes a racehorse part-owner Ferguson fallout over horse began club’s precipitous slide Manchester United managers and high-end racehorses hav...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/16/mauricio-pochettino-horse-racing-bug-rock-of-gibraltar-manchester-united-fans",
+      "publishedAt": "2026-12-16T17:11:03.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League",
+        "Manchester"
+      ]
+    },
+    {
       "id": "ab7ffb83e861e7",
       "title": "Man Utd: INEOS triple January budget as Red Devils choose between two left-backs",
       "summary": "Man Utd have decided upon two left-back targets for the January transfer window as it’s claimed INEOS have significantly increased the pot available for new additions.",
@@ -112,47 +353,18 @@
       ]
     },
     {
-      "id": "1da762f7c09f59",
-      "title": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Balde",
-      "summary": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
-      "publishedAt": "2026-12-16T16:37:35.000Z",
+      "id": "b7ec2d2aa15090",
+      "title": "Cunha: Mindset is holding Man Utd back - but we can beat Arsenal",
+      "summary": "Manchester United forward Matheus Cunha believes self-doubt is behind the club's nightmare season but insists they are \"completely capable\" of upsetting Premier League...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13624523/matheus-cunha-confidence-issues-behind-man-utds-nightmare-season-but-we-can-win-at-arsenal",
+      "publishedAt": "2026-12-16T16:20:00.000Z",
       "category": "transfer",
-      "region": "england spain",
+      "region": "england",
       "tags": [
-        "Transfer",
-        "Liverpool",
-        "Manchester",
-        "Barcelona"
-      ]
-    },
-    {
-      "id": "17689441906601",
-      "title": "January transfers to watch: Foden, Cherki due for Man City exit? Balogun to Man United?",
-      "summary": "The winter window opens on Jan. 1, and there are plenty of players who will see it as a chance to land a big move or kick-start their career elsewhere.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee",
-      "publishedAt": "2026-12-16T16:37:35.000Z",
-      "category": "transfer",
-      "region": "italy",
-      "tags": [
-        "Transfer",
-        "Inter"
-      ]
-    },
-    {
-      "id": "45cf8d948b1a3d",
-      "title": "ESPN FC Women's Rank: The top 50 soccer players in the world",
-      "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and ana...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
-      "publishedAt": "2026-12-16T16:32:16.000Z",
-      "category": "worldcup",
-      "region": "global",
-      "tags": [
-        "Soccer",
-        "World Cup"
+        "Premier League",
+        "Arsenal",
+        "Manchester"
       ]
     },
     {
@@ -184,114 +396,6 @@
       ]
     },
     {
-      "id": "428ae0f69878b2",
-      "title": "Cucurella reveals what he told Messi in World Cup final: 'You're very good'",
-      "summary": "Spain defender Marc Cucurella has revealed what he said to Lionel Messi during the 2026 World Cup final against Argentina that could have led to his sending off.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50797585/marc-cucurella-lionel-messi-world-cup",
-      "publishedAt": "2026-12-16T15:56:55.000Z",
-      "category": "worldcup",
-      "region": "global",
-      "tags": [
-        "World Cup"
-      ]
-    },
-    {
-      "id": "5b31cdde48e690",
-      "title": "FIFA to refocus Peace Prize after awarding it to President Trump",
-      "summary": "FIFA will \"relaunch\" its controversial Peace Prize following widespread criticism over handing the inaugural award to U.S. President Donald Trump.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50799464/fifa-refocus-peace-prize-football-award-president-trump",
-      "publishedAt": "2026-12-16T15:56:55.000Z",
-      "category": "worldcup",
-      "region": "global",
-      "tags": [
-        "Fifa"
-      ]
-    },
-    {
-      "id": "bf7a10e3440795",
-      "title": "FIFA Council OKs three direct qualifying spots for CONMEBOL in 2030",
-      "summary": "The FIFA Council cleared three direct qualification spots for South America in 2030, with the chance for two more through intercontinental playoffs.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50797948/fifa-council-three-direct-qualifying-spots-conmebol-2030",
-      "publishedAt": "2026-12-16T15:56:55.000Z",
-      "category": "worldcup",
-      "region": "italy",
-      "tags": [
-        "Fifa",
-        "Inter"
-      ]
-    },
-    {
-      "id": "40d50edd2db785",
-      "title": "Flick: Jesus' biggest problem at Barcelona is Raphinha",
-      "summary": "Hansi Flick said Gabriel Jesus' biggest problem is Raphinha after the former Arsenal striker took his goal tally for the season to nine with a brace in Barcelona's 3-0...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50797849/gabriel-jesus-barcelona-raphinha-hansi-flick",
-      "publishedAt": "2026-12-16T15:56:55.000Z",
-      "category": "league",
-      "region": "england spain",
-      "tags": [
-        "Arsenal",
-        "Barcelona"
-      ]
-    },
-    {
-      "id": "8acd393c7055fa",
-      "title": "Barça's Balde on Premier League move links: 'Whatever happens, happens'",
-      "summary": "Barcelona defender Alejandro Balde has said \"whatever happens, happens\" amid links with a January move to the Premier League.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50798237/barcelona-alejandro-balde-transfer-rumours-news",
-      "publishedAt": "2026-12-16T15:56:55.000Z",
-      "category": "league",
-      "region": "england spain",
-      "tags": [
-        "Premier League",
-        "Barcelona"
-      ]
-    },
-    {
-      "id": "86c304895b030a",
-      "title": "Como president: Paz's future depends on Real Madrid",
-      "summary": "Como president Mirwan Suwarso has addressed Nico Paz's future, as he said the playmaker's next move will ultimately depend on Real Madrid.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50797663/nico-paz-como-real-madrid-argentina-transfer-news",
-      "publishedAt": "2026-12-16T15:56:55.000Z",
-      "category": "league",
-      "region": "spain",
-      "tags": [
-        "Real Madrid"
-      ]
-    },
-    {
-      "id": "2e4d159b6210c5",
-      "title": "Barça's Cancelo apologizes after red card for mocking ref with glasses gesture",
-      "summary": "Barcelona's João Cancelo apologized to coach Hansi Flick after being sent off for making a glasses gesture to mock a decision made by the referee.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50792852/barcelona-joao-calncelo-red-card-real-zaragoza-referee",
-      "publishedAt": "2026-12-16T15:56:55.000Z",
-      "category": "league",
-      "region": "spain",
-      "tags": [
-        "Barcelona"
-      ]
-    },
-    {
-      "id": "2a4296e4d0df29",
-      "title": "⚽ What next for the Glazers at Man United? Will they sell amid relegation battle?",
-      "summary": "Would the Glazer family sell Manchester United amid their battle against Premier League relegation? And why is Feb. 20 such an important date?",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50788899/glazers-manchester-united-ratcliffe-sell-relegation",
-      "publishedAt": "2026-12-16T15:56:55.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Manchester"
-      ]
-    },
-    {
       "id": "8b717e852dce67",
       "title": "Dundee won't rush finding Pressley's successor - Longwell",
       "summary": "Dundee interim boss David Longwell says it could take weeks to appoint Steven Pressley's successor and confirms he will be involved in the search for a new head coach.",
@@ -301,22 +405,6 @@
       "category": "league",
       "region": "italy",
       "tags": [
-        "Inter"
-      ]
-    },
-    {
-      "id": "8baa346fd806cb",
-      "title": "TNT keeps Premier League and Prem Rugby in UK but Champions League nears Paramount+ switch",
-      "summary": "Fans will need extra subscription for Champions League Skydance could show elite tournament on Channel 5 TNT Sports will continue to broadcast the Premier League and Pr...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/16/tnt-sports-premier-league-prem-rugby-champions-league-paramount",
-      "publishedAt": "2026-12-16T15:36:32.000Z",
-      "category": "ucl",
-      "region": "england italy",
-      "tags": [
-        "Football",
-        "Premier League",
-        "Champions League",
         "Inter"
       ]
     },
@@ -404,21 +492,6 @@
       ]
     },
     {
-      "id": "f1814f6d32edb5",
-      "title": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
-      "summary": "Liverpool are interested in Monaco midfielder Lamine Camara and will consider making a move in January.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "category": "transfer",
-      "region": "england italy france",
-      "tags": [
-        "Chelsea",
-        "Liverpool",
-        "Inter"
-      ]
-    },
-    {
       "id": "b01b511d27a3c5",
       "title": "Man Utd: Romano reveals truth on Barcelona swap deal for Lisandro Martinez",
       "summary": "Fabrizio Romano has revealed the truth about rumours that Lisandro Martinez could be used in a Man Utd swap deal to sign Barcelona left-back Alejandro Balde.",
@@ -444,48 +517,6 @@
         "Transfer",
         "Arsenal",
         "Inter"
-      ]
-    },
-    {
-      "id": "9f7c9798a0dcfb",
-      "title": "Expect the unexpected: Why the Premier League has become so unpredictable",
-      "summary": "One of the lessons of this Premier League season is to expect the unexpected. The top two positions may be occupied by Arsenal and Manchester City. But that's where the...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13624035/how-the-premier-league-became-more-competitive-and-less-predictable-as-upsets-reign-and-underdogs-flourish",
-      "publishedAt": "2026-12-16T13:30:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Arsenal",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "b16b5dd518b49e",
-      "title": "Has Women's Champions League become predictable? Can it be fixed?",
-      "summary": "The top of the Women's Champions League table has largely been a repeat of last leason's league phase of last season's table, but is that a bad thing?",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50788418/women-champions-league-barcelona-chelsea-arsenal-bayern",
-      "publishedAt": "2026-12-16T13:27:26.000Z",
-      "category": "ucl",
-      "region": "global",
-      "tags": [
-        "Champions League"
-      ]
-    },
-    {
-      "id": "37bce9b2117717",
-      "title": "Women's Champions League permutations: Who has qualified ahead of final round?",
-      "summary": "The UEFA Women's Champions League group stage has one matchday left, so who has qualified and how does the knockout draw work?",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50540247/womens-champions-league-permutations-qualified",
-      "publishedAt": "2026-12-16T13:27:26.000Z",
-      "category": "ucl",
-      "region": "global",
-      "tags": [
-        "Champions League",
-        "Uefa"
       ]
     },
     {
@@ -541,33 +572,6 @@
       ]
     },
     {
-      "id": "7a59a212d99a34",
-      "title": "Meet Will Lankshear: Hyped as 'the next Kane,' and with more goals than Haaland",
-      "summary": "Middlesbrough striker Will Lankshear is the name on everyone's lips ahead of the January transfer window. But could he step up to the Premier League?",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50788188/transfers-spurs-middlesbrough-lankshear-kane-haaland",
-      "publishedAt": "2026-12-16T11:45:55.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Transfer"
-      ]
-    },
-    {
-      "id": "dcb812dea3e18d",
-      "title": "Man City reach Carabao Cup semifinals -- and it might mean more than any Premier League result",
-      "summary": "Lifting the Carabao Cup might mean more for Man City than winning the Premier League in a sign of these bizarre times.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50792237/man-city-efl-cup-carabao-premier-league-sanctions-punishment",
-      "publishedAt": "2026-12-16T11:45:22.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
       "id": "d932a5cd6fd76d",
       "title": "Every club’s worst January signing ever – Manchester United might never beat theirs",
       "summary": "Manchester United may never beat their worst January signing ever; Mauricio Pochettino will certainly desperately hope not.",
@@ -581,17 +585,15 @@
       ]
     },
     {
-      "id": "e565840714b182",
-      "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
-      "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-16T11:31:58.000Z",
+      "id": "32d0be51fe96ed",
+      "title": "Prince William mentions Man Utd while giving honest Unai Emery verdict at Aston Villa",
+      "summary": "Manchester United looked at hiring Aston Villa boss Unai Emery before deciding on Mauricio Pochettino.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/aston-villa-unai-emery-prince-william-verdict-manchester-united",
+      "publishedAt": "2026-12-16T11:27:28.000Z",
       "category": "transfer",
       "region": "england",
       "tags": [
-        "Premier League",
-        "Transfer",
         "Manchester"
       ]
     }
