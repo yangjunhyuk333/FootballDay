@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:52:26.828Z",
+  "generatedAt": "2026-12-17T05:15:24.136Z",
   "windowDays": 7,
   "articles": [
     {
@@ -97,6 +97,34 @@
         "Top 5 leagues"
       ],
       "pinned": true
+    },
+    {
+      "id": "7af6ece89020e8",
+      "title": "Why Arsenal & Man City enter play-offs without fear",
+      "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing f...",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T00:20:59.000Z",
+      "category": "ucl",
+      "region": "england",
+      "tags": [
+        "Champions League",
+        "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "3f0cca0e6c2fb7",
+      "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+      "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T23:56:54.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
     },
     {
       "id": "eb4ea26abdca94",
@@ -213,15 +241,16 @@
     {
       "id": "5afc9a86bfa8c0",
       "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
-      "summary": "The lineup may have changed but Liverpool vented frustrations that have been stored up over several weeks to reach the League Cup semi-finals for a 21st time . Andoni I...",
+      "summary": "Frustrations that had built up over several weeks were vented in 22 ­minutes at Anfield as Liverpool reached the League Cup semi-finals for a 21st time. Andoni Iraola’s...",
       "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
       "publishedAt": "2026-12-16T21:58:46.000Z",
       "category": "league",
-      "region": "england",
+      "region": "england italy",
       "tags": [
         "Football",
-        "Liverpool"
+        "Liverpool",
+        "Inter"
       ]
     },
     {
@@ -479,19 +508,6 @@
       ]
     },
     {
-      "id": "6a850e63c7e874",
-      "title": "Hall and Robinson among Man Utd January targets but not Balogun",
-      "summary": "Manchester United are targeting either Lewis Hall or Antonee Robinson in January as they look to address their left-back problems, but face a battle to land either play...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13624476/man-utd-transfer-news-lewis-hall-and-antonee-robinson-among-january-targets-but-not-florin-balogun",
-      "publishedAt": "2026-12-16T14:45:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
       "id": "b01b511d27a3c5",
       "title": "Man Utd: Romano reveals truth on Barcelona swap deal for Lisandro Martinez",
       "summary": "Fabrizio Romano has revealed the truth about rumours that Lisandro Martinez could be used in a Man Utd swap deal to sign Barcelona left-back Alejandro Balde.",
@@ -578,19 +594,6 @@
       "source": "Football365",
       "url": "https://www.football365.com/news/every-premier-league-club-worst-january-signing",
       "publishedAt": "2026-12-16T11:32:07.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "32d0be51fe96ed",
-      "title": "Prince William mentions Man Utd while giving honest Unai Emery verdict at Aston Villa",
-      "summary": "Manchester United looked at hiring Aston Villa boss Unai Emery before deciding on Mauricio Pochettino.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/aston-villa-unai-emery-prince-william-verdict-manchester-united",
-      "publishedAt": "2026-12-16T11:27:28.000Z",
       "category": "transfer",
       "region": "england",
       "tags": [
