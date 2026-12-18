@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:54:24.389Z",
+  "generatedAt": "2026-12-18T04:42:39.595Z",
   "windowDays": 7,
   "articles": [
     {
@@ -99,17 +99,129 @@
       "pinned": true
     },
     {
+      "id": "28802d81420438",
+      "title": "Premier League: 10 things to look out for this weekend",
+      "summary": "Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for Villa It might be instructive to hear the views of Newcast...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
+      "publishedAt": "2026-12-18T00:01:51.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League",
+        "Arsenal",
+        "Chelsea"
+      ]
+    },
+    {
+      "id": "e4fee439b4c4c4",
+      "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
+      "summary": "The top stories and transfer rumours from Friday's newspapers...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
+      "publishedAt": "2026-12-17T23:52:00.000Z",
+      "category": "transfer",
+      "region": "italy",
+      "tags": [
+        "Transfer",
+        "Inter"
+      ]
+    },
+    {
+      "id": "45abece6cb0a83",
+      "title": "Julian Alvarez reaches shock decision on joining Chelsea as Blues ‘have green light’ for blockbuster deal",
+      "summary": "Atletico Madrid striker Julian Alvarez has reportedly opened the door to joining Premier League giants Chelsea amid interest from Arsenal.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/julian-alvarez-shock-decision-joining-chelsea-blues-green-light-blockbuster-deal",
+      "publishedAt": "2026-12-17T23:16:32.000Z",
+      "category": "transfer",
+      "region": "england spain italy",
+      "tags": [
+        "Premier League",
+        "Arsenal",
+        "Chelsea",
+        "Inter"
+      ]
+    },
+    {
+      "id": "34c6df519cfe82",
+      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+      "summary": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T23:09:32.000Z",
+      "category": "worldcup",
+      "region": "england",
+      "tags": [
+        "World Cup"
+      ]
+    },
+    {
+      "id": "70c759008ff94b",
+      "title": "Man Utd receive response for ‘favoured’ January signing as £45m star reaches verdict on joining",
+      "summary": "Manchester United have reportedly been told to alter their offer to sign Al Nassr centre-back Mohamed Simakan in January.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-response-favoured-january-signing-45m-star-reaches-verdict-joining",
+      "publishedAt": "2026-12-17T22:44:22.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "b85741efd1ce39",
+      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+      "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T22:30:26.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Liverpool",
+        "Manchester"
+      ]
+    },
+    {
       "id": "8473271341ef11",
-      "title": "Panathinaikos v Brighton, Ajax v Getafe: Conference League: league phase finale – live",
-      "summary": "⚽ Updates from the 18-game finale (8pm GMT kick-offs) ⚽ Live scores | The Football Daily awards | Email Sarah ⚽ Fleetwood v Everton: Carabao Cup quarter-final – live Th...",
+      "title": "Panathinaikos 1-1 Brighton, Ajax 1-2 Getafe: Conference League: league phase finale – as it happened",
+      "summary": "Brighton qualify for the last 16, while Hearts finish 24th to make the playoffs The Conference League is not the only bit of football happening this evening, Fleetwood...",
       "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
-      "publishedAt": "2026-12-17T21:38:14.000Z",
+      "publishedAt": "2026-12-17T22:22:46.000Z",
       "category": "league",
       "region": "italy",
       "tags": [
         "Football",
         "Inter"
+      ]
+    },
+    {
+      "id": "47f3225b51bf6e",
+      "title": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
+      "summary": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
+      "publishedAt": "2026-12-17T22:21:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "c7eb6191a7f318",
+      "title": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
+      "summary": "Thierno Barry scored twice as Everton cruised to a 4-0 win at Fleetwood Town to set up a Carabao Cup semi-final tie with holders Manchester City.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049",
+      "publishedAt": "2026-12-17T21:55:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
       ]
     },
     {
@@ -421,7 +533,7 @@
     {
       "id": "a8d11ac3855818",
       "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
-      "summary": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their...",
+      "summary": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their fir...",
       "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-17T16:29:22.000Z",
@@ -483,114 +595,6 @@
       "category": "transfer",
       "region": "england",
       "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "1164d3537ce99b",
-      "title": "Jacobs rates Man Utd chances of sealing deal for ex-Liverpool star after confirmation",
-      "summary": "Ben Jacobs has revealed the chances of Man Utd signing Jarell Quansah in January amid “a lot of moving parts” for the Red Devils.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-jacobs-chances-quansah-transfer-liverpool",
-      "publishedAt": "2026-12-17T14:58:02.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "906f4b54eb76c4",
-      "title": "Edwards in Norwich frame as Canaries assess options",
-      "summary": "Former Wolves boss Rob Edwards is an option to become interim Norwich City head coach following Philippe Clement's cancer diagnosis.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T14:54:53.000Z",
-      "category": "league",
-      "region": "italy",
-      "tags": [
-        "Inter"
-      ]
-    },
-    {
-      "id": "3833123e8d9add",
-      "title": "Christopher Vivell exposed as lazy transfer fraud in £45m Man Utd move for Saudi Pro League star",
-      "summary": "How lacking in inspiration and industry is Christopher Vivell? His Man Utd transfer network stretches only as far as his CV.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/opinjon-christopher-vivell-exposed-lazy-transfer-fraud-45m-man-utd-move-saudi-pro-league-star",
-      "publishedAt": "2026-12-17T14:53:11.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Transfer"
-      ]
-    },
-    {
-      "id": "22f6d96de1ab50",
-      "title": "Tottenham reach decision on signing Samu Aghehowa as Porto transfer stance is revealed",
-      "summary": "Tottenham have made Porto striker Samu Aghehowa a ‘clear target’ ahead of the January transfer window, according to reports.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/tottenham-decision-samu-aghehowa-porto-stance",
-      "publishedAt": "2026-12-17T14:37:50.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Transfer"
-      ]
-    },
-    {
-      "id": "dd5f2fdddb5c78",
-      "title": "Arsenal: Sky Sports man predicts next three marquee signings with potential £84m transfer in January",
-      "summary": "Arsenal have been backed to sign RB Leipzig star Antonio Nusa as one of three marquee signings in the coming months.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/arsenal-sky-sports-man-predicts-next-three-marquee-signings-84m-transfer-january",
-      "publishedAt": "2026-12-17T14:29:34.000Z",
-      "category": "transfer",
-      "region": "england germany",
-      "tags": [
-        "Transfer",
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "8a30df877f0886",
-      "title": "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson",
-      "summary": "Chelsea manager Xabi Alonso has said he does not regret selling Nicolas Jackson to Aston Villa last summer - and is adamant that he does not need to sign a striker in J...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13624917/chelsea-transfer-news-xabi-alonso-insists-the-blues-do-not-need-a-new-striker-in-january-and-he-does-not-regret-letting-nicolas-jackson-leave",
-      "publishedAt": "2026-12-17T14:14:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Chelsea"
-      ]
-    },
-    {
-      "id": "e3af77bc49325f",
-      "title": "PL Predictions: How will your team fare this weekend?",
-      "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13624095/premier-league-predictions-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "9742579be8206a",
-      "title": "League Cup quarter-finals and Newcastle’s grand plans | Football Weekly – video",
-      "summary": "Max Rushden is joined by Barry Glendenning , Jonathan Liew and Will Unwin to recap the League Cup quarter-finals and look ahead to the weekend’s Premier League action,...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/video/2026/dec/17/league-cup-quarter-finals-and-newcastles-grand-plans-football-weekly-video",
-      "publishedAt": "2026-12-17T13:50:56.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Premier League",
-        "Arsenal",
         "Manchester"
       ]
     }
