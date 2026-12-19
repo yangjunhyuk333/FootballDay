@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:43:47.777Z",
+  "generatedAt": "2026-12-19T04:34:44.802Z",
   "windowDays": 7,
   "articles": [
     {
@@ -104,12 +104,83 @@
       "summary": "Talks between Manchester United and Real Madrid are progressing over a deal for 16-year-old JJ Gabriel.",
       "source": "Sky Sports Football",
       "url": "https://www.skysports.com/football/news/12040/13625418/jj-gabriel-transfer-news-manchester-united-and-real-madrid-progressing-over-deal-for-16-year-old-forward",
-      "publishedAt": "2026-12-18T21:43:47.459Z",
+      "publishedAt": "2026-12-19T04:34:44.443Z",
       "category": "transfer",
       "region": "england spain",
       "tags": [
         "Manchester",
         "Real Madrid"
+      ]
+    },
+    {
+      "id": "65e5740dd3c530",
+      "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
+      "summary": "The top stories and transfer rumours from Saturday's newspapers...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
+      "publishedAt": "2026-12-18T23:18:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer"
+      ]
+    },
+    {
+      "id": "7f97c3b2c60534",
+      "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+      "summary": "Manchester United’s head coach also reveals he called in Marcus Rashford to discuss ‘rules and discipline’ Continue reading...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+      "publishedAt": "2026-12-18T22:42:02.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "aef3ea79a05137",
+      "title": "Euro latest: Bayern bounce back to beat Bremen, Lazio hit Frosinone for six",
+      "summary": "Euro latest: Bayern bounce back to beat Bremen, Lazio hit Frosinone for six",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+      "publishedAt": "2026-12-18T22:34:00.000Z",
+      "category": "transfer",
+      "region": "germany",
+      "tags": [
+        "Bayern"
+      ]
+    },
+    {
+      "id": "71d3ce61a7b170",
+      "title": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
+      "summary": "Nicolò Rovella scores twice in leaders’ emphatic 6-2 win Bayern halt losing run with victory against Werder Bremen Lazio tightened their grip on top spot in Serie A on...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
+      "publishedAt": "2026-12-18T22:16:41.000Z",
+      "category": "transfer",
+      "region": "italy germany",
+      "tags": [
+        "Football",
+        "Serie A",
+        "Bundesliga",
+        "Transfer"
+      ]
+    },
+    {
+      "id": "fad48ef087c2ef",
+      "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
+      "summary": "Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T21:46:09.000Z",
+      "category": "league",
+      "region": "germany",
+      "tags": [
+        "Bundesliga",
+        "Bayern"
       ]
     },
     {
@@ -125,22 +196,6 @@
         "Serie A",
         "Liverpool",
         "Real Madrid"
-      ]
-    },
-    {
-      "id": "71d3ce61a7b170",
-      "title": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
-      "summary": "Nicolò Rovella scores twice in leaders’ emphatic 6-2 win Biancocelesti remain unbeaten after 16 matches Lazio tightened their grip on top spot in Serie A on Friday with...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
-      "publishedAt": "2026-12-18T20:30:34.000Z",
-      "category": "transfer",
-      "region": "italy germany",
-      "tags": [
-        "Football",
-        "Serie A",
-        "Bundesliga",
-        "Transfer"
       ]
     },
     {
@@ -544,61 +599,6 @@
       "tags": [
         "Premier League",
         "Arsenal",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "d9cb259c22c8da",
-      "title": "Look back in wonder – but Manchester City museum leaves out certain recent history",
-      "summary": "Attraction opened on same day as the appeal against their guilty verdict for financial wrongdoing yet naturally highlights trophies won in the Mansour era Walking throu...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/18/looking-back-in-wonder-manchester-city-museum-comes-with-strings-attached",
-      "publishedAt": "2026-12-18T13:57:15.000Z",
-      "category": "league",
-      "region": "england italy",
-      "tags": [
-        "Football",
-        "Premier League",
-        "Manchester",
-        "Inter"
-      ]
-    },
-    {
-      "id": "8f504a23f00015",
-      "title": "Arsenal latest: Man Utd too good to go down, says Arteta",
-      "summary": "Arsenal latest: Man Utd too good to go down, says Arteta",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "publishedAt": "2026-12-18T13:55:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "7a425e073674bf",
-      "title": "£80m Man Utd offer for goal-per-game striker ‘will be accepted’ – report",
-      "summary": "Man Utd have been told a bid worth £80m will unlock the signing of Serie A’s best striker, and a reporter has outlined the chances of such an offer now ...",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/80m-man-utd-offer-roma-striker-donyell-malen-will-be-accepted",
-      "publishedAt": "2026-12-18T13:53:46.000Z",
-      "category": "transfer",
-      "region": "italy",
-      "tags": [
-        "Serie A"
-      ]
-    },
-    {
-      "id": "b5f6d877105405",
-      "title": "Man City FPP: City backed to be awarded points after appeal verdict amid ‘damning’ impact from PL",
-      "summary": "Manchester City have remarkably been backed to be awarded points rather than have some deducted if they win their FFP appeal.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-city-fpp-city-backed-awarded-points-appeal-verdict-damning-impact-pl",
-      "publishedAt": "2026-12-18T13:21:26.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
         "Manchester"
       ]
     }
