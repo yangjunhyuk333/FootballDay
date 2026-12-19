@@ -1,5 +1,5 @@
 window.FOOTBALLDAY_DATA = {
-  "generatedAt": "2026-12-19T04:34:44.802Z",
+  "generatedAt": "2026-12-19T11:42:47.989Z",
   "windowDays": 7,
   "articles": [
     {
@@ -99,17 +99,221 @@ window.FOOTBALLDAY_DATA = {
       "pinned": true
     },
     {
-      "id": "61415d1338f5db",
-      "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
-      "summary": "Talks between Manchester United and Real Madrid are progressing over a deal for 16-year-old JJ Gabriel.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13625418/jj-gabriel-transfer-news-manchester-united-and-real-madrid-progressing-over-deal-for-16-year-old-forward",
-      "publishedAt": "2026-12-19T04:34:44.443Z",
-      "category": "transfer",
-      "region": "england spain",
+      "id": "936d3416292330",
+      "title": "Liverpool v Spurs buildup as festive season kicks off; Mourinho closes door on Endrick exit – matchday live",
+      "summary": "⚽ All the latest news before Saturday’s major action ⚽ Today’s fixtures | Tables | Top scorers | Email Billy Arsenal Women have appointed Nick Cushing as their new head...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
+      "publishedAt": "2026-12-19T11:22:45.000Z",
+      "category": "worldcup",
+      "region": "england",
       "tags": [
-        "Manchester",
-        "Real Madrid"
+        "Football",
+        "Arsenal",
+        "Chelsea",
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "ae9ed9e466f41c",
+      "title": "Man Utd backed to accept £50m offer and dump Kobbie Mainoo on Big Six rival",
+      "summary": "Man Utd must sell the painfully slow Mainoo the instant a suitable offer is received, according to a journalist who cited Chelsea as a potential landing spot.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-backed-accept-50m-offer-dump-kobbie-mainoo-big-six-rival-chelsea",
+      "publishedAt": "2026-12-19T11:15:42.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Chelsea"
+      ]
+    },
+    {
+      "id": "535260fe59dd32",
+      "title": "Tottenham ‘plan’ whether to cancel Mudryk loan after just 16 minutes at the club",
+      "summary": "Roberto De Zerbi has revealed whether Tottenham plan to send Mykhailo Mudryk back to Chelsea with his loan deal of little use so far.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/mykhailo-mudryk-plan-tottenham-roberto-de-zerbi",
+      "publishedAt": "2026-12-19T11:05:05.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Chelsea"
+      ]
+    },
+    {
+      "id": "e1af507b1f50c6",
+      "title": "Football Daily",
+      "summary": "Does the Bournemouth squad believe that they can win the Europa League?",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sounds/play/p0ptztml?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T10:00:00.000Z",
+      "category": "worldcup",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Europa League"
+      ]
+    },
+    {
+      "id": "13c3d3eb00de7c",
+      "title": "'Not many places better than Villa' - McGinn ahead of Rogers & Martinez reunion",
+      "summary": "John McGinn will face off against some familiar faces in Morgan Rogers and Emiliano Martinez versus Chelsea but rather than reminiscing on the past, the Aston Villa cap...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13625288/john-mcginn-exclusive-aston-villa-captain-hopeful-for-the-future-ahead-of-morgan-rogers-and-emi-martinez-reunion",
+      "publishedAt": "2026-12-19T10:00:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Chelsea"
+      ]
+    },
+    {
+      "id": "670f229a2341a6",
+      "title": "Arsenal concoct masterplan to sign Antonio Nusa as Romano ‘expects’ move",
+      "summary": "Arsenal are expected to make a move to sign Antonio Nusa despite knowing full well RB Leipzig won’t sell in January, with Fabrizio Romano revealing Andrea Berta’s maste...",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/arsenal-concoct-masterplan-sign-antonio-nusa-fabrizio-romano-expects-move",
+      "publishedAt": "2026-12-19T09:32:28.000Z",
+      "category": "transfer",
+      "region": "england italy germany",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "7bc983c786f565",
+      "title": "Transfer Centre LIVE! De Zerbi says Richarlison 'decides everything'",
+      "summary": "Transfer Centre LIVE! De Zerbi says Richarlison 'decides everything'",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "publishedAt": "2026-12-19T09:23:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer"
+      ]
+    },
+    {
+      "id": "0c49915f0a6215",
+      "title": "Spurs latest: Williams-Barnett to miss Liverpool game with 'fatigue'",
+      "summary": "Spurs latest: Williams-Barnett to miss Liverpool game with 'fatigue'",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/live-blog/12040/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "publishedAt": "2026-12-19T09:05:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "b065dc6784557c",
+      "title": "Man Utd: Al-Nassr reach decision on selling Mohamed Simakan in January",
+      "summary": "Simakan is open to returning to Europe and joining Man Utd despite their current plight, and Romano has revealed the verdict on a January transfer over at Al-Nassr.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-al-nassr-reach-decision-selling-mohamed-simakan-january",
+      "publishedAt": "2026-12-19T08:40:26.000Z",
+      "category": "transfer",
+      "region": "italy",
+      "tags": [
+        "Transfer"
+      ]
+    },
+    {
+      "id": "ecdb99f01c4506",
+      "title": "Liverpool have a Thiago-Alonso regen who might force someone to be dropped soon",
+      "summary": "There are not many midfielders around like Trey Nyoni, who plays in a way which helps Liverpool address their shortcomings in the centre.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/have-liverpool-discovered-their-next-xabi-alonso-nyoni",
+      "publishedAt": "2026-12-19T08:02:48.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "ed85c3db312f63",
+      "title": "Who could realistically buy Manchester City if the owners were forced to sell? Fans, Oasis, Qatar",
+      "summary": "If City’s current owners are forced to sell up, who could stump up the money?",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/who-could-realistically-buy-manchester-city-if-the-owners-were-forced-to-sell-fans-oasis-qatar",
+      "publishedAt": "2026-12-19T08:02:43.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "eb1b4276fe9292",
+      "title": "Liverpool, Arsenal, Man Utd football fans have shown they have power",
+      "summary": "Football supporters have fought to keep the game affordable, to preserve its traditions and, in some cases, to ensure their clubs continue to exist.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/liverpool-arsenal-man-utd-football-fans-power",
+      "publishedAt": "2026-12-19T08:01:52.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Arsenal",
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "a8ce5f81d3f6f5",
+      "title": "The 20 most expensive January signings ever, dominated by Chelsea and Manchester City",
+      "summary": "Chelsea and Manchester City are responsible for eight of the 20 biggest signings in January transfer window history between them.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/the-20-most-expensive-january-transfer-window-signings-ever",
+      "publishedAt": "2026-12-19T08:00:47.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer",
+        "Chelsea",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "a235086f948550",
+      "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
+      "summary": "Title near-miss was a pointer, not a one-off as Tony Bloom’s influence beds in before trip to leaders Rangers on Sunday It was the wasting of a once-in-a-lifetime oppor...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
+      "publishedAt": "2026-12-19T08:00:31.000Z",
+      "category": "league",
+      "region": "italy",
+      "tags": [
+        "Football",
+        "Inter"
+      ]
+    },
+    {
+      "id": "58ccd617fb6573",
+      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
+      "summary": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T07:39:44.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "f12eb30bba74b1",
+      "title": "The people in football with a mission to save lives",
+      "summary": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T06:18:18.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League"
       ]
     },
     {
@@ -294,33 +498,6 @@ window.FOOTBALLDAY_DATA = {
       ]
     },
     {
-      "id": "4179632646635d",
-      "title": "England's £2m-man Baker backs up 'remarkable' IPL price tag",
-      "summary": "England bowler Sonny Baker has admitted he found his Indian Premier League price tag of £2m \"absolutely remarkable\" after following up the record deal with a strong dis...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/cricket/news/12040/13625393/england-bowler-sonny-baker-backs-up-absolutely-remarkable-2m-ipl-price-tag-with-strong-display-vs-south-africa",
-      "publishedAt": "2026-12-18T17:45:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "0b6c28d81c198e",
-      "title": "Hull City under investigation by Independent Football Regulator",
-      "summary": "The Independent Football Regulator (IFR) is investigating Premier League side Hull City over the use of its stadium as security for loans.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13625403/hull-city-under-investigation-by-independent-football-regulator-over-potential-rule-breach",
-      "publishedAt": "2026-12-18T17:27:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Premier League"
-      ]
-    },
-    {
       "id": "9559fbe9c0cd86",
       "title": "Real Madrid ‘advancing’ for Man Utd star as ‘amicable’ departure takes shape",
       "summary": "Real Madrid are ‘advancing in talks’ to complete the signing of JJ Gabriel from Man Utd ahead of January, according to reports.",
@@ -405,19 +582,6 @@ window.FOOTBALLDAY_DATA = {
       ]
     },
     {
-      "id": "9529d1ceda0dc0",
-      "title": "Arsenal Women appoint Cushing",
-      "summary": "Arsenal Women have appointed Nick Cushing as their new head coach on a deal until 2029.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Arsenal"
-      ]
-    },
-    {
       "id": "27f106c34402fd",
       "title": "Football regulator opens investigation into Hull City",
       "summary": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
@@ -428,178 +592,6 @@ window.FOOTBALLDAY_DATA = {
       "region": "england",
       "tags": [
         "Football"
-      ]
-    },
-    {
-      "id": "bc3ac6b0bb0733",
-      "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
-      "summary": "Spaniard has previously led Portugal, Belgium Deal awaiting approval of US Soccer board Mauricio Pochettino left job in November Roberto Martínez is expected to be name...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/18/usmnt-roberto-martinez-coach-hiring",
-      "publishedAt": "2026-12-18T16:20:13.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Soccer"
-      ]
-    },
-    {
-      "id": "8dce8eb150185e",
-      "title": "Brighton vs Ipswich prediction: Seagulls can rack up the goals against toiling visitors",
-      "summary": "All the team news and predictions ahead of the Premier League clash between Brighton and Ipswich.",
-      "source": "Football365",
-      "url": "https://www.football365.com/match-preview/brighton-vs-ipswich-prediction-seagulls-can-rack-up-the-goals-against-toiling-visitors",
-      "publishedAt": "2026-12-18T16:15:27.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "076b87006b4033",
-      "title": "Man Utd set for huge windfall in timely transfer boost for Pochettino after £42m bid",
-      "summary": "Man Utd could be set for a huge windfall from Real Betis’ potential sale of Antony in January, according to reports.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-antony-windfall-january-transfer-boost-pochettino-bid",
-      "publishedAt": "2026-12-18T16:02:30.000Z",
-      "category": "transfer",
-      "region": "spain",
-      "tags": [
-        "Transfer"
-      ]
-    },
-    {
-      "id": "42b7612b6789d2",
-      "title": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
-      "summary": "Arsenal host relegation-threatened rivals on Sunday ‘When they have to compete they’re going to do it’ Mikel Arteta has backed his old friend Mauricio Pochettino to ste...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal",
-      "publishedAt": "2026-12-18T15:51:22.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Premier League",
-        "Arsenal",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "9facb186e9bd65",
-      "title": "NIFL 'concerned' by planned protest before Linfield v Cliftonville",
-      "summary": "The Northern Ireland Football League (NIFL) says it will do \"everything within in its power to protect public safety\" and ensure there is no disorder surrounding Saturd...",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c68949w3gvqdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T15:27:04.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football"
-      ]
-    },
-    {
-      "id": "a4c4b8ad551dd5",
-      "title": "Bruno Fernandes chooses between Bayern, Saudi as Man Utd reach verdict on selling him in January",
-      "summary": "Manchester United have reportedly reached a verdict on whether to sell Bruno Fernandes in January amid interest from Bayern Munich.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/bruno-fernandes-chooses-bayern-saudi-man-utd-reach-verdict-selling-him-january",
-      "publishedAt": "2026-12-18T15:19:09.000Z",
-      "category": "transfer",
-      "region": "england italy germany",
-      "tags": [
-        "Manchester",
-        "Bayern",
-        "Inter"
-      ]
-    },
-    {
-      "id": "26cbdc823a2a35",
-      "title": "Man Utd transfer: John Stones reaches decision on joining Red Devils after Inter Milan stint",
-      "summary": "Man Utd are looking to make a move for former Man City defender John Stones in the January transfer window, according to reports.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-transfer-john-stones-decision-inter-milan-man-city",
-      "publishedAt": "2026-12-18T15:09:54.000Z",
-      "category": "transfer",
-      "region": "italy",
-      "tags": [
-        "Transfer",
-        "Inter",
-        "Milan"
-      ]
-    },
-    {
-      "id": "66770f492e72b3",
-      "title": "Netflix has no plans to sub-license games to free US broadcasters amid backlash to World Cup paywall",
-      "summary": "Mamdani among politicians to criticize TV rights deal Streamer says matches will air for free in parks, bars Netflix has no plans to sub-license World Cup games to a fr...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/18/netflix-fifa-world-cup-paywall-sublicense-tv-rights",
-      "publishedAt": "2026-12-18T14:48:32.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Football",
-        "World Cup",
-        "Fifa"
-      ]
-    },
-    {
-      "id": "12cdefce699f68",
-      "title": "Liverpool star has ‘made up his mind’ to leave in January as ‘one request’ to secure transfer revealed",
-      "summary": "Liverpool star Federico Chiesa has reportedly ‘made up his mind’ to leave the Premier League giants in January and has made ‘one request’.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/liverpool-star-made-up-mind-leave-january-one-request-seal-transfer-revealed",
-      "publishedAt": "2026-12-18T14:35:12.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Transfer",
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "803dfbfa8f0b7d",
-      "title": "Liverpool tipped to sign ‘potential bargain’ for as little as £8m to replace star Iraola ‘does not fancy’",
-      "summary": "Liverpool could look to sign Lorient midfielder Arthur Avom in the January transfer window, according to one journalist.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/liverpool-sign-bargain-lorient-avom-replace-endo-iraola",
-      "publishedAt": "2026-12-18T14:30:22.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Transfer",
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "b3b42c58f8b3c8",
-      "title": "Fikayo Tomori reaches decision on joining Man Utd or signing new AC Milan deal",
-      "summary": "Tomori has decided whether to return to the Premier League or continue his Italian adventure with Milan, as per a trusted source",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-transfers-fikayo-tomori-reaches-decision-join-ac-milan",
-      "publishedAt": "2026-12-18T14:24:58.000Z",
-      "category": "transfer",
-      "region": "england italy",
-      "tags": [
-        "Premier League",
-        "Milan"
-      ]
-    },
-    {
-      "id": "b4cfa925b143be",
-      "title": "Arsenal legend names only ONE Man Utd star he wants to play for Gunners – not Bruno Fernandes",
-      "summary": "Arsenal legend Alan Smith has named the only Manchester United player he would welcome at the Premier League holders.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/arsenal-legend-names-only-one-man-utd-star-wants-gunners-not-bruno-fernandes",
-      "publishedAt": "2026-12-18T13:57:48.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Arsenal",
-        "Manchester"
       ]
     }
   ],
