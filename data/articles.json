@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:42:47.989Z",
+  "generatedAt": "2026-12-19T16:46:31.678Z",
   "windowDays": 7,
   "articles": [
     {
@@ -99,19 +99,224 @@
       "pinned": true
     },
     {
-      "id": "936d3416292330",
-      "title": "Liverpool v Spurs buildup as festive season kicks off; Mourinho closes door on Endrick exit – matchday live",
-      "summary": "⚽ All the latest news before Saturday’s major action ⚽ Today’s fixtures | Tables | Top scorers | Email Billy Arsenal Women have appointed Nick Cushing as their new head...",
+      "id": "de60c372f8099d",
+      "title": "Watch Open All Mics",
+      "summary": "Join the Sportsound team for all the latest Scottish football scores.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00361tx?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T17:40:00.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football"
+      ]
+    },
+    {
+      "id": "8ec5df35cd13cf",
+      "title": "Liverpool v Tottenham: Premier League – live",
+      "summary": "⚽ Premier League updates from the 5.30pm GMT kick-off ⚽ Brentford 1-4 Newcastle report | Live scores | Mail Scott Spurs make four changes to their starting XI after the...",
       "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
-      "publishedAt": "2026-12-19T11:22:45.000Z",
-      "category": "worldcup",
+      "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
+      "publishedAt": "2026-12-19T16:29:17.000Z",
+      "category": "issue",
       "region": "england",
       "tags": [
         "Football",
-        "Arsenal",
-        "Chelsea",
+        "Premier League",
         "Liverpool"
+      ]
+    },
+    {
+      "id": "5b92a3e8db1734",
+      "title": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
+      "summary": "⚽ Updates from Saturday’s big 3pm kick-offs ⚽ Ten things to look for | Live scores | Tables Rayan Cherki starts a Premier League game for the first time since City’s de...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
+      "publishedAt": "2026-12-19T16:28:52.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "36da74fb94ad95",
+      "title": "The ridiculous stats of Erling Haaland: More Premier League goals than Anelka in 216 fewer games",
+      "summary": "Erling Haaland has now played against 25 different teams in the Premier League for Manchester City, and scored against every one of them.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/erling-haaland-ridiculous-stats-half-decent-start-premier-league-life",
+      "publishedAt": "2026-12-19T16:23:20.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "d1a2dc02f23a93",
+      "title": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
+      "summary": "Earps saves sixth penalty in four days Chelsea extend lead at top after beating Brighton Former England goalkeeper Mary Earps saved her sixth penalty in four days as Lo...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
+      "publishedAt": "2026-12-19T15:36:58.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Chelsea",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "a62a9ba33f79d3",
+      "title": "Liverpool vs Tottenham: Szoboszlai at RB, Fernandes starts LIVE!",
+      "summary": "Liverpool vs Tottenham: Szoboszlai at RB, Fernandes starts LIVE!",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/live/559600",
+      "publishedAt": "2026-12-19T15:30:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "0dbff997d224be",
+      "title": "Ollie Watkins told Tottenham transfer ‘perfect’ as Spurs ‘level’ warning sent",
+      "summary": "Ollie Watkins has been told Tottenham are the “perfect” club for him to return to the Premier League with, but a warning has been sent over the striker’s “level.”",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/ollie-watkins-tottenham-transfer-perfect",
+      "publishedAt": "2026-12-19T14:58:16.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Transfer"
+      ]
+    },
+    {
+      "id": "c14c9ba44dd6f9",
+      "title": "Sunderland vs Crystal Palace prediction: Mateta to secure all three points for the visitors",
+      "summary": "All the team news and predictions ahead of the Premier League clash between Sunderland and Crystal Palace.",
+      "source": "Football365",
+      "url": "https://www.football365.com/match-preview/sunderland-vs-crystal-palace-prediction-mateta-to-secure-all-three-points-for-the-visitors",
+      "publishedAt": "2026-12-19T14:49:12.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": "63ab6f830cca0a",
+      "title": "Chelsea edge past Brighton to extend WSL lead ahead of winter break",
+      "summary": "Chelsea finished 2026 with a narrow 2-1 win at Brighton in the WSL, maintaining their unbeaten run this season and their spot at the top of the table over Christmas.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/brighton-and-hove-albion-women-vs-chelsea-women/report/575839",
+      "publishedAt": "2026-12-19T14:00:00.000Z",
+      "category": "transfer",
+      "region": "england italy",
+      "tags": [
+        "Chelsea",
+        "Inter"
+      ]
+    },
+    {
+      "id": "4bc2feb2342db1",
+      "title": "Everton to torpedo Man Utd move for John Stones as David Moyes approves transfer",
+      "summary": "Everton are reportedly eyeing a move to re-sign John Stones in the January transfer window, with Manchester United also linked with the former Manchester City defender",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/john-stones-everton-return-man-utd-battle-david-moyes-approves-transfer",
+      "publishedAt": "2026-12-19T13:58:28.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "5e97caff1e864d",
+      "title": "Man Utd reach decision on signing Richarlison with Tottenham sale now ‘advanced’",
+      "summary": "Wantaway Tottenham striker is finally close to joining his next club, and it’s not Manchester United who have taken a pass despite being offered the player.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-reach-decision-signing-richarlison-tottenham-sale-advanced",
+      "publishedAt": "2026-12-19T13:38:05.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "c8c7af7ebb44bc",
+      "title": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola",
+      "summary": "Real Madrid and Bayern Munich have both been alerted to the situation of Dominik Szoboszlai, with the Liverpool man and his representatives ‘rocked’ by his situation at...",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/real-madrid-alert-dominik-szoboszlai-liverpool",
+      "publishedAt": "2026-12-19T13:07:39.000Z",
+      "category": "transfer",
+      "region": "england spain germany",
+      "tags": [
+        "Liverpool",
+        "Real Madrid",
+        "Bayern"
+      ]
+    },
+    {
+      "id": "fd2520d6e0b220",
+      "title": "Man Utd: Al-Nassr will say YES to Mohamed Simakan transfer if clause amended",
+      "summary": "Al-Nassr would be willing to sell Mohamed Simakan to Man Utd in January if the Red Devils agree to amend a critical clause.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-al-nassr-will-say-yes-mohamed-simakan-transfer-clause-amended",
+      "publishedAt": "2026-12-19T12:52:38.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer"
+      ]
+    },
+    {
+      "id": "e2cf58a8c8fc37",
+      "title": "'There is a tug!' - Why Brentford opener vs Newcastle was allowed to stand",
+      "summary": "The Soccer Saturday panel discuss Brentford's opening goal against Newcastle, with former Premier League referee Mike Dean explaining why the goal was allowed to stand.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/watch/video/13625591/brentford-vs-newcastle-why-dango-outtara-goal-was-allowed-to-stand-after-var-check",
+      "publishedAt": "2026-12-19T12:42:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Soccer",
+        "Premier League"
+      ]
+    },
+    {
+      "id": "7428b49f4aecee",
+      "title": "Liverpool plea for Lewis Hall revealed as former Red in ‘love’ with Newcastle star",
+      "summary": "Former Liverpool left-back Stephen Warnock has detailed the views about signing Lewis Hall, as he’s in “love” with the star Newcastle defender.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/liverpool-plea-lewis-hall-stephen-warnock-in-love",
+      "publishedAt": "2026-12-19T12:18:39.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "0bafb11bebec41",
+      "title": "Door 'even more closed' on Endrick exit - Mourinho",
+      "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T11:42:40.000Z",
+      "category": "league",
+      "region": "spain",
+      "tags": [
+        "Real Madrid"
       ]
     },
     {
@@ -155,19 +360,6 @@
       ]
     },
     {
-      "id": "13c3d3eb00de7c",
-      "title": "'Not many places better than Villa' - McGinn ahead of Rogers & Martinez reunion",
-      "summary": "John McGinn will face off against some familiar faces in Morgan Rogers and Emiliano Martinez versus Chelsea but rather than reminiscing on the past, the Aston Villa cap...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13625288/john-mcginn-exclusive-aston-villa-captain-hopeful-for-the-future-ahead-of-morgan-rogers-and-emi-martinez-reunion",
-      "publishedAt": "2026-12-19T10:00:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Chelsea"
-      ]
-    },
-    {
       "id": "670f229a2341a6",
       "title": "Arsenal concoct masterplan to sign Antonio Nusa as Romano ‘expects’ move",
       "summary": "Arsenal are expected to make a move to sign Antonio Nusa despite knowing full well RB Leipzig won’t sell in January, with Fabrizio Romano revealing Andrea Berta’s maste...",
@@ -178,32 +370,6 @@
       "region": "england italy germany",
       "tags": [
         "Arsenal"
-      ]
-    },
-    {
-      "id": "7bc983c786f565",
-      "title": "Transfer Centre LIVE! De Zerbi says Richarlison 'decides everything'",
-      "summary": "Transfer Centre LIVE! De Zerbi says Richarlison 'decides everything'",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "publishedAt": "2026-12-19T09:23:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Transfer"
-      ]
-    },
-    {
-      "id": "0c49915f0a6215",
-      "title": "Spurs latest: Williams-Barnett to miss Liverpool game with 'fatigue'",
-      "summary": "Spurs latest: Williams-Barnett to miss Liverpool game with 'fatigue'",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "publishedAt": "2026-12-19T09:05:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Liverpool"
       ]
     },
     {
@@ -317,19 +483,6 @@
       ]
     },
     {
-      "id": "65e5740dd3c530",
-      "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
-      "summary": "The top stories and transfer rumours from Saturday's newspapers...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
-      "publishedAt": "2026-12-18T23:18:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Transfer"
-      ]
-    },
-    {
       "id": "7f97c3b2c60534",
       "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
       "summary": "Manchester United’s head coach also reveals he called in Marcus Rashford to discuss ‘rules and discipline’ Continue reading...",
@@ -342,19 +495,6 @@
         "Football",
         "Premier League",
         "Manchester"
-      ]
-    },
-    {
-      "id": "aef3ea79a05137",
-      "title": "Euro latest: Bayern bounce back to beat Bremen, Lazio hit Frosinone for six",
-      "summary": "Euro latest: Bayern bounce back to beat Bremen, Lazio hit Frosinone for six",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-      "publishedAt": "2026-12-18T22:34:00.000Z",
-      "category": "transfer",
-      "region": "germany",
-      "tags": [
-        "Bayern"
       ]
     },
     {
@@ -454,144 +594,6 @@
       "region": "england",
       "tags": [
         "Transfer"
-      ]
-    },
-    {
-      "id": "62988dd32d283d",
-      "title": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
-      "summary": "Honor Oak park has a new but old problem: the deceased are running out of space but the living need somewhere to play “The great thing about the dead, they make space f...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park",
-      "publishedAt": "2026-12-18T18:39:40.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football"
-      ]
-    },
-    {
-      "id": "2ff6a1d59d6f3f",
-      "title": "Liverpool: Rio Ngumoha ‘secret meeting’ revealed as Bayern Munich ‘push really hard’ for deal",
-      "summary": "The representatives of Liverpool winger Rio Ngumoha have reportedly held a “secret meeting” with Bayern Munich over a potential transfer.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/liverpool-rio-ngumoha-secret-meeting-revealed-bayern-munich-push-hard",
-      "publishedAt": "2026-12-18T18:17:05.000Z",
-      "category": "transfer",
-      "region": "england germany",
-      "tags": [
-        "Transfer",
-        "Liverpool",
-        "Bayern"
-      ]
-    },
-    {
-      "id": "32ccf0edc2b243",
-      "title": "Nottingham Forest vs Everton prediction: Liam Delap to secure all three points for Forest",
-      "summary": "All the team news and predictions ahead of the Premier League clash between Nottingham Forest and Everton.",
-      "source": "Football365",
-      "url": "https://www.football365.com/match-preview/nottingham-forest-vs-everton-prediction-liam-delap-to-secure-all-three-points-for-forest",
-      "publishedAt": "2026-12-18T17:45:22.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "9559fbe9c0cd86",
-      "title": "Real Madrid ‘advancing’ for Man Utd star as ‘amicable’ departure takes shape",
-      "summary": "Real Madrid are ‘advancing in talks’ to complete the signing of JJ Gabriel from Man Utd ahead of January, according to reports.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-real-madrid-jj-gabriel-amicable-departure",
-      "publishedAt": "2026-12-18T17:24:44.000Z",
-      "category": "transfer",
-      "region": "spain",
-      "tags": [
-        "Real Madrid"
-      ]
-    },
-    {
-      "id": "6e46b69fd276aa",
-      "title": "Premier League team news: predicted lineups for the weekend action",
-      "summary": "Liverpool host Tottenham at Anfield on Saturday while Manchester United travel to leaders Arsenal on Sunday Saturday 12.30pm TNT Sports 1 Venue Gtech Community Stadium...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action",
-      "publishedAt": "2026-12-18T17:24:28.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Premier League",
-        "Arsenal",
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "ebafaf025a5f1a",
-      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-      "summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T17:19:03.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "f8fe1b1b427d42",
-      "title": "Trey Nyoni revels in ‘perfect goal’ as part of rapid rise at Liverpool",
-      "summary": "Teenage midfielder is increasingly an important part of Andoni Iraola’s side and well and truly shone in midweek It was “the perfect goal” on a perfect night for Trey N...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/18/trey-nyoni-rapid-liverpool-rise-puts-pressure-dominik-szoboszlai-ryan-gravenberch",
-      "publishedAt": "2026-12-18T17:03:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "652987675f8831",
-      "title": "Nick Cushing targets trophies after being appointed Arsenal Women head coach",
-      "summary": "Cushing signs contract until 2029 to lead Arsenal ‘We want to keep pushing and ultimately win trophies’ Nick Cushing has outlined his ambition to win trophies with Arse...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl-womens-super-league",
-      "publishedAt": "2026-12-18T17:00:12.000Z",
-      "category": "transfer",
-      "region": "england italy",
-      "tags": [
-        "Football",
-        "Arsenal",
-        "Inter"
-      ]
-    },
-    {
-      "id": "e10ad8a8735b76",
-      "title": "Why Arsenal spent £850k to make Cushing head coach",
-      "summary": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T17:00:07.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "27f106c34402fd",
-      "title": "Football regulator opens investigation into Hull City",
-      "summary": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T16:40:25.000Z",
-      "category": "issue",
-      "region": "england",
-      "tags": [
-        "Football"
       ]
     }
   ],
