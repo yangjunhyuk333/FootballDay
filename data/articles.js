@@ -1,5 +1,5 @@
 window.FOOTBALLDAY_DATA = {
-  "generatedAt": "2026-12-19T21:00:47.482Z",
+  "generatedAt": "2026-12-20T04:22:01.929Z",
   "windowDays": 7,
   "articles": [
     {
@@ -99,18 +99,214 @@ window.FOOTBALLDAY_DATA = {
       "pinned": true
     },
     {
+      "id": "d0122aad8ba37a",
+      "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
+      "summary": "Match of the Day pundits Dion Dublin and Joe Hart look at what led to the Manchester City goalkeeper Gianluigi Donnarumma gifting Hull City a goal in his side's 2-1 win...",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T00:01:47.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "57ba1ffe1a65e7",
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "summary": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T00:01:36.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "4a158e24604df3",
+      "title": "Spurs crying out for a goalscorer - and a penalty",
+      "summary": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T23:57:30.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "3bc1699f9d235c",
+      "title": "Arsenal vs Man Utd prediction: The Gunners to leave Pochettino’s side in the relegation zone",
+      "summary": "All the team news and predictions ahead of the Premier League clash between Arsenal and Man Utd.",
+      "source": "Football365",
+      "url": "https://www.football365.com/match-preview/arsenal-vs-man-utd-prediction-the-gunners-to-leave-pochettinos-side-in-the-relegation-zone",
+      "publishedAt": "2026-12-19T23:51:36.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "b2a82501807acc",
+      "title": "Why Spurs should have been given a penalty in Liverpool loss",
+      "summary": "Why Spurs should have been given a penalty in Liverpool loss",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T22:58:57.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
       "id": "0c5e696e99fa48",
       "title": "Watkins attracting Premier League interest - Sunday's gossip",
       "summary": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool fut...",
       "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T20:47:37.000Z",
+      "publishedAt": "2026-12-19T22:50:08.000Z",
       "category": "league",
       "region": "england italy",
       "tags": [
         "Premier League",
         "Liverpool",
         "Manchester",
+        "Inter"
+      ]
+    },
+    {
+      "id": "9542bdddb6135f",
+      "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+      "summary": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T22:30:48.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "538fd096a04bda",
+      "title": "‘I am very grateful’: no seven-year itch for Arsenal’s milestone man Mikel Arteta",
+      "summary": "Sunday against Manchester United will be exactly seven years since he arrived, but the Basque still has plenty left in the tank Over the past couple of years, Mikel Art...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years",
+      "publishedAt": "2026-12-19T22:30:48.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "0da2b1aaacafe1",
+      "title": "Papers: Man Utd and Arsenal in race to sign Watkins",
+      "summary": "The top stories and transfer rumours from Sunday's newspapers...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk",
+      "publishedAt": "2026-12-19T22:30:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer",
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "49113f224cc5f8",
+      "title": "16 Conclusions from Liverpool 2-1 Spurs: Gakpo embarrasses £190m strikers (and £160m right-backs)",
+      "summary": "The difference-maker between Liverpool and Spurs was inevitable – and somehow neither of the £190m worth of struggling strikers who started.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/16-conclusions-liverpool-spurs-gakpo-solanke-isak",
+      "publishedAt": "2026-12-19T22:17:07.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "cbf3392797a28a",
+      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+      "summary": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T21:58:13.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "41d9cc1ff5e104",
+      "title": "Kai Havertz reaches decision on leaving Arsenal for Bayern Munich in January",
+      "summary": "Arsenal forward Kai Havertz has made up his mind on a potential move to Bayern Munich in the January transfer window.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/kai-havertz-arsenal-bayern-munich-january-transfer-deal-latest-update",
+      "publishedAt": "2026-12-19T21:50:50.000Z",
+      "category": "transfer",
+      "region": "england germany",
+      "tags": [
+        "Transfer",
+        "Arsenal",
+        "Bayern"
+      ]
+    },
+    {
+      "id": "8f89a7eb1f46bb",
+      "title": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
+      "summary": "Head coach confronts referee after the match Italian backs Solanke who missed two good chances Roberto De Zerbi claimed Tottenham were denied a clear penalty at Anfield...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
+      "publishedAt": "2026-12-19T21:47:37.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League",
+        "Transfer",
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "42e200c5949a45",
+      "title": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
+      "summary": "Rotherham turn to McClaren after sacking Alex Bruce 65-year-old manager is club’s head of football Steve McClaren, the former England manager, is returning to the dugou...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
+      "publishedAt": "2026-12-19T21:28:20.000Z",
+      "category": "league",
+      "region": "italy",
+      "tags": [
+        "Football",
+        "Inter"
+      ]
+    },
+    {
+      "id": "ec4c8ecc05ccc7",
+      "title": "Chelsea reach decision on selling Estevao to Arsenal for £90m in January",
+      "summary": "Chelsea have made up their minds on selling Brazil international winger Estevao Willian to Arsenal in the January transfer window.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/arsenal-chelsea-estevao-january-transfer-decision-reached",
+      "publishedAt": "2026-12-19T21:16:09.000Z",
+      "category": "transfer",
+      "region": "england italy",
+      "tags": [
+        "Transfer",
+        "Arsenal",
+        "Chelsea",
         "Inter"
       ]
     },
@@ -130,14 +326,15 @@ window.FOOTBALLDAY_DATA = {
     },
     {
       "id": "52af9ecdd9c50e",
-      "title": "Steve McClaren takes interim charge of Rotherham after Bruce sacking",
-      "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.",
+      "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
+      "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
       "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-19T20:35:02.000Z",
       "category": "league",
       "region": "italy",
       "tags": [
+        "Football",
         "Inter"
       ]
     },
@@ -183,8 +380,8 @@ window.FOOTBALLDAY_DATA = {
     },
     {
       "id": "24c2dc897e7809",
-      "title": "European football: Afonso Moreira double sends Leverkusen top; Milan held by Como",
-      "summary": "Leverkusen cruise to 4-1 win over 10-man Frankfurt Milan seven points adrift of Lazio heading into break Hosts Bayer Leverkusen eased past 10-man Eintracht Frankfurt 4-...",
+      "title": "European football: Afonso Moreira double sends Leverkusen top; Juventus beat Roma",
+      "summary": "Leverkusen cruise to 4-1 win over 10-man Frankfurt Roma suffer third successive Serie A defeat Hosts Bayer Leverkusen eased past 10-man Eintracht Frankfurt 4-1 to go to...",
       "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
       "publishedAt": "2026-12-19T20:12:14.000Z",
@@ -192,9 +389,9 @@ window.FOOTBALLDAY_DATA = {
       "region": "spain italy france germany",
       "tags": [
         "Football",
+        "Serie A",
         "Bundesliga",
-        "Barcelona",
-        "Psg"
+        "Barcelona"
       ]
     },
     {
@@ -268,21 +465,6 @@ window.FOOTBALLDAY_DATA = {
       ]
     },
     {
-      "id": "4c5afdadc06302",
-      "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
-      "summary": "Cody Gakpo showed Tottenham – and Dominic Solanke in particular – what they lack in front of goal with two clinical finishes to push Liverpool up to third, at least ove...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
-      "publishedAt": "2026-12-19T19:46:49.000Z",
-      "category": "transfer",
-      "region": "england italy",
-      "tags": [
-        "Football",
-        "Liverpool",
-        "Inter"
-      ]
-    },
-    {
       "id": "505df1bea3b56c",
       "title": "Liverpool match-winner Cody Gakpo makes Tottenham pay again after transfer miss",
       "summary": "For all the focus there had been on left-backs heading into the game as Andy Robertson returned to Anfield, it was a left winger who decided it.",
@@ -352,19 +534,6 @@ window.FOOTBALLDAY_DATA = {
       ]
     },
     {
-      "id": "57ba1ffe1a65e7",
-      "title": "Donnarumma slips up again to leave questions over Man City keeper",
-      "summary": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T18:46:10.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
       "id": "304034d1b01018",
       "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
       "summary": "Chelsea earn a hard-fought 2-1 win away to Brighton & Hove Albion to extend their unbeaten run in the Women's Super League to 21 matches and stay top of the table going...",
@@ -430,168 +599,6 @@ window.FOOTBALLDAY_DATA = {
       "region": "england",
       "tags": [
         "Premier League"
-      ]
-    },
-    {
-      "id": "be23ddbb807069",
-      "title": "Calvert-Lewin scores twice to help Leeds beat 10-man Fulham",
-      "summary": "FREE TO WATCH: Highlights from Leeds United's match against Fulham in the Premier League.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/watch/video/13625827/leeds-3-0-fulham-premier-league-highlights",
-      "publishedAt": "2026-12-19T17:24:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "77895fd3bf7d28",
-      "title": "Coventry score late to earn first away point of season at Bournemouth",
-      "summary": "FREE TO WATCH: Highlights from Bournemouth's match against Coventry City in the Premier League.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/watch/video/13625792/bournemouth-1-1-coventry-premier-league-highlights",
-      "publishedAt": "2026-12-19T17:15:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "5c655d217ccccf",
-      "title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
-      "summary": "Manchester City moved within three points of Arsenal ahead of the leaders hosting Manchester United on Sunday with a deserved – if hardly scintillating – victory agains...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
-      "publishedAt": "2026-12-19T17:07:16.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Arsenal",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "5aae902655b423",
-      "title": "Bayern Munich chief reveals January plans with Kai Havertz raid ‘not ruled out’",
-      "summary": "Bayern Munich chief Jan-Christian Dreesen has revealed the club’s January plans, with a move for Kai Havertz not ‘ruled out’ in 2027, per insider Florian Plettenberg.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/bayern-munich-chief-january-plans-kai-havertz-arsenal",
-      "publishedAt": "2026-12-19T17:01:18.000Z",
-      "category": "transfer",
-      "region": "germany",
-      "tags": [
-        "Bayern"
-      ]
-    },
-    {
-      "id": "840112b0500409",
-      "title": "Haaland sees off Hull despite scare after Donnarumma error",
-      "summary": "Erling Haaland scored to help Manchester City beat Hull City 2-1 at the Etihad Stadium despite a nervy finale thanks to Gianluigi Donnarumma’s awful error.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601",
-      "publishedAt": "2026-12-19T17:00:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "35f6455491e1c2",
-      "title": "Leeds late show sinks 10-man Fulham as VAR takes centre-stage",
-      "summary": "Leeds won a fourth straight Premier League match for the first time in 25 years and climbed to fourth after beating 10-man Fulham 3-0 in a game where VAR took centre-st...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/leeds-united-vs-fulham/report/559599",
-      "publishedAt": "2026-12-19T17:00:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "d1a2dc02f23a93",
-      "title": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
-      "summary": "Earps saves sixth penalty in four days Chelsea extend lead at top after beating Brighton Former England goalkeeper Mary Earps saved her sixth penalty in four days as Lo...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
-      "publishedAt": "2026-12-19T15:36:58.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Chelsea",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "a62a9ba33f79d3",
-      "title": "Gakpo haunts Spurs again to earn Liverpool win LIVE!",
-      "summary": "Gakpo haunts Spurs again to earn Liverpool win LIVE!",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/live/559600",
-      "publishedAt": "2026-12-19T15:30:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "0dbff997d224be",
-      "title": "Ollie Watkins told Tottenham transfer ‘perfect’ as Spurs ‘level’ warning sent",
-      "summary": "Ollie Watkins has been told Tottenham are the “perfect” club for him to return to the Premier League with, but a warning has been sent over the striker’s “level.”",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/ollie-watkins-tottenham-transfer-perfect",
-      "publishedAt": "2026-12-19T14:58:16.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Transfer"
-      ]
-    },
-    {
-      "id": "c14c9ba44dd6f9",
-      "title": "Sunderland vs Crystal Palace prediction: Mateta to secure all three points for the visitors",
-      "summary": "All the team news and predictions ahead of the Premier League clash between Sunderland and Crystal Palace.",
-      "source": "Football365",
-      "url": "https://www.football365.com/match-preview/sunderland-vs-crystal-palace-prediction-mateta-to-secure-all-three-points-for-the-visitors",
-      "publishedAt": "2026-12-19T14:49:12.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "4bc2feb2342db1",
-      "title": "Everton to torpedo Man Utd move for John Stones as David Moyes approves transfer",
-      "summary": "Everton are reportedly eyeing a move to re-sign John Stones in the January transfer window, with Manchester United also linked with the former Manchester City defender",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/john-stones-everton-return-man-utd-battle-david-moyes-approves-transfer",
-      "publishedAt": "2026-12-19T13:58:28.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Transfer",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "5e97caff1e864d",
-      "title": "Man Utd reach decision on signing Richarlison with Tottenham sale now ‘advanced’",
-      "summary": "Wantaway Tottenham striker is finally close to joining his next club, and it’s not Manchester United who have taken a pass despite being offered the player.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-reach-decision-signing-richarlison-tottenham-sale-advanced",
-      "publishedAt": "2026-12-19T13:38:05.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Manchester"
       ]
     }
   ],
