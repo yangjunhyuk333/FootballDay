@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:17:33.656Z",
+  "generatedAt": "2026-12-21T04:49:58.311Z",
   "windowDays": 7,
   "articles": [
     {
@@ -99,6 +99,166 @@
       "pinned": true
     },
     {
+      "id": "85d347c2af9d34",
+      "title": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+      "summary": "Frenchman now on 25 goals for season as Real Madrid win Freiburg go second in Germany; Napoli left frustrated Real Madrid ⁠kept the gap to the La Liga leaders, Barcelon...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
+      "publishedAt": "2026-12-20T23:51:31.000Z",
+      "category": "transfer",
+      "region": "spain italy",
+      "tags": [
+        "Football",
+        "La Liga",
+        "Barcelona",
+        "Real Madrid"
+      ]
+    },
+    {
+      "id": "a31eef3ba3b9b5",
+      "title": "Man Utd players need to acknowledge relegation battle - Rooney",
+      "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League be...",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T23:17:20.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "a18addb3821351",
+      "title": "Ipswich sack manager O'Neil after just six months",
+      "summary": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T22:54:58.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": "aa0da559d39c5f",
+      "title": "Bayern confident of Ngumoha deal - Monday's gossip",
+      "summary": "Bayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T22:48:41.000Z",
+      "category": "transfer",
+      "region": "england spain italy germany",
+      "tags": [
+        "Liverpool",
+        "Bayern",
+        "Juventus"
+      ]
+    },
+    {
+      "id": "9c051f6a3f2dea",
+      "title": "Papers: Chiesa to leave Liverpool, Richarlison set for Turkey switch",
+      "summary": "The top stories and transfer rumours from Monday's newspapers...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
+      "publishedAt": "2026-12-20T22:45:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer",
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "0cded7b101580a",
+      "title": "Xabi Alonso will not offer Alejandro Garnacho a way back from Aston Villa",
+      "summary": "Chelsea not ready to end winger’s troubled loan spell Emery expected to keep leaving Argentinian out of squad Chelsea have no plans to help Alejandro Garnacho out of hi...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa",
+      "publishedAt": "2026-12-20T22:30:17.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Transfer",
+        "Chelsea"
+      ]
+    },
+    {
+      "id": "d87feee633f68f",
+      "title": "State of play as European football enters winter break",
+      "summary": "As many of Europe's top leagues pause for a winter break, BBC Sport looks at the state of play across the continent.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T22:18:55.000Z",
+      "category": "league",
+      "region": "italy",
+      "tags": [
+        "Football",
+        "Inter"
+      ]
+    },
+    {
+      "id": "ca2690a9aa2c02",
+      "title": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
+      "summary": "Manchester United repeatedly cut through the heart of the champions as Mikel Arteta’s defence and midfield malfunctioned This was a strange game between two strange tea...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
+      "publishedAt": "2026-12-20T22:10:03.000Z",
+      "category": "league",
+      "region": "england italy",
+      "tags": [
+        "Football",
+        "Premier League",
+        "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "fd2ae49ea18882",
+      "title": "16 Conclusions from Arsenal 3-2 Man Utd: Bottom at Christmas, top at Christmas, and everything in between",
+      "summary": "Arsenal didn’t play that well but won again to go six points clear at the top. Man Utd played okay but lost again to be bottom at Christmas.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/arsenal-condemn-man-utd-to-bottom-premier-league-christmas-16-conclusions",
+      "publishedAt": "2026-12-20T21:59:45.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "b63c20cf5d0c66",
+      "title": "Everton’s Hikaru Kitagawa out of hospital after neck injury scare in WSL",
+      "summary": "Match against Manchester City paused for 10 minutes Manchester United’s unbeaten run ends against Spurs Hikaru Kitagawa was taken to hospital for tests on a neck injury...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl",
+      "publishedAt": "2026-12-20T21:38:38.000Z",
+      "category": "issue",
+      "region": "england italy",
+      "tags": [
+        "Football",
+        "Arsenal",
+        "Manchester",
+        "Inter"
+      ]
+    },
+    {
+      "id": "67358e00931667",
+      "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+      "summary": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T21:30:14.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Arsenal"
+      ]
+    },
+    {
       "id": "a8fe180bae860f",
       "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
       "summary": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the...",
@@ -124,21 +284,6 @@
         "Premier League",
         "Arsenal",
         "Manchester"
-      ]
-    },
-    {
-      "id": "aa0da559d39c5f",
-      "title": "Bayern confident of Ngumoha deal - Monday's gossip",
-      "summary": "Bayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T20:46:36.000Z",
-      "category": "transfer",
-      "region": "england spain italy germany",
-      "tags": [
-        "Liverpool",
-        "Bayern",
-        "Juventus"
       ]
     },
     {
@@ -183,33 +328,6 @@
       ]
     },
     {
-      "id": "a18addb3821351",
-      "title": "Ipswich sack manager O'Neil after just six months",
-      "summary": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T20:18:17.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "4f3f3751f2aff1",
-      "title": "Rashford debate: EVERY word of Keane and Richards' heated exchange",
-      "summary": "Roy Keane and Micah Richards had a heated debate about Marcus Rashford following the Manchester United player’s performance in their 3-2 defeat to Arsenal on Sunday.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13626292/marcus-rashford-debate-every-word-of-roy-keane-and-micah-richards-heated-exchange-about-the-man-utd-player",
-      "publishedAt": "2026-12-20T20:10:00.000Z",
-      "category": "issue",
-      "region": "england",
-      "tags": [
-        "Arsenal",
-        "Manchester"
-      ]
-    },
-    {
       "id": "68c2b0dc36b567",
       "title": "Gary O’Neil sacked with Ipswich 19th as favourite to take over revealed",
       "summary": "Gary O’Neil has been relieved of his duties as Ipswich manager after the club slipped to 19th in the Premier League after a heavy loss to Brighton.",
@@ -233,6 +351,21 @@
       "region": "england",
       "tags": [
         "Liverpool"
+      ]
+    },
+    {
+      "id": "1cdfbc41b751fb",
+      "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+      "summary": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's...",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T20:03:21.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Arsenal",
+        "Manchester"
       ]
     },
     {
@@ -303,16 +436,15 @@
       ]
     },
     {
-      "id": "8930840e991936",
-      "title": "Fernandes says relegation 'won't happen' to Man Utd",
-      "summary": "Bruno Fernandes has insisted Manchester United will not be relegated this season despite the club sitting at the bottom of the Premier League table at Christmas.",
+      "id": "4104e8689616b0",
+      "title": "'Cool your jets!' - Micah & Keane's HEATED debate over Rashford!",
+      "summary": "Micah Richards and Roy Keane get themselves into a big heated debate over Manchester United's Marcus Rashford.",
       "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13626270/bruno-fernandes-insists-relegation-wont-happen-to-man-utd-despite-club-being-bottom-of-table-at-christmas",
-      "publishedAt": "2026-12-20T19:03:00.000Z",
-      "category": "transfer",
+      "url": "https://www.skysports.com/watch/video/13626275/micah-richards-and-roy-keane-get-into-heated-debate-over-man-utds-marcus-rashford",
+      "publishedAt": "2026-12-20T19:22:00.000Z",
+      "category": "issue",
       "region": "england",
       "tags": [
-        "Premier League",
         "Manchester"
       ]
     },
@@ -356,21 +488,6 @@
       "category": "transfer",
       "region": "england",
       "tags": [
-        "Arsenal",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "d1648a421d4c49",
-      "title": "Arsenal hold on to beat Man Utd despite fightback from bottom side",
-      "summary": "FREE TO WATCH: Highlights from the Premier League match between Arsenal and Manchester United.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/watch/video/13626255/arsenal-3-2-manchester-united-premier-league-highlights",
-      "publishedAt": "2026-12-20T18:37:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
         "Arsenal",
         "Manchester"
       ]
@@ -486,118 +603,6 @@
         "Football",
         "World Cup",
         "Fifa"
-      ]
-    },
-    {
-      "id": "b63c20cf5d0c66",
-      "title": "Everton’s Hikaru Kitagawa taken to hospital for tests on neck injury in WSL",
-      "summary": "Match against Manchester City paused for 10 minutes Manchester United’s unbeaten run ends against Spurs Hikaru Kitagawa was taken to hospital for further tests on a nec...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl",
-      "publishedAt": "2026-12-20T17:21:13.000Z",
-      "category": "issue",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Arsenal",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "0f85878d98cc5d",
-      "title": "Barcelona see Man City star as standout addition as Phil Foden exit chance revealed",
-      "summary": "Barcelona have reportedly identified Manchester City star Josko Gvardiol as a standout candidate, while the chances of Phil Foden moving on have been revealed.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/barcelona-man-city-star-josko-gvardiol-standout-addition-phil-foden-bayern-munich",
-      "publishedAt": "2026-12-20T16:24:31.000Z",
-      "category": "transfer",
-      "region": "england spain",
-      "tags": [
-        "Manchester",
-        "Barcelona"
-      ]
-    },
-    {
-      "id": "cd28136504f274",
-      "title": "Forest survive nervy finish to secure win against Everton",
-      "summary": "FREE TO WATCH: Highlights from Nottingham Forest's match against Everton in the Premier League.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/watch/video/13626180/nottingham-forest-2-1-everton-premier-league-highlights",
-      "publishedAt": "2026-12-20T16:19:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "0a9822ebf87181",
-      "title": "Late SCENES! Last-gasp equaliser earns Sunderland point vs Palace",
-      "summary": "FREE TO WATCH: Highlights from Sunderland's match against Crystal Palace in the Premier League.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/watch/video/13626177/sunderland-2-2-crystal-palace-premier-league-highlights",
-      "publishedAt": "2026-12-20T16:16:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "26f3e78cdc4a97",
-      "title": "Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton",
-      "summary": "For David Moyes, a 500th Premier League match in charge of Everton ended in exasperation. Defeat at Nottingham Forest extended an alarming run to six league matches wit...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report",
-      "publishedAt": "2026-12-20T16:12:41.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Premier League"
-      ]
-    },
-    {
-      "id": "857002de544cae",
-      "title": "Real Madrid interest in Trey Nyoni revealed as Iraola confirms his Liverpool decision",
-      "summary": "Real Madrid interest in thriving Liverpool man Trey Nyoni during the summer has been revealed by an insider X account, with Andoni Iraola confirming why he didn’t let h...",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/real-madrid-interest-trey-nyoni-liverpool-andoni-iraola",
-      "publishedAt": "2026-12-20T15:48:57.000Z",
-      "category": "transfer",
-      "region": "england spain italy",
-      "tags": [
-        "Liverpool",
-        "Real Madrid",
-        "Inter"
-      ]
-    },
-    {
-      "id": "a10dc4c2b9b1b4",
-      "title": "Trent Alexander-Arnold ‘desperate’ for Liverpool return after Real Madrid ‘mistake’",
-      "summary": "Trent Alexander-Arnold is ‘desperate’ to return to Liverpool after admitting his move to Real Madrid has been a ‘mistake,’ per an X account.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/trent-alexander-arnold-desperate-liverpool-real-madrid",
-      "publishedAt": "2026-12-20T15:04:28.000Z",
-      "category": "transfer",
-      "region": "england spain",
-      "tags": [
-        "Liverpool",
-        "Real Madrid"
-      ]
-    },
-    {
-      "id": "aee2a4689336f3",
-      "title": "Man Utd: Ornstein predicts two ‘big’ January signings; reveals huge budget update – ‘they can go further’",
-      "summary": "Respected reporter David Ornstein has revealed a huge update on Manchester United’s transfer plans, with two January signings predicted.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-ornstein-predicts-two-big-january-signings-reveals-huge-budget-update",
-      "publishedAt": "2026-12-20T15:00:22.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Transfer",
-        "Manchester"
       ]
     }
   ],
