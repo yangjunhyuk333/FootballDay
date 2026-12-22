@@ -1,5 +1,5 @@
 window.FOOTBALLDAY_DATA = {
-  "generatedAt": "2026-12-22T00:14:08.175Z",
+  "generatedAt": "2026-12-22T13:43:48.531Z",
   "windowDays": 7,
   "articles": [
     {
@@ -99,8 +99,485 @@ window.FOOTBALLDAY_DATA = {
       "pinned": true
     },
     {
+      "id": "39f3591c3ef4d2",
+      "title": "Tottenham: Samu Omorodion reaches verdict on joining Spurs in January with striker transfer agreed",
+      "summary": "Porto striker Samu Omorodion has reportedly reached a verdict on whether to join Tottenham Hotspur in January, with Richarlison nearing an exit.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/tottenham-samu-omorodion-reaches-verdict-joining-january-striker-transfer-agreed",
+      "publishedAt": "2026-12-22T13:31:52.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer"
+      ]
+    },
+    {
+      "id": "8261a19464addf",
+      "title": "Man City: Donnarumma ready to jump ship with his wife choosing next move",
+      "summary": "Gianluigi Donnarumma is ‘keenly considering’ one club as he eyes an exit from Manchester City with his wife not ‘thrilled’ by their current situation.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-city-gianluigi-donnarumma-ready-jump-ship-man-city-wife",
+      "publishedAt": "2026-12-22T13:14:30.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "d0a36f39fc37cc",
+      "title": "Best Premier League transfers of the season XI sees Spurs laugh and cry while Villa duo soar",
+      "summary": "Which new players have made the biggest impact in the Premier League this season and what would it look like if we put them all in one team?",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/best-premier-league-signings-2026-27-season",
+      "publishedAt": "2026-12-22T13:10:34.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Transfer"
+      ]
+    },
+    {
+      "id": "c585df7424714d",
+      "title": "Man City FFP: EFL ‘almost certain’ to accept multi-year punishment amid claim on ‘sanction agreement’",
+      "summary": "The chances of Manchester City being given a multi-season punishment have reportedly increased, with a ‘sanction agreement’ ruled out.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-city-ffp-efl-almost-certain-accept-multi-year-punishment-sanction-agreement",
+      "publishedAt": "2026-12-22T12:54:46.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "571468a06d4138",
+      "title": "Moving the Goalposts | Ten years of Season: ‘Our mission is to counter the male, pale and stale of modern football culture’",
+      "summary": "Today’s newsletter speaks to Felicia Pennant who, a decade ago, founded a zine which mixed football and fashion “I ran my idea by a few people and they were like: ‘Fash...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/22/ten-years-of-season-countering-male-pale-and-stale-of-modern-football-culture",
+      "publishedAt": "2026-12-22T12:25:34.000Z",
+      "category": "league",
+      "region": "england italy",
+      "tags": [
+        "Football",
+        "Chelsea",
+        "Inter"
+      ]
+    },
+    {
+      "id": "ee1692c01f7b86",
+      "title": "Reynolds: Why Mahomes and Chiefs have real concerns",
+      "summary": "Losing at home to the New England Patriots on Monday Night Football has left me with very little confidence in the Kansas City Chiefs, but maybe we shouldn't be that su...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/nfl/news/12040/13626784/patrick-mahomes-and-kansas-city-chiefs-have-real-concerns-and-are-not-nfl-powerhouses-says-neil-reynolds",
+      "publishedAt": "2026-12-22T12:20:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Football"
+      ]
+    },
+    {
+      "id": "38f78803237cd7",
+      "title": "Manchester United need ‘miracle’ for ‘impossible’ escape after crushing ‘fresh blow’",
+      "summary": "Manchester United need ‘a miracle’ and ‘something extraordinary’ to survive this season, especially after suffering a ‘fresh blow’.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/manchester-united-miracle-impossible-escape-crushing-fresh-blow",
+      "publishedAt": "2026-12-22T12:15:03.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "c1fd52d8b946c7",
+      "title": "Cushing takes charge at Arsenal as Spurs make history – Women’s Football Weekly",
+      "summary": "Faye Carruthers is joined by Sophie Downey and Ayisha Gulati to discuss Nick Cushing’s Arsenal arrival and the final weekend of WSL action this year Nick Cushing is bac...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/audio/2026/dec/22/arsenal-nick-cushing-tottenham-manchester-city-womens-football-weekly-podcast",
+      "publishedAt": "2026-12-22T11:54:45.000Z",
+      "category": "league",
+      "region": "england italy",
+      "tags": [
+        "Football",
+        "Arsenal",
+        "Chelsea",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "a6cd2f7515889d",
+      "title": "David Squires on … Santa Haaland bringing joy to the football world",
+      "summary": "Our cartoonist on some strange requests from visitors to the undercover Manchester City striker’s grotto Buy a copy of this cartoon in our Print Shop David’s book, Chao...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/picture/2026/dec/22/david-squires-on-santa-haaland-bringing-joy-to-the-football-world",
+      "publishedAt": "2026-12-22T11:38:31.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "f1ffe8ec85b284",
+      "title": "Arsenal: Romano reveals top priority Gunners transfer target will leave PL rivals – ‘I expect him to go’",
+      "summary": "Fabrizio Romano has revealed a major update on Junior Kroupi’s future at AFC Bournemouth ahead of a potential move to Arsenal.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/arsenal-romano-reveals-leading-transfer-target-will-leave-pl-rivals",
+      "publishedAt": "2026-12-22T11:36:51.000Z",
+      "category": "transfer",
+      "region": "england italy",
+      "tags": [
+        "Transfer",
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "2e4fe82d1b90aa",
+      "title": "The tactical tweak that could save Man Utd from relegation",
+      "summary": "There were marked differences in Manchester United's performance at Arsenal at the weekend. The first half was horribly erratic and open - and essentially cost them the...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
+      "publishedAt": "2026-12-22T11:34:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "7bc983c786f565",
+      "title": "Transfer Centre LIVE! Send us your January transfer window questions",
+      "summary": "Transfer Centre LIVE! Send us your January transfer window questions",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "publishedAt": "2026-12-22T11:30:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer"
+      ]
+    },
+    {
+      "id": "62bfe736704fe3",
+      "title": "Liverpool: Fabrizio Romano drops dream 394-word update on Lamine Camara transfer",
+      "summary": "Monaco are ‘ready to sell’ Lamine Camara to Liverpool in January, and the Reds will NOT face competition from Chelsea, according to Fabrizio Romano.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/liverpool-fabrizio-romano-dream-394-word-update-lamine-camara-transfer",
+      "publishedAt": "2026-12-22T11:28:26.000Z",
+      "category": "transfer",
+      "region": "england italy france",
+      "tags": [
+        "Transfer",
+        "Chelsea",
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "9e8b8a59944975",
+      "title": "Paul Scholes tells Man Utd to sign 38-year-old striker as United tipped to get relegated on one condition",
+      "summary": "Paul Scholes has urged Manchester United to sign 38-year-old Robert Lewandowski in January, and Nicky Butt has made a relegation prediction.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/paul-scholes-tells-man-utd-sign-38-year-old-striker-united-relegated-one-condition",
+      "publishedAt": "2026-12-22T11:09:50.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "e5dea12cd626ab",
+      "title": "Man City appeal hearing concludes - this is what happens now",
+      "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T10:39:11.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "eb59282ff8c781",
+      "title": "Man Utd reach final decision on signing Victor Osimhen in January as he declares his ‘dream’ to join",
+      "summary": "It has been claimed that Victor Osimhen’s “dream is to play for” Manchester United, and the club have decided on a potential January transfer.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-reach-final-decision-signing-victor-osimhen-january-dream",
+      "publishedAt": "2026-12-22T10:28:27.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "ac4a2bf4d41470",
+      "title": "Man Utd target Watkins has 'no interest' in Premier League return",
+      "summary": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T10:12:36.000Z",
+      "category": "league",
+      "region": "england italy",
+      "tags": [
+        "Premier League",
+        "Inter"
+      ]
+    },
+    {
+      "id": "e8516b998b1ea2",
+      "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
+      "summary": "The Canadian Premier League commissioner and former Football Australia CEO sees the success of the 2026 World Cup as proof the sport has a new epicenter North America i...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups",
+      "publishedAt": "2026-12-22T10:00:50.000Z",
+      "category": "worldcup",
+      "region": "england italy",
+      "tags": [
+        "Football",
+        "Soccer",
+        "Premier League",
+        "World Cup"
+      ]
+    },
+    {
+      "id": "1c4e3fbb97a105",
+      "title": "Man Utd survival guide: 10 lessons from previous bottom-at-Christmas Premier League relegation-dodgers",
+      "summary": "Only four teams have done what Man United must now attempt: avoid Premier League relegation after being bottom of Christmas. So how did they do it?",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-survival-guide-10-lessons-bottom-christmas-relegation-avoid",
+      "publishedAt": "2026-12-22T09:59:05.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": "330f45781e6093",
+      "title": "Premier League sack race: O’Neil takes bronze to leave Alonso among a new leading pack",
+      "summary": "Carrick, Sage and O’Neil have all come and gone. So who’s next for the chop in what does now look like a tricky Sack Race to call?",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/premier-league-sack-race-next-manager-leave",
+      "publishedAt": "2026-12-22T09:58:15.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": "a8ca0d909e31e2",
+      "title": "Which Premier League players are close to yellow-card suspensions?",
+      "summary": "A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T09:54:29.000Z",
+      "category": "issue",
+      "region": "england",
+      "tags": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": "9e08daf673905c",
+      "title": "Tottenham now on brink of ‘closing deal’ for Man Utd target as real reason for choosing Spurs revealed",
+      "summary": "Tottenham Hotspur are reportedly set to beat Manchester United in the race to land Piero Ausilio for one main reason.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/tottenham-on-brink-closing-deal-man-utd-target-real-reason-choosing-spurs",
+      "publishedAt": "2026-12-22T09:52:05.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "58e3f44c7ce2a8",
+      "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
+      "summary": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T09:37:14.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "7a2239e28d1376",
+      "title": "Who broke Mikel Arteta? Ronaldinho, Jay-Jay Okocha or David Moyes…",
+      "summary": "A varied Mailbox takes in Everton and Villa while asking why Mikel Arteta is the way he is. And, of course, Manchester United…",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/mailbox-arsenal-mikel-arteta-psh-ronaldinho-okocha-moyes-man-utd",
+      "publishedAt": "2026-12-22T09:36:04.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "0432bcdde65068",
+      "title": "Man Utd: Romano reveals decision on Simakan joining Red Devils on loan in January and striker ‘solution’",
+      "summary": "Fabrizio Romano has revealed whether Manchester United can sign Al-Nassr centre-back Mohamed Simakan on loan in January.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-romano-reveals-decision-simakan-joining-red-devils-striker-solution",
+      "publishedAt": "2026-12-22T09:24:20.000Z",
+      "category": "transfer",
+      "region": "england italy",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "7e0f59dc931001",
+      "title": "Liverpool now ‘clearly pushing’ for £59m star as ‘more realistic’ January signing with Chelsea hijack off",
+      "summary": "Liverpool are reportedly “clearly pushing” for AS Monaco star Lamine Camara, with a Chelsea hijack currently off the table.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/liverpool-clearly-pushing-59m-star-realistic-january-signing-chelsea-hijack-off",
+      "publishedAt": "2026-12-22T08:57:05.000Z",
+      "category": "transfer",
+      "region": "england france",
+      "tags": [
+        "Chelsea",
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "95739cd82112da",
+      "title": "Man Utd takeover: PL verdict on ‘approving’ Saudi deal to oust Glazers revealed amid Man City factor",
+      "summary": "The Premier League have been tipped to block a Saudi consortium from buying Manchester United from the Glazer family.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-takeover-pl-verdict-approving-saudi-deal-oust-glazers-man-city-factor",
+      "publishedAt": "2026-12-22T08:33:52.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "f402792cb98771",
+      "title": "Top for Christmas but will 2027 deliver for Boro?",
+      "summary": "Middlesbrough can enjoy Christmas at the top of the Championship, but will they get the Premier League present they crave?",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv622rew623do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T08:33:12.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": "1c9ec1761bb326",
+      "title": "Barcelona star picks Liverpool over Man Utd with January deal likely to be agreed",
+      "summary": "A Barcelona star Liverpool and Man Utd have both held discussions over favours a move to Anfield, and a report claims a deal is now likely to be agreed.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/barcelona-alejandro-balde-picks-liverpool-over-man-utd-january-likely-agreed",
+      "publishedAt": "2026-12-22T08:20:34.000Z",
+      "category": "transfer",
+      "region": "england spain",
+      "tags": [
+        "Liverpool",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "7d24c060673b1d",
+      "title": "How Man Utd turned tables against Arsenal with tactic that should give Pochettino hope",
+      "summary": "It was yet more misery for Man Utd but Mauricio Pochettino at least left the Emirates with more hope after a significant tactical change.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-turned-tables-against-arsenal-tactic-pochettino-hope",
+      "publishedAt": "2026-12-22T08:14:02.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "cf52f8ac770eb7",
+      "title": "Neville brutally blasts Chelsea as Carragher reveals top transfer priority with starter now a ‘real worry’",
+      "summary": "Gary Neville and Jamie Carragher have brutally hit out at Chelsea after Monday night’s disappointing 2-0 loss to Aston Villa.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/neville-brutally-blasts-chelsea-carragher-reveals-top-transfer-priority-starter-real-worry",
+      "publishedAt": "2026-12-22T08:03:35.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer",
+        "Chelsea"
+      ]
+    },
+    {
+      "id": "a79e74a3058617",
+      "title": "Rooney to star in new BBC football quiz show",
+      "summary": "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T08:00:07.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "e9e4d6e86e041c",
+      "title": "The 100 best male footballers in the world 2026 – Nos 100-41",
+      "summary": "Ayyoub Bouaddi, Yan Diomande and Donyell Malen are among positions 70-41 as we continue our countdown to the planet’s best players this year 2025 edition | 2024 | 2023...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+      "publishedAt": "2026-12-22T08:00:06.000Z",
+      "category": "league",
+      "region": "italy",
+      "tags": [
+        "Football",
+        "Inter"
+      ]
+    },
+    {
+      "id": "a1c3af48dbcd9d",
+      "title": "Carragher claims Man Utd relegation ON for one huge reason amid two-pronged ‘formula’ for survival",
+      "summary": "Jamie Carragher has explained why Manchester United can get relegated this season, though there is a two-pronged formula for survival.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/carragher-claims-man-utd-relegation-on-one-huge-reason-two-pronged-formula-survival",
+      "publishedAt": "2026-12-22T07:28:21.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "23fa515e9697be",
+      "title": "‘The heart of our communities’: how football clubs like Everton are tackling the Neets crisis",
+      "summary": "Club charities offer targeted support for 16- to 24-year-olds – and they are keen to do more if they receive funding After only three days’ training as a football stewa...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/society/2026/dec/22/youth-hubs-football-clubs-neets-training-employment",
+      "publishedAt": "2026-12-22T07:00:58.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football"
+      ]
+    },
+    {
       "id": "9488ff5a216c01",
-      "title": "Alysson outshines Estevao as Villa's Brazilian forward impresses again",
+      "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
       "summary": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford B...",
       "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
@@ -109,490 +586,6 @@ window.FOOTBALLDAY_DATA = {
       "region": "england",
       "tags": [
         "Chelsea"
-      ]
-    },
-    {
-      "id": "45cf8d948b1a3d",
-      "title": "📈The 50 best women's soccer players in the world for 2026, ranked!",
-      "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and ana...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
-      "publishedAt": "2026-12-22T00:06:29.000Z",
-      "category": "worldcup",
-      "region": "global",
-      "tags": [
-        "Soccer",
-        "World Cup"
-      ]
-    },
-    {
-      "id": "cadd0d8eedc261",
-      "title": "'A perfect fit': Roberto Martínez named USMNT coach after Pochettino exit",
-      "summary": "Former Belgium and Portugal manager Roberto Martínez was appointed USMNT head coach on Monday for the 2030 World Cup cycle.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50844220/roberto-martinez-named-usa-coach-pochettino",
-      "publishedAt": "2026-12-22T00:06:28.000Z",
-      "category": "worldcup",
-      "region": "global",
-      "tags": [
-        "World Cup"
-      ]
-    },
-    {
-      "id": "2bab760acade0d",
-      "title": "Emery Christmas for Unai: Villa boss says win at Chelsea is his 'present'",
-      "summary": "Unai Emery has said Aston Villa's 2-0 win at Chelsea on Monday night is his \"Christmas\" ahead of a busy festive schedule.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
-      "publishedAt": "2026-12-22T00:06:28.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Chelsea"
-      ]
-    },
-    {
-      "id": "f00b4aa414f9c8",
-      "title": "Messi: I'll miss being part of Argentina team but made right decision",
-      "summary": "Lionel Messi said he will miss being a part of the Argentina team after retiring from international duty, but remains convinced he made the right decision.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50849180/lionel-messi-miss-argentina-made-right-decision",
-      "publishedAt": "2026-12-22T00:06:28.000Z",
-      "category": "league",
-      "region": "italy",
-      "tags": [
-        "Inter"
-      ]
-    },
-    {
-      "id": "e36656574fe578",
-      "title": "Sources: Chelsea target January return for Sam Kerr from Gotham FC",
-      "summary": "Chelsea are in talks with Gotham FC over a potential January return for forward Sam Kerr, just six months after she signed with the NWSL club, sources told ESPN.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50851646/chelsea-sam-kerr-return-gotham-six-months-exit",
-      "publishedAt": "2026-12-22T00:06:28.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Chelsea"
-      ]
-    },
-    {
-      "id": "ad55644dec7b95",
-      "title": "Barcelona to temporarily move out of Camp Nou again in 2027",
-      "summary": "Barcelona plan to resume work on the Spotify Camp Nou at the end of this season and will play at the Estadi Olímpic with its home ground expected to be ready in early 2...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50849048/barcelona-temporarily-move-camp-nou-2027",
-      "publishedAt": "2026-12-22T00:06:28.000Z",
-      "category": "league",
-      "region": "spain",
-      "tags": [
-        "Barcelona"
-      ]
-    },
-    {
-      "id": "f306bc4a5fb85e",
-      "title": "USMNT midfielder Berhalter suffers gruesome finger injury",
-      "summary": "United States men's national team international Sebastian Berhalter suffered a nasty finger injury during Middlesbrough's win against Portsmouth.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50846856/usmnt-sebastian-berhalter-suffers-gruesome-finger-injury",
-      "publishedAt": "2026-12-22T00:06:28.000Z",
-      "category": "issue",
-      "region": "italy",
-      "tags": [
-        "Inter"
-      ]
-    },
-    {
-      "id": "657086620f74b9",
-      "title": "FIFA docks Colombian club 24 points for match manipulation",
-      "summary": "Colombian club Boyacá Chicó was found guilty of match manipulation on Monday, docking the team 24 points across next year's two domestic tournaments.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50849565/fifa-docks-colombian-club-24-points-match-manipulation",
-      "publishedAt": "2026-12-22T00:06:28.000Z",
-      "category": "worldcup",
-      "region": "global",
-      "tags": [
-        "Fifa"
-      ]
-    },
-    {
-      "id": "f41d103ef3598a",
-      "title": "One rushed and one overturned - Aston Villa's red card chaos",
-      "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T00:06:14.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Chelsea"
-      ]
-    },
-    {
-      "id": "1ebb65127aa4de",
-      "title": "Who has made Troy's Premier League team of the week?",
-      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T23:59:48.000Z",
-      "category": "ratings",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "5f0a11aa873b2f",
-      "title": "Chelsea desperately need help in winter transfer window as loss to Aston Villa serves as a warning",
-      "summary": "If Chelsea are going to transform into Premier League contenders in the transfer window, they should copy Aston Villa.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50851545/chelsea-transfer-failure-winter-window-loss-aston-villa",
-      "publishedAt": "2026-12-21T23:49:33.000Z",
-      "category": "transfer",
-      "region": "england italy",
-      "tags": [
-        "Premier League",
-        "Transfer",
-        "Chelsea",
-        "Inter"
-      ]
-    },
-    {
-      "id": "5b8667ec1654b1",
-      "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
-      "summary": "Premier League: Chelsea 0-2 Aston Villa - Unai Emery interview",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T23:30:04.000Z",
-      "category": "league",
-      "region": "england italy",
-      "tags": [
-        "Premier League",
-        "Chelsea",
-        "Inter"
-      ]
-    },
-    {
-      "id": "3ca29c867124be",
-      "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
-      "summary": "Chelsea manager Xabi Alonso believes his side \"could have done better\" in their 2-0 loss to Aston Villa, after second-half goals from Danny Welbeck and Joao Pedro were...",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T23:11:28.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Chelsea"
-      ]
-    },
-    {
-      "id": "200aa0ed994f86",
-      "title": "Gary Neville’s ego exposed as Aston Villa triumph over feeble Chelsea and John Brooks",
-      "summary": "Chelsea failed to make the most of the support of John Brooks and Gary Neville as Aston Villa punished their feeble defence and dealt comfortably with a stacked but too...",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/opinion-aston-villa-beat-feeble-chelsea-ego-driven-gary-neville-terrible-john-brooks",
-      "publishedAt": "2026-12-21T23:00:39.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Chelsea"
-      ]
-    },
-    {
-      "id": "a97c7cf049abe6",
-      "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
-      "summary": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T22:52:40.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Chelsea"
-      ]
-    },
-    {
-      "id": "cc24e0e4e0552a",
-      "title": "Man United are bottom at Christmas. So what? They can get out of this.",
-      "summary": "Being bottom at Christmas doesn't mean Man United are finished; they can take more positives from the Arsenal defeat than the Gunners can. Plus: Juventus dent Roma's to...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50847289/man-united-relegation-premier-league-arsenal",
-      "publishedAt": "2026-12-21T22:51:28.000Z",
-      "category": "league",
-      "region": "england italy",
-      "tags": [
-        "Arsenal",
-        "Juventus"
-      ]
-    },
-    {
-      "id": "f51feab6096aa8",
-      "title": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
-      "summary": "Premier League due to publish decision within 30 days Date for verdict may be affected by Christmas period Manchester City’s appeal against a ruling finding them guilty...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league",
-      "publishedAt": "2026-12-21T22:40:58.000Z",
-      "category": "league",
-      "region": "england italy",
-      "tags": [
-        "Football",
-        "Premier League",
-        "Manchester",
-        "Inter"
-      ]
-    },
-    {
-      "id": "28de92b3d20e5e",
-      "title": "Man United are bottom, but was loss at Arsenal the beginning of a turnaround?",
-      "summary": "Man United will spend Christmas bottom of the table for the first time since 1936, but Sunday's loss at Arsenal suggests relegation is no certainty.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table",
-      "publishedAt": "2026-12-21T22:37:33.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "2f5e40b93b30f2",
-      "title": "How Roberto Martinez will be different to Mauricio Pochettino for the USMNT",
-      "summary": "Hiring Martinez is mainly about reaching World Cup quarterfinals. Can he improve on Poch's foundations?",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50846666/usmnt-roberto-martinez-pochettino-ussf-world-cup",
-      "publishedAt": "2026-12-21T22:36:42.000Z",
-      "category": "worldcup",
-      "region": "global",
-      "tags": [
-        "World Cup"
-      ]
-    },
-    {
-      "id": "443c0a042e7105",
-      "title": "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss",
-      "summary": "Gary Neville says Chelsea's inconsistency and defensive frailties once again proved to be their undoing in their 2-0 home defeat to Aston Villa.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat",
-      "publishedAt": "2026-12-21T22:31:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Chelsea"
-      ]
-    },
-    {
-      "id": "bbd10aeeae2511",
-      "title": "Papers: Man Utd set to revive interest in Premier League defender",
-      "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13626639/man-utd-set-to-revive-interest-in-fulham-defender-antonee-robinson-in-january-transfer-window-paper-talk",
-      "publishedAt": "2026-12-21T22:30:00.000Z",
-      "category": "transfer",
-      "region": "england italy",
-      "tags": [
-        "Premier League",
-        "Transfer",
-        "Inter"
-      ]
-    },
-    {
-      "id": "f1d01b1c0bc2a5",
-      "title": "Alysson scores twice as 10-man Villa beat Chelsea in chaotic contest",
-      "summary": "Highlights from the Premier League match between Chelsea and Aston Villa.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/watch/video/13626646/chelsea-0-2-aston-villa-premier-league-highlights",
-      "publishedAt": "2026-12-21T22:20:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Chelsea"
-      ]
-    },
-    {
-      "id": "7857fe629c8a85",
-      "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
-      "summary": "Emiliano Martínez made himself a lifelong villain with the Villans after saying the weather in Birmingham reminded him of a cemetery, but there is plenty of life in the...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
-      "publishedAt": "2026-12-21T22:00:56.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Chelsea"
-      ]
-    },
-    {
-      "id": "2864047fd24856",
-      "title": "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
-      "summary": "Alysson scored twice before having his red card controversially overturned as 10-man Aston Villa won 2-0 at Chelsea after Joao Gomes was contentiously sent off.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598",
-      "publishedAt": "2026-12-21T22:00:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Chelsea"
-      ]
-    },
-    {
-      "id": "43bceb76c95ae6",
-      "title": "Football Daily",
-      "summary": "Are United improving or were Arsenal just bad? And does bottom at Christmas matter?",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pvhhhd?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T21:12:00.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "82630f12602d29",
-      "title": "Man City appeal hearing concludes with outcome expected in January",
-      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by t...",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T21:09:37.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "1a6a97aca00a79",
-      "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
-      "summary": "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T20:47:06.000Z",
-      "category": "league",
-      "region": "england italy",
-      "tags": [
-        "Arsenal",
-        "Liverpool",
-        "Manchester",
-        "Inter"
-      ]
-    },
-    {
-      "id": "e2cba0595b8d38",
-      "title": "Man City charges Q&A: What happens now the appeal hearing is done?",
-      "summary": "Manchester City's appeal hearing into their guilty verdict of over 100 charges related to breaches of Premier League financial rules has come to an end. Sky Sports News...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end",
-      "publishedAt": "2026-12-21T20:23:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "94ea283a949807",
-      "title": "Man City appeal hearing concludes with decision expected in January",
-      "summary": "Manchester City's appeal hearing against a ruling that they breached 114 Premier League financial rules has concluded, with a decision expected in January.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
-      "publishedAt": "2026-12-21T19:57:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "442ea7b4095116",
-      "title": "Carragher tells Pochettino what to do with Marcus Rashford after ‘unbelievable’ Man Utd moment",
-      "summary": "Jamie Carragher has sent Mauricio Pochettino a message over Marcus Rashford after an “unbelievable” moment for Man Utd against Arsenal on Sunday.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/carragher-pochettino-rashford-unbelievable-man-utd",
-      "publishedAt": "2026-12-21T19:50:49.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "81b798b76a81a8",
-      "title": "Ollie Watkins makes Man Utd transfer decision and explains why",
-      "summary": "Al-Hilal striker Ollie Watkins has made it clear whether he has any desire to join Manchester United in the January transfer window.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/ollie-watkins-manchester-united-al-hilal-january-2027-transfer-decision-reached",
-      "publishedAt": "2026-12-21T19:20:53.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Transfer",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "793bda6b4c76af",
-      "title": "Chelsea star aims dig at Liverpool fans who are ‘first to say bad things’ after 2023 ‘regret’",
-      "summary": "Chelsea star Romeo Lavia has aimed a dig at Liverpool fans after they jeered him and Moises Caicedo during the Blues’ 3-0 win over the Reds.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/chelsea-takes-aim-liverpool-fans-regret-2023-decision-blame-klopp-for",
-      "publishedAt": "2026-12-21T19:16:02.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Chelsea",
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "100c892c175b9b",
-      "title": "Manchester United, take heart: the teams bottom on Christmas Day who beat the drop",
-      "summary": "Only four clubs in United’s dire position have escaped relegation – and this is how they did it Manchester United fans, do you want the good news or the bad news? Well,...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league",
-      "publishedAt": "2026-12-21T19:15:27.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Premier League",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "d1c1809c2bd21c",
-      "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
-      "summary": "United saw striker as an option to ease relegation fears Watkins: ‘I made this step for a reason. I am very happy’ Ollie Watkins has ruled out a ­January move to Manche...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
-      "publishedAt": "2026-12-21T19:10:44.000Z",
-      "category": "transfer",
-      "region": "england italy",
-      "tags": [
-        "Football",
-        "Premier League",
-        "Transfer",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "8d94323d558ad6",
-      "title": "Burnley under transfer embargo for late accounts",
-      "summary": "Burnley are placed under a transfer embargo for filing their annual accounts late.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T19:03:41.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Transfer"
       ]
     }
   ],
