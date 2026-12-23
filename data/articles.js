@@ -1,5 +1,5 @@
 window.FOOTBALLDAY_DATA = {
-  "generatedAt": "2026-12-22T22:51:09.839Z",
+  "generatedAt": "2026-12-23T05:28:09.068Z",
   "windowDays": 7,
   "articles": [
     {
@@ -97,6 +97,19 @@ window.FOOTBALLDAY_DATA = {
         "Top 5 leagues"
       ],
       "pinned": true
+    },
+    {
+      "id": "320c617aff5eec",
+      "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
+      "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
+      "publishedAt": "2026-12-22T22:51:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer"
+      ]
     },
     {
       "id": "226ca576375150",
@@ -236,6 +249,19 @@ window.FOOTBALLDAY_DATA = {
         "Premier League",
         "Arsenal",
         "Liverpool"
+      ]
+    },
+    {
+      "id": "f7f83f50799de5",
+      "title": "PL Predictions: How will your team fare on Boxing Day?",
+      "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13626869/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League"
       ]
     },
     {
@@ -568,33 +594,6 @@ window.FOOTBALLDAY_DATA = {
       "category": "transfer",
       "region": "england",
       "tags": [
-        "Transfer"
-      ]
-    },
-    {
-      "id": "8261a19464addf",
-      "title": "Man City: Donnarumma ready to jump ship with his wife choosing next move",
-      "summary": "Gianluigi Donnarumma is ‘keenly considering’ one club as he eyes an exit from Manchester City with his wife not ‘thrilled’ by their current situation.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-city-gianluigi-donnarumma-ready-jump-ship-man-city-wife",
-      "publishedAt": "2026-12-22T13:14:30.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "d0a36f39fc37cc",
-      "title": "Best Premier League transfers of the season XI sees Spurs laugh and cry while Villa duo soar",
-      "summary": "Which new players have made the biggest impact in the Premier League this season and what would it look like if we put them all in one team?",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/best-premier-league-signings-2026-27-season",
-      "publishedAt": "2026-12-22T13:10:34.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
         "Transfer"
       ]
     }
