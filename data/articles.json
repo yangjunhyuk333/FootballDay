@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:31:24.069Z",
+  "generatedAt": "2026-12-24T22:36:51.936Z",
   "windowDays": 7,
   "articles": [
     {
@@ -99,18 +99,231 @@
       "pinned": true
     },
     {
-      "id": "bfd6b616ba3af2",
-      "title": "The 100 best footballers of 2026: our football team are answering your questions – live",
-      "summary": "The judges have had their say. Now it’s your turn. Marcus Christenson and Suzanne Wrack are answering your questions on the men’s and women’s lists. Ask a question: log...",
+      "id": "0121fcfb8779ce",
+      "title": "Premier League: 10 things to look out for this weekend",
+      "summary": "History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan Aston Villa meeting Leeds in a battle to occupy the Champio...",
       "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
-      "publishedAt": "2026-12-24T13:15:39.000Z",
+      "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+      "publishedAt": "2026-12-24T20:00:32.000Z",
       "category": "transfer",
-      "region": "italy",
+      "region": "england",
       "tags": [
         "Football",
+        "Premier League",
         "Champions League",
+        "Europa League"
+      ]
+    },
+    {
+      "id": "454f7cde8f0d16",
+      "title": "Man City FFP: Appeal conclusion to take ‘quite a bit’ longer as ‘more complicated’ decision revealed",
+      "summary": "The appeal process in regards to breaches of Premier League financial rules at Manchester City is expected to take “quite a bit more time” as the “more complicated” dec...",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-city-ffp-appeal-decision-quite-a-bit-time",
+      "publishedAt": "2026-12-24T19:41:06.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "6c288983b4574e",
+      "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+      "summary": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis...",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T18:59:18.000Z",
+      "category": "transfer",
+      "region": "england italy",
+      "tags": [
+        "Arsenal",
+        "Chelsea",
+        "Manchester",
         "Inter"
+      ]
+    },
+    {
+      "id": "b847ad46e6783f",
+      "title": "Man Utd told ‘even on loan’ 16-goal striker might evade them as 11 targets named",
+      "summary": "Manchester United have been told that a 16-goal striker might be too pricy for them ‘even on loan’ as a report has named 11 targets for the Red Devils.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-even-loan-ollie-watkins-evade-them-11-targets",
+      "publishedAt": "2026-12-24T18:19:10.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "871e9dc4fded5d",
+      "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+      "summary": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was ava...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+      "publishedAt": "2026-12-24T18:00:30.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Football",
+        "World Cup",
+        "Transfer",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "934a5a665e4a55",
+      "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
+      "summary": "Kyle Sinckler has become eligible for England's Rugby World Cup campaign next year after signing for Saracens for the 2027/28 season.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/rugby-union/news/12040/13627319/england-rugby-union-kyle-sinckler-eligible-for-2027-world-cup-after-joining-saracens-from-french-club-toulon",
+      "publishedAt": "2026-12-24T17:25:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "World Cup"
+      ]
+    },
+    {
+      "id": "899666d4faff39",
+      "title": "Arsenal rocked as insider reveals ‘more likely’ route for £100m attacker",
+      "summary": "Arsenal have been hit by the suggestion that one of their top targets is ‘more likely’ to head elsewhere when he makes his expected exit from his current club.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/arsenal-rocked-more-likely-transfer-eli-junior-kroupi",
+      "publishedAt": "2026-12-24T17:15:14.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "0e2df3c89c533a",
+      "title": "Liverpool ‘still’ want Brighton star Yankuba Minteh as Reds attacker looks to escape in January",
+      "summary": "Liverpool are still tracking Brighton star Yankuba Minteh after their pursuit of the winger failed in the summer, with a report also stating the latest on a Reds attack...",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/liverpool-brighton-star-yankuba-minteh",
+      "publishedAt": "2026-12-24T16:43:52.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "9fda0fcc92cc39",
+      "title": "Big Christmas Weekend: Man Utd v Nottingham Forest, Arsenal, Matthias Jaissle, Ilyas Ansah",
+      "summary": "Boxing Day football is back! The evil forces of woke have been defeated! Manchester United might get off the bottom of the league!",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/big-christmas-weekend-man-utd-v-nottingham-forest-arsenal-matthias-jaissle-ilyas-ansah",
+      "publishedAt": "2026-12-24T16:19:40.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "d87d0484f35fa4",
+      "title": "David Beckham and ‘wealthy friends’ tipped for Man Utd takeover as expert explains ‘feasible’ move",
+      "summary": "Football finance expert Stefan Borson has explained the feasibility of former star David Beckham spearheading a takeover of Manchester United.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/david-beckham-wealthy-friends-man-utd-takeover",
+      "publishedAt": "2026-12-24T16:06:53.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "e8c24e37c4071f",
+      "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+      "summary": "Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners When David Moyes la...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+      "publishedAt": "2026-12-24T16:00:27.000Z",
+      "category": "worldcup",
+      "region": "england italy",
+      "tags": [
+        "Football",
+        "Premier League",
+        "Inter"
+      ]
+    },
+    {
+      "id": "ee2d0f2e5f3e62",
+      "title": "Coventry vs Chelsea prediction: Returning stars to give visitors all three points",
+      "summary": "All the team news and predictions ahead of the Premier League clash between Coventry and Chelsea.",
+      "source": "Football365",
+      "url": "https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points",
+      "publishedAt": "2026-12-24T15:54:41.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Chelsea"
+      ]
+    },
+    {
+      "id": "30a9c80e30ea36",
+      "title": "Pochettino ‘will walk away’ from Man Utd as Allardyce is tipped to take over",
+      "summary": "Man Utd have been told that Mauricio Pochettino “will walk away” from the job if the head coach isn’t backed in the transfer market.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-pochettino-resigns-allardyce-takes-over",
+      "publishedAt": "2026-12-24T15:00:16.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer"
+      ]
+    },
+    {
+      "id": "2ca0ec8c180b01",
+      "title": "Chelsea pushing for former Liverpool star as ‘concerns’ over Blues defender revealed",
+      "summary": "Chelsea are expected to continue pushing for former Liverpool defender Jarell Quansah in January, with ‘concerns’ over one Blues defender and another considering his fu...",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/chelsea-pushing-former-liverpool-defender-jarell-quansah-concerns-wesley-fofana",
+      "publishedAt": "2026-12-24T14:09:30.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Chelsea",
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "4c933399a1ac08",
+      "title": "Liverpool or Man Utd? La Liga star ‘chooses’ between PL duo after ‘offer’",
+      "summary": "Barcelona left-back Alejandro Balde has reportedly made his mind up on whether he would like to move to Liverpool or Man Utd in January.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/liverpool-man-utd-balde-barcelona-chooses-offer",
+      "publishedAt": "2026-12-24T14:09:22.000Z",
+      "category": "transfer",
+      "region": "england spain",
+      "tags": [
+        "La Liga",
+        "Liverpool",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "0aa2be7ef1fab9",
+      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+      "summary": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Pre...",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T13:56:24.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League"
       ]
     },
     {
@@ -182,7 +395,7 @@
     },
     {
       "id": "8b847a34814e0c",
-      "title": "Brazil dream turns to nightmare for crisis-hit Indian football – but hope remains",
+      "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
       "summary": "Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil There was some excitement when India announced that t...",
       "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
@@ -255,19 +468,6 @@
       "source": "Football365",
       "url": "https://www.football365.com/news/man-city-ffp-appeal-decision-update-punishment-claim",
       "publishedAt": "2026-12-24T11:08:49.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "f5e67bd0ea24c0",
-      "title": "Premier League stars name their team-mates 'firsts'!",
-      "summary": "Who is first on their phone after a game? Who is first to complain about the weather? Who would be first to argue with a ref? Premier League stars name their team-mates...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/watch/video/13627230/premier-league-firsts-on-their-phone-arguing-with-the-ref-in-the-gym",
-      "publishedAt": "2026-12-24T10:46:00.000Z",
       "category": "transfer",
       "region": "england",
       "tags": [
@@ -374,20 +574,6 @@
       ]
     },
     {
-      "id": "0b6f93ed63ec9b",
-      "title": "Serie A interest in Hibs forward Elding - gossip",
-      "summary": "Serie A club covet Hibs' top scorer and Celtic goalkeeper could be on the move...",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckr55m4r3rd4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T08:57:43.000Z",
-      "category": "league",
-      "region": "italy",
-      "tags": [
-        "Serie A",
-        "Inter"
-      ]
-    },
-    {
       "id": "19cc840ab0cd7f",
       "title": "Real Madrid reach decision on selling Militao to Man Utd in the January transfer window",
       "summary": "Real Madrid have made a decision on Eder Militao’s future amid reported interest from Man Utd, according to Fabrizio Romano.",
@@ -415,177 +601,6 @@
         "Football",
         "Bayern",
         "Inter"
-      ]
-    },
-    {
-      "id": "3e8510869022ec",
-      "title": "Romano delivers huge Balogun to Man Utd transfer update: ‘The feeling is’",
-      "summary": "Fabrizio Romano has revealed that Man Utd target Folarin Balogun is likely to be made available by Monaco in the January transfer window.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-transfer-romano-balogun-update",
-      "publishedAt": "2026-12-24T08:02:39.000Z",
-      "category": "transfer",
-      "region": "italy france",
-      "tags": [
-        "Transfer"
-      ]
-    },
-    {
-      "id": "7d6bb3b2716049",
-      "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
-      "summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T07:57:18.000Z",
-      "category": "league",
-      "region": "spain",
-      "tags": [
-        "La Liga",
-        "Barcelona"
-      ]
-    },
-    {
-      "id": "a04699483c81ff",
-      "title": "Triumph, heartache & towels - Welsh football's year",
-      "summary": "BBC Sport Wales takes a light-hearted look back at the big moments in Welsh football in 2026.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T07:40:37.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football"
-      ]
-    },
-    {
-      "id": "21fc11574a2cd1",
-      "title": "Liverpool tipped to make ‘right move for all parties’ from PL rivals in January",
-      "summary": "Joe Willock leaving Newcastle United for Liverpool would be the “right move for all parties” in January, according to a former Everton CEO.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/liverpool-tipped-joe-willock-newcastle-transfer-january",
-      "publishedAt": "2026-12-24T07:36:38.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "06f824a9a64762",
-      "title": "Ranking Man Utd’s 32 January signings from Alexis Sanchez to Bruno Fernandes",
-      "summary": "Where might the dozen players Man Utd are reportedly set to sign next month rank in this comprehensive list of all the Red Devils’ January transfer window signings?",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-32-january-signings-ranked",
-      "publishedAt": "2026-12-24T07:23:29.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Transfer"
-      ]
-    },
-    {
-      "id": "7251b2ea36b3f5",
-      "title": "Haaland fraudulence, Chelsea title tilts and Carrick doomed: revisiting August’s kneejerk reactions",
-      "summary": "Let’s all have some good clean fun looking back at the kneejerk reactions from the opening weekend, from Leeds chasing Europe to Chelsea flying high.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/haaland-fraud-chelsea-title-tilt-carrick-doomed-revisiting-kneejerk-reactions",
-      "publishedAt": "2026-12-24T07:05:49.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Chelsea"
-      ]
-    },
-    {
-      "id": "0a3732a7b40ee6",
-      "title": "Take the Sky Sports football Christmas quiz!",
-      "summary": "The festive season is upon us - but how much can you remember from football over the last 12 months?",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13624988/sky-sports-football-christmas-quiz-test-your-knowledge-on-premier-league-transfers-world-cup-and-more-from-2026",
-      "publishedAt": "2026-12-24T07:00:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Football"
-      ]
-    },
-    {
-      "id": "9161959ce9f8e5",
-      "title": "Arsenal cruise to Premier League calendar year title as Blooming Leeds join B teams",
-      "summary": "The Premier League calendar table for 2026 is not yet complete but we already know the champions. And some other storylines.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/arsenal-cruise-premier-league-cale",
-      "publishedAt": "2026-12-24T06:51:42.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "9c50a3f8bba1e5",
-      "title": "Pochettino and Iraola should get same patience as ‘winning bell-end’",
-      "summary": "Mikel Arteta got patience from Arsenal and other clubs could learn the same, with Mauricio Pochettino already under the spotlight.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/pochettino-and-iraola-should-get-same-patience-as-winning-bell-end",
-      "publishedAt": "2026-12-24T06:46:37.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "1bad623d8e393d",
-      "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
-      "summary": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T06:20:16.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "796a4dccfb7b9c",
-      "title": "What’s Barry’s final mince pie count? It’s the Christmas mailbag – Football Weekly",
-      "summary": "Max Rushden is joined by Barry Glendenning , John Brewin and Jonathan Wilson for an episode of readers’ questions. Rate, review, share on Apple Podcasts and join the co...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/audio/2026/dec/24/whats-barrys-final-mince-pie-count-its-the-christmas-mailbag-football-weekly",
-      "publishedAt": "2026-12-24T05:00:52.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football"
-      ]
-    },
-    {
-      "id": "f71fba2f9877e2",
-      "title": "Liverpool source ‘perfect’ Joe Gomez replacement and RC Lens are ‘ready to accept’ £33.5m January bid",
-      "summary": "Liverpool have found the ‘perfect’ replacement for Joe Gomez and RC Lens are ‘ready to accept’ a £33.5m January offer.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/liverpool-perfect-joe-gomez-replacement-rc-lens-ready-accept-33-5m-bid",
-      "publishedAt": "2026-12-23T23:11:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "1257f45e45cfca",
-      "title": "Rogers joins Bellingham in receiving council's highest honour",
-      "summary": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T21:40:37.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football"
       ]
     }
   ],
