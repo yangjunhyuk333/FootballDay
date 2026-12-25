@@ -1,5 +1,5 @@
 window.FOOTBALLDAY_DATA = {
-  "generatedAt": "2026-12-24T22:36:51.936Z",
+  "generatedAt": "2026-12-25T05:17:12.567Z",
   "windowDays": 7,
   "articles": [
     {
@@ -97,6 +97,21 @@ window.FOOTBALLDAY_DATA = {
         "Top 5 leagues"
       ],
       "pinned": true
+    },
+    {
+      "id": "049f4f0a678ae2",
+      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+      "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T23:02:45.000Z",
+      "category": "worldcup",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League",
+        "World Cup"
+      ]
     },
     {
       "id": "0121fcfb8779ce",
@@ -585,21 +600,6 @@ window.FOOTBALLDAY_DATA = {
       "tags": [
         "Transfer",
         "Real Madrid",
-        "Inter"
-      ]
-    },
-    {
-      "id": "85c7460280a54d",
-      "title": "Harry Kane and the gamble that paid off to make him the best in the world",
-      "summary": "Bayern Munich forward tops the Guardian’s list of the best male footballers in the world 2026 after another year of astonishing numbers and classy link-up play Kane bea...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
-      "publishedAt": "2026-12-24T08:05:55.000Z",
-      "category": "league",
-      "region": "italy germany",
-      "tags": [
-        "Football",
-        "Bayern",
         "Inter"
       ]
     }
