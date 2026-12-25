@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T05:17:12.567Z",
+  "generatedAt": "2026-12-25T13:22:14.350Z",
   "windowDays": 7,
   "articles": [
     {
@@ -97,6 +97,115 @@
         "Top 5 leagues"
       ],
       "pinned": true
+    },
+    {
+      "id": "50cf83ed371dd0",
+      "title": "66 goals in 10 games - the most remarkable day in English football history?",
+      "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T12:02:24.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football"
+      ]
+    },
+    {
+      "id": "df65121749a9cd",
+      "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+      "summary": "Hungary captain filled in at right-back against Spurs Head coach ‘loves’ 26-year-old for his versatility Andoni Iraola has said Dominik Szoboszlai’s return to right-bac...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+      "publishedAt": "2026-12-25T12:00:52.000Z",
+      "category": "issue",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Arsenal",
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "7598a28f1c87e2",
+      "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+      "summary": "Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off On Christmas Eve...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
+      "publishedAt": "2026-12-25T11:00:51.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Chelsea"
+      ]
+    },
+    {
+      "id": "4aeb84d824f79b",
+      "title": "Man Utd title cruise and Arsenal bottle jobs highlighted by ghosts of Christmas tables past",
+      "summary": "This Christmas Premier League table will be forever remembered as The One With Man Utd Bottom; let’s look at some old ones too.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-title-cruise-arsenal-bottle-jobs-ghosts-christmas-tables-past",
+      "publishedAt": "2026-12-25T08:11:02.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "26bf8f4d4c675c",
+      "title": "Man Utd win league, Hull obviously doomed: Revisiting our pre-season Premier League predictions",
+      "summary": "We’ve been mauled by the Tigers and no mistake. Ten sets of predictions, every single one of them saying Hull would go down. Ooooof.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-win-league-hull-doomed-26-27-premier-league-pre-season-predictions-revisited",
+      "publishedAt": "2026-12-25T08:10:20.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": "e9cba2bfe34566",
+      "title": "Euro 2028 could be catalyst for travel change after groundbreaking UEFA report",
+      "summary": "What if hosting a European Championship could make following your club easier for the next 20 years?",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/euro-2028-catalyst-travel-change-uefa-report",
+      "publishedAt": "2026-12-25T08:08:15.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Uefa"
+      ]
+    },
+    {
+      "id": "374dee4f0d8860",
+      "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+      "summary": "The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists Story so far Absolutely delighted to have...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
+      "publishedAt": "2026-12-25T08:00:48.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League"
+      ]
+    },
+    {
+      "id": "9c2b3646851d52",
+      "title": "The stories that defined sport in 2026",
+      "summary": "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sp...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
+      "publishedAt": "2026-12-25T08:00:00.000Z",
+      "category": "worldcup",
+      "region": "england",
+      "tags": [
+        "World Cup"
+      ]
     },
     {
       "id": "049f4f0a678ae2",
@@ -342,20 +451,6 @@
       ]
     },
     {
-      "id": "fe1a0a9d8a823f",
-      "title": "Romano reveals Liverpool ‘message’ over Rio Ngomoha future as Bayern ‘try sign the player’",
-      "summary": "Fabrizio Romano has revealed “the message coming out” of Liverpool over Rio Ngumoha’s future after Andoni Iraola’s comments.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/liverpool-romano-message-rio-ngumoha-bayern-munich-sign",
-      "publishedAt": "2026-12-24T12:26:35.000Z",
-      "category": "transfer",
-      "region": "england italy germany",
-      "tags": [
-        "Liverpool",
-        "Bayern"
-      ]
-    },
-    {
       "id": "d3e5df568de4b4",
       "title": "Quiz: Can you guess our EFL festive footballers XI?",
       "summary": "Can you guess our EFL Festive Footballer XI?",
@@ -366,32 +461,6 @@
       "region": "england",
       "tags": [
         "Football"
-      ]
-    },
-    {
-      "id": "16858889af0092",
-      "title": "Beckham and Ferguson in Man Utd agreement as 40-year-old journeyman named world’s seventh-best keeper",
-      "summary": "We all enjoyed his World Cup heroics, but the seventh-best goalkeeper in the whole wide world? Not sure about that, chaps.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/beckham-ferguson-agreement-world-seventh-best-goalkeeper-mediawatch",
-      "publishedAt": "2026-12-24T12:10:08.000Z",
-      "category": "worldcup",
-      "region": "england",
-      "tags": [
-        "World Cup"
-      ]
-    },
-    {
-      "id": "aec3dc9c4d0d4c",
-      "title": "Man Utd chances of securing Mateta signing in January revealed as Crystal Palace resist",
-      "summary": "The report states that despite United’s current relegation concerns, Mateta’s camp ‘continues to push for an exit in the upcoming transfer window’.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-chances-signing-mateta-january-revealed-crystal-palace-continue-resist",
-      "publishedAt": "2026-12-24T12:06:14.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Transfer"
       ]
     },
     {
@@ -450,20 +519,6 @@
       ]
     },
     {
-      "id": "5b7dd387483cde",
-      "title": "Liverpool: Harvey Elliott makes decision on terminating his Valencia loan spell",
-      "summary": "Harvey Elliott has decided that he wants to leave Valencia and return to Liverpool in the January transfer window, according to reports.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/liverpool-harvey-elliott-decision-terminate-valencia-loan",
-      "publishedAt": "2026-12-24T11:40:10.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Transfer",
-        "Liverpool"
-      ]
-    },
-    {
       "id": "991408d224d1ac",
       "title": "Chelsea latest: Penders signs contract extension",
       "summary": "Chelsea latest: Penders signs contract extension",
@@ -474,19 +529,6 @@
       "region": "england",
       "tags": [
         "Chelsea"
-      ]
-    },
-    {
-      "id": "1b884fe268767f",
-      "title": "Man City FFP: Expert gives appeal decision update after incredible City punishment claim is made",
-      "summary": "Man City and the Premier League could face an extended wait for the outcome of the appeal process that could have huge ramifications for the club.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-city-ffp-appeal-decision-update-punishment-claim",
-      "publishedAt": "2026-12-24T11:08:49.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
       ]
     },
     {
@@ -534,72 +576,31 @@
       ]
     },
     {
-      "id": "e8c86c736b5537",
-      "title": "Liverpool, Man Utd want Arsenal star as Arteta reaches verdict on January transfer",
-      "summary": "Liverpool and Man Utd are reportedly interested in signing Arsenal defender Ben White as the Gunners make a decision on a January exit.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/liverpool-man-utd-want-arsenal-star-as-arteta-reaches-verdict-on-january-transfer",
-      "publishedAt": "2026-12-24T09:45:16.000Z",
-      "category": "transfer",
-      "region": "england italy",
+      "id": "85c7460280a54d",
+      "title": "Harry Kane and the gamble that paid off to make him the best in the world",
+      "summary": "Bayern Munich forward tops the Guardian’s list of the best male footballers in the world 2026 after another year of astonishing numbers and classy link-up play Kane bea...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
+      "publishedAt": "2026-12-24T08:05:55.000Z",
+      "category": "league",
+      "region": "italy germany",
       "tags": [
-        "Transfer",
-        "Arsenal",
-        "Liverpool",
+        "Football",
+        "Bayern",
         "Inter"
       ]
     },
     {
-      "id": "330ae5b6f60e3b",
-      "title": "Ornstein reveals Liverpool are ‘working’ to swoop for Real Betis sporting director",
-      "summary": "David Ornstein has revealed that Liverpool are hoping to appoint Real Betis sporting director Manu Fajardo as new technical director.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/liverpool-ornstein-working-real-betis-fajardo",
-      "publishedAt": "2026-12-24T09:30:00.000Z",
-      "category": "transfer",
-      "region": "england spain",
+      "id": "e9e4d6e86e041c",
+      "title": "The 100 best male footballers in the world 2026",
+      "summary": "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 201...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+      "publishedAt": "2026-12-24T08:00:07.000Z",
+      "category": "league",
+      "region": "italy",
       "tags": [
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "f33eace9a3512e",
-      "title": "Do Arsenal have a midfield dilemma?",
-      "summary": "Arsenal are back to winning ways but a dilemma still remains. Who is the best player to sit next to Declan Rice and Martin Odegaard in midfield?",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle",
-      "publishedAt": "2026-12-24T09:00:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "74a482474ddd18",
-      "title": "Is it time for Donnarumma to be replaced as Man City No 1?",
-      "summary": "Gianluigi Donnarumma is under pressure as Manchester City's goalkeeper. The mistakes just keep on coming.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes",
-      "publishedAt": "2026-12-24T09:00:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "19cc840ab0cd7f",
-      "title": "Real Madrid reach decision on selling Militao to Man Utd in the January transfer window",
-      "summary": "Real Madrid have made a decision on Eder Militao’s future amid reported interest from Man Utd, according to Fabrizio Romano.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-real-madrid-reach-decision-sell-militao-january",
-      "publishedAt": "2026-12-24T08:50:39.000Z",
-      "category": "transfer",
-      "region": "spain italy",
-      "tags": [
-        "Transfer",
-        "Real Madrid",
+        "Football",
         "Inter"
       ]
     }
