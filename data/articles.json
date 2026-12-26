@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:37:54.067Z",
+  "generatedAt": "2026-12-26T05:15:31.788Z",
   "windowDays": 7,
   "articles": [
     {
@@ -99,18 +99,142 @@
       "pinned": true
     },
     {
-      "id": "572c7a9a67bbce",
-      "title": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
-      "summary": "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope Twenty-two of the past 30 teams who were in the bottom three...",
+      "id": "7f17e55ad1aa3a",
+      "title": "Pochettino demands 'warriors' in Man United January transfer push",
+      "summary": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+      "publishedAt": "2026-12-25T22:48:22.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "0c3dae6966a310",
+      "title": "Lammens insists Man United vs. Forest is 'most important of our lives'",
+      "summary": "Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest clash as the \"most important game of our lives.\"",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
+      "publishedAt": "2026-12-25T22:48:22.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "da988e4be33735",
+      "title": "Maresca: City need to recover early-season form to challenge Arsenal",
+      "summary": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal",
+      "publishedAt": "2026-12-25T22:48:22.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "a7707d8490d185",
+      "title": "Lightning strike kills 6, injures 11 at South Africa soccer tournament",
+      "summary": "A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a tournament in northern South Africa.",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50873499/lightning-strike-soccer-south-africa",
+      "publishedAt": "2026-12-25T22:48:22.000Z",
+      "category": "league",
+      "region": "global",
+      "tags": [
+        "Soccer"
+      ]
+    },
+    {
+      "id": "431815813c9b10",
+      "title": "Morocco confirms 2023 WWC champion Jorge Vilda's exit two months after replacement",
+      "summary": "The Moroccan Football Federation announced on Thursday the end of Jorge Vilda's tenure as head coach of the Morocco women's national team.",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50874713/morocco-confirms-jorge-vilda-exit-two-months-replacement",
+      "publishedAt": "2026-12-25T22:48:22.000Z",
+      "category": "league",
+      "region": "global",
+      "tags": [
+        "Football"
+      ]
+    },
+    {
+      "id": "95b736e2348e12",
+      "title": "👕 Bah! Humbug! Rating 2026's ugliest Christmas soccer sweaters",
+      "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "publishedAt": "2026-12-25T22:48:22.000Z",
+      "category": "ratings",
+      "region": "global",
+      "tags": [
+        "Soccer"
+      ]
+    },
+    {
+      "id": "d605eaa52541da",
+      "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+      "summary": "‘Arsenal, Liverpool won and they spent money’ Backs Dominic Solanke to find goalscoring form Roberto De Zerbi says Tottenham must look to spend in the January transfer...",
       "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
-      "publishedAt": "2026-12-25T17:00:00.000Z",
+      "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+      "publishedAt": "2026-12-25T22:30:05.000Z",
+      "category": "transfer",
+      "region": "england italy",
+      "tags": [
+        "Football",
+        "Transfer",
+        "Arsenal",
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "ec79a6e10968f2",
+      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away su...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "publishedAt": "2026-12-25T22:30:04.000Z",
       "category": "league",
       "region": "england",
       "tags": [
         "Football",
         "Premier League",
         "Manchester"
+      ]
+    },
+    {
+      "id": "45cf8d948b1a3d",
+      "title": "The 50 best women's soccer players in the world for 2026, ranked!",
+      "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and ana...",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
+      "publishedAt": "2026-12-25T17:48:19.000Z",
+      "category": "worldcup",
+      "region": "global",
+      "tags": [
+        "Soccer",
+        "World Cup"
+      ]
+    },
+    {
+      "id": "719b996198cbec",
+      "title": "Women's Champions League Power Rankings: Lyonnes take top spot, Arsenal fall",
+      "summary": "This season's Women's Champions League is headed to the knockout stages. So which teams stand a chance of lifting the trophy?",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50865778/women-champions-league-arsenal-lyonnes-chelsea-barcelona",
+      "publishedAt": "2026-12-25T17:48:19.000Z",
+      "category": "ucl",
+      "region": "england france",
+      "tags": [
+        "Champions League",
+        "Arsenal"
       ]
     },
     {
@@ -169,6 +293,35 @@
       ]
     },
     {
+      "id": "b51a6161d501f1",
+      "title": "Transfer rumors, news: Arsenal eye Vinícius Júnior loan move",
+      "summary": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again. Transfer Talk has the latest.",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
+      "publishedAt": "2026-12-25T08:38:12.000Z",
+      "category": "transfer",
+      "region": "england spain italy",
+      "tags": [
+        "Transfer",
+        "Arsenal",
+        "Real Madrid",
+        "Inter"
+      ]
+    },
+    {
+      "id": "77aa5bc58bf333",
+      "title": "ESPN FC's favorite home, away and third kits from Premier League clubs",
+      "summary": "We voted on our favorite home, away and third kits from the biggest Premier League clubs to come up with ESPN's favorite shirts.",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits",
+      "publishedAt": "2026-12-25T08:29:37.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Premier League"
+      ]
+    },
+    {
       "id": "4aeb84d824f79b",
       "title": "Man Utd title cruise and Arsenal bottle jobs highlighted by ghosts of Christmas tables past",
       "summary": "This Christmas Premier League table will be forever remembered as The One With Man Utd Bottom; let’s look at some old ones too.",
@@ -223,16 +376,17 @@
       ]
     },
     {
-      "id": "9c2b3646851d52",
-      "title": "The stories that defined sport in 2026",
-      "summary": "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sp...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
-      "publishedAt": "2026-12-25T08:00:00.000Z",
+      "id": "ddc62252ac4b70",
+      "title": "Brazil's clubs rule South America. Why is the national team so far behind Argentina?",
+      "summary": "Why can't Brazil translate its club-team success to international competitions like the World Cup?",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50863824/brazil-argentina-club-vs-country-world-cup-success",
+      "publishedAt": "2026-12-25T05:05:52.000Z",
       "category": "worldcup",
-      "region": "england",
+      "region": "italy",
       "tags": [
-        "World Cup"
+        "World Cup",
+        "Inter"
       ]
     },
     {
@@ -283,6 +437,21 @@
       ]
     },
     {
+      "id": "3fa20250a7fffe",
+      "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+      "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
+      "publishedAt": "2026-12-24T18:56:38.000Z",
+      "category": "league",
+      "region": "spain",
+      "tags": [
+        "Soccer",
+        "Barcelona",
+        "Real Madrid"
+      ]
+    },
+    {
       "id": "934a5a665e4a55",
       "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
       "summary": "Kyle Sinckler has become eligible for England's Rugby World Cup campaign next year after signing for Saracens for the 2027/28 season.",
@@ -308,6 +477,35 @@
         "Football",
         "Premier League",
         "Inter"
+      ]
+    },
+    {
+      "id": "0ebd0a8de2c565",
+      "title": "The Premier League has a transfer market bubble ... and it's going to pop",
+      "summary": "Soccer's transfer window has been fueled by player trading and fee inflation for years as teams use it to offset their spending. But now that bubble looks set to pop, a...",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window",
+      "publishedAt": "2026-12-24T14:59:28.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Soccer",
+        "Premier League",
+        "Transfer"
+      ]
+    },
+    {
+      "id": "bb02f8999ee42f",
+      "title": "January transfer needs for all 20 Premier League teams",
+      "summary": "The Premier League season is nearing its midway point, but what should your team be focusing on ahead of the January transfer window?",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "publishedAt": "2026-12-24T14:59:28.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Transfer"
       ]
     },
     {
@@ -393,19 +591,6 @@
       ]
     },
     {
-      "id": "991408d224d1ac",
-      "title": "Chelsea latest: Penders signs contract extension",
-      "summary": "Chelsea latest: Penders signs contract extension",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "publishedAt": "2026-12-24T11:38:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Chelsea"
-      ]
-    },
-    {
       "id": "0cbc06e83ef262",
       "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
       "summary": "Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends We’ve reached the time of year when individual...",
@@ -418,184 +603,6 @@
         "Football",
         "Premier League",
         "Inter"
-      ]
-    },
-    {
-      "id": "ce5e41af73e910",
-      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
-      "summary": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourt...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
-      "publishedAt": "2026-12-24T10:00:03.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Soccer",
-        "Premier League",
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "85c7460280a54d",
-      "title": "Harry Kane and the gamble that paid off to make him the best in the world",
-      "summary": "Bayern Munich forward tops the Guardian’s list of the best male footballers in the world 2026 after another year of astonishing numbers and classy link-up play Kane bea...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
-      "publishedAt": "2026-12-24T08:05:55.000Z",
-      "category": "league",
-      "region": "italy germany",
-      "tags": [
-        "Football",
-        "Bayern",
-        "Inter"
-      ]
-    },
-    {
-      "id": "e9e4d6e86e041c",
-      "title": "The 100 best male footballers in the world 2026",
-      "summary": "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 201...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
-      "publishedAt": "2026-12-24T08:00:07.000Z",
-      "category": "league",
-      "region": "italy",
-      "tags": [
-        "Football",
-        "Inter"
-      ]
-    },
-    {
-      "id": "7d6bb3b2716049",
-      "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
-      "summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T07:57:18.000Z",
-      "category": "league",
-      "region": "spain",
-      "tags": [
-        "La Liga",
-        "Barcelona"
-      ]
-    },
-    {
-      "id": "a04699483c81ff",
-      "title": "Triumph, heartache & towels - Welsh football's year",
-      "summary": "BBC Sport Wales takes a light-hearted look back at the big moments in Welsh football in 2026.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T07:40:37.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football"
-      ]
-    },
-    {
-      "id": "1bad623d8e393d",
-      "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
-      "summary": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T06:20:16.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
-      "id": "1257f45e45cfca",
-      "title": "Rogers joins Bellingham in receiving council's highest honour",
-      "summary": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T21:40:37.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football"
-      ]
-    },
-    {
-      "id": "611051dcbff0fe",
-      "title": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
-      "summary": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do By Opta Analyst How good is good enough? Cody Gakpo has...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
-      "publishedAt": "2026-12-23T19:00:40.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Premier League",
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "a03b0d02cd6b44",
-      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
-      "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T15:59:43.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "f5bcd351c3b39a",
-      "title": "Palmer's mansion burgled as Chelsea played Villa",
-      "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T15:58:56.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Chelsea"
-      ]
-    },
-    {
-      "id": "57ebd00b6f37c3",
-      "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
-      "summary": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T15:34:40.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "9fd719e1da4be1",
-      "title": "Promes drug smuggling sentence extended",
-      "summary": "Former Netherlands international Quincy Promes has his prison sentence for drug smuggling and aggravated assault extended to eight years - a six-month increase.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T15:32:59.000Z",
-      "category": "league",
-      "region": "italy",
-      "tags": [
-        "Inter"
-      ]
-    },
-    {
-      "id": "e7ac6fa0b5631c",
-      "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
-      "summary": "34-year-old former winger attacked cousin in argument Helped to smuggle 1,363kg of cocaine from Brazil The former Netherlands and Ajax player Quincy Promes was sentence...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/23/former-netherlands-footballer-quincy-promes-jailed-drug-smuggling-stabbing",
-      "publishedAt": "2026-12-23T13:05:42.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football"
       ]
     }
   ],
