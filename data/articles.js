@@ -1,5 +1,5 @@
 window.FOOTBALLDAY_DATA = {
-  "generatedAt": "2026-12-27T05:00:26.211Z",
+  "generatedAt": "2026-12-27T12:53:32.221Z",
   "windowDays": 7,
   "articles": [
     {
@@ -104,7 +104,7 @@ window.FOOTBALLDAY_DATA = {
       "summary": "Hull extended their unbeaten home record in the Premier League this season following a controversial 1-1 draw with Liverpool.",
       "source": "Sky Sports Football",
       "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-      "publishedAt": "2026-12-27T05:00:26.109Z",
+      "publishedAt": "2026-12-27T12:53:31.901Z",
       "category": "transfer",
       "region": "england",
       "tags": [
@@ -118,11 +118,169 @@ window.FOOTBALLDAY_DATA = {
       "summary": "Manchester City beat Newcastle 2-1 to close the gap on leaders Arsenal - despite another high-profile error from goalkeeper Gianluigi Donnarumma that led to a goal.",
       "source": "Sky Sports Football",
       "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
-      "publishedAt": "2026-12-27T05:00:26.109Z",
+      "publishedAt": "2026-12-27T12:53:31.901Z",
       "category": "transfer",
       "region": "england",
       "tags": [
         "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "4a2db03f4ba2e8",
+      "title": "Coventry City v Chelsea: Premier League – live",
+      "summary": "⚽️ Premier League updates from 2pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Michael Frank Lampard once broke Xabi Alonso’s ankle in 2005 during a New...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+      "publishedAt": "2026-12-27T12:42:48.000Z",
+      "category": "issue",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League",
+        "Arsenal",
+        "Chelsea"
+      ]
+    },
+    {
+      "id": "36442d935fbf8a",
+      "title": "Chelsea reach final verdict on selling Malo Gusto to Liverpool, Man Utd in January",
+      "summary": "Chelsea head coach Xabi Alonso has revealed that he is planning on keeping Malo Gusto despite interest from Liverpool and Man Utd.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/chelsea-malo-gusto-final-verdict-liverpool-man-utd-january",
+      "publishedAt": "2026-12-27T12:29:51.000Z",
+      "category": "transfer",
+      "region": "england italy",
+      "tags": [
+        "Chelsea",
+        "Liverpool",
+        "Inter"
+      ]
+    },
+    {
+      "id": "9e5dc29b4cbf7b",
+      "title": "Coventry vs Chelsea team news as Joao Pedro and Palmer start LIVE!",
+      "summary": "Coventry vs Chelsea team news as Joao Pedro and Palmer start LIVE!",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/live/559605",
+      "publishedAt": "2026-12-27T12:00:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Chelsea"
+      ]
+    },
+    {
+      "id": "2f25fd9a4bd66f",
+      "title": "Arsenal ramp up ‘dream’ £84m attacking signing – it’s not Antonio Nusa",
+      "summary": "The Premier League leaders have acted on their interest in a €100m/£84m forward by making fresh enquiries, a report has revealed",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-ramp-up-signing-juventus-nusa-alternative",
+      "publishedAt": "2026-12-27T11:26:47.000Z",
+      "category": "transfer",
+      "region": "england italy",
+      "tags": [
+        "Premier League",
+        "Arsenal",
+        "Inter"
+      ]
+    },
+    {
+      "id": "60c861f98307dd",
+      "title": "Marcus Rashford: PSG join Bayern Munich in race after Man Utd star reaches exit decision",
+      "summary": "Paris Saint-Germain have joined Bayern Munich in the race to sign Man Utd winger Marcus Rashford in January, according to reports.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-marcus-rashford-psg-bayern-munich-reaches-exit-decision",
+      "publishedAt": "2026-12-27T11:26:43.000Z",
+      "category": "transfer",
+      "region": "france germany",
+      "tags": [
+        "Psg",
+        "Bayern"
+      ]
+    },
+    {
+      "id": "b1d2b1eacad7ed",
+      "title": "Tottenham ready to pay £29m to seal deal for nine-goal striker as they accelerate transfer",
+      "summary": "Tottenham are prepared to pay the release clause in Roberto Fernandez’s contract at Espanyol in January, according to reports.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/tottenham-trigger-release-clause-espanyol-fernandez-accelerate-transfer",
+      "publishedAt": "2026-12-27T10:50:18.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer"
+      ]
+    },
+    {
+      "id": "e201a78ebf8ab0",
+      "title": "Romano gives huge Schlotterbeck to Man Utd transfer update: ‘It’s true’",
+      "summary": "Man Utd are interested in signing centre-back Nico Schlotterbeck from Borussia Dortmund in 2027, according to Fabrizio Romano.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-romano-schlotterbeck-transfer-update-true",
+      "publishedAt": "2026-12-27T10:00:18.000Z",
+      "category": "transfer",
+      "region": "italy germany",
+      "tags": [
+        "Transfer",
+        "Inter"
+      ]
+    },
+    {
+      "id": "72bdead7de5aae",
+      "title": "Will Arsenal, Liverpool or Chelsea sign Alex Scott in January? Romano reveals all",
+      "summary": "Chelsea “don’t want to pay crazy money” to sign Alex Scott in January with Liverpool and Arsenal also interested, according to Fabrizio Romano.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/arsenal-liverpool-chelsea-alex-scott-transfer-romano",
+      "publishedAt": "2026-12-27T09:37:24.000Z",
+      "category": "transfer",
+      "region": "england italy",
+      "tags": [
+        "Arsenal",
+        "Chelsea",
+        "Liverpool",
+        "Inter"
+      ]
+    },
+    {
+      "id": "6e35daef646619",
+      "title": "Man Utd transfer: Romano reveals Rennes decision on selling Mahamadou Nagida to Red Devils",
+      "summary": "Fabrizio Romano has confirmed Man Utd interest in signing Rennes left-back Mahamadou Nagida in the January transfer window.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-transfer-romano-rennes-decision-selling-aboubakar-nagida",
+      "publishedAt": "2026-12-27T09:01:03.000Z",
+      "category": "transfer",
+      "region": "italy",
+      "tags": [
+        "Transfer",
+        "Inter"
+      ]
+    },
+    {
+      "id": "bfdfaf2134a6ae",
+      "title": "£25m Man Utd transfer given green light as shock Serie A target comes to the fore",
+      "summary": "Man Utd have been given the green light to complete a deal to sign Juventus centre-back Lloyd Kelly in January, according to reports.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-transfer-green-light-juventus-kelly",
+      "publishedAt": "2026-12-27T07:55:17.000Z",
+      "category": "transfer",
+      "region": "italy",
+      "tags": [
+        "Serie A",
+        "Transfer",
+        "Juventus"
+      ]
+    },
+    {
+      "id": "1a80d90d7dcf2f",
+      "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
+      "summary": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
+      "publishedAt": "2026-12-27T07:05:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
         "Manchester"
       ]
     },
@@ -165,101 +323,6 @@ window.FOOTBALLDAY_DATA = {
       "tags": [
         "Premier League",
         "Manchester"
-      ]
-    },
-    {
-      "id": "452091b9e770aa",
-      "title": "🎖️Ranking USWNT players: Top 50 Americans in the player pool for 2027 World Cup",
-      "summary": "As Women's World Cup gets close, we look deep into the USWNT's player pool and rank the top 50 Americans.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50819818/uswnt-ranked-top-50-americans-2027-womens-world-cup",
-      "publishedAt": "2026-12-26T22:56:31.000Z",
-      "category": "worldcup",
-      "region": "global",
-      "tags": [
-        "World Cup"
-      ]
-    },
-    {
-      "id": "358799311c98cb",
-      "title": "Man City overcome Newcastle despite latest Donnarumma error",
-      "summary": "Jérémy Doku scored the winning goal as Manchester City claimed a 2-1 Premier League victory at Newcastle despite an error from goalkeeper Gianluigi Donnarumma.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/report/_/gameId/401878732",
-      "publishedAt": "2026-12-26T22:56:30.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Manchester"
-      ]
-    },
-    {
-      "id": "8c3805bf1bab0b",
-      "title": "Pochettino: Any January Man United arrivals must be ready to make immediate impact",
-      "summary": "Mauricio Pochettino has said any Manchester United signings in January need to be ready to make an immediate impact.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings",
-      "publishedAt": "2026-12-26T22:56:30.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "ee2535b39030ef",
-      "title": "Liverpool boss Iraola blasts referee 'mistake' leading to Hull equaliser",
-      "summary": "Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\"",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
-      "publishedAt": "2026-12-26T22:56:30.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "dffde6ca660271",
-      "title": "Arsenal's Arteta wary of 'very dangerous' Crystal Palace clash",
-      "summary": "Mikel Arteta has sounded the alarm bell ahead of Arsenal's \"very dangerous\" clash with Crystal Palace as he demanded his Premier League champions keep their foot on the...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50886962/arsenal-mikel-arteta-crystal-palace",
-      "publishedAt": "2026-12-26T22:56:30.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Premier League",
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "2a050bfca70cfb",
-      "title": "Alejandro Garnacho 'wants to leave' Aston Villa - Unai Emery",
-      "summary": "Aston Villa boss Unai Emery has said it is \"clear\" that Alejandro Garnacho \"wants to leave\" the club in the January transfer window.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50884779/alejandro-garnacho-wants-leave-aston-villa",
-      "publishedAt": "2026-12-26T22:56:30.000Z",
-      "category": "transfer",
-      "region": "global",
-      "tags": [
-        "Transfer"
-      ]
-    },
-    {
-      "id": "96eaee0d12e22b",
-      "title": "River Plate top attendance rankings, beat Man United, Bayern, Inter",
-      "summary": "Argentine football team River Plate has topped the global football attendance rankings for a fourth consecutive year with an average of 85,018 spectators per home match.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50886178/river-plate-football-attendance-record",
-      "publishedAt": "2026-12-26T22:56:30.000Z",
-      "category": "league",
-      "region": "italy germany",
-      "tags": [
-        "Football",
-        "Bayern",
-        "Inter"
       ]
     },
     {
@@ -383,19 +446,6 @@ window.FOOTBALLDAY_DATA = {
       ]
     },
     {
-      "id": "1a80d90d7dcf2f",
-      "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
-      "summary": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
-      "publishedAt": "2026-12-26T22:24:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
       "id": "fdef63f4fdbdb5",
       "title": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
       "summary": "Highlights from the Premier League match between Newcastle and Manchester City.",
@@ -407,19 +457,6 @@ window.FOOTBALLDAY_DATA = {
       "tags": [
         "Premier League",
         "Manchester"
-      ]
-    },
-    {
-      "id": "9d3d0375ea093d",
-      "title": "Papers: Alexander-Arnold to reject PL return",
-      "summary": "The top stories and transfer rumours from Sunday's newspapers...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13627744/trent-alexander-arnold-is-set-to-reject-a-premier-league-return-to-fight-for-real-madrid-place-paper-talk",
-      "publishedAt": "2026-12-26T22:15:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Transfer"
       ]
     },
     {
@@ -448,47 +485,6 @@ window.FOOTBALLDAY_DATA = {
       "region": "england",
       "tags": [
         "Premier League"
-      ]
-    },
-    {
-      "id": "0a323aef45ff9c",
-      "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
-      "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
-      "publishedAt": "2026-12-26T21:40:35.000Z",
-      "category": "worldcup",
-      "region": "global",
-      "tags": [
-        "World Cup"
-      ]
-    },
-    {
-      "id": "bbb405fc70e38e",
-      "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Salah long term? Is Pulisic the answer?",
-      "summary": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wante...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
-      "publishedAt": "2026-12-26T21:36:17.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "dec8b74469f0f9",
-      "title": "Transfer rumors, news: Liverpool make move for Barcelona's Balde",
-      "summary": "Liverpool are looking to Barcelona again in an effort to boost their back line. Transfer Talk has the latest.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-      "publishedAt": "2026-12-26T21:36:17.000Z",
-      "category": "transfer",
-      "region": "england spain",
-      "tags": [
-        "Transfer",
-        "Liverpool",
-        "Barcelona"
       ]
     },
     {
@@ -532,19 +528,6 @@ window.FOOTBALLDAY_DATA = {
       ]
     },
     {
-      "id": "0abc7fba4eefae",
-      "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
-      "summary": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull Cit...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-      "publishedAt": "2026-12-26T20:35:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Liverpool"
-      ]
-    },
-    {
       "id": "5099a82077aff5",
       "title": "The referee 'panicked' - Iraola critical over Hull equaliser",
       "summary": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as t...",
@@ -584,6 +567,34 @@ window.FOOTBALLDAY_DATA = {
         "Manchester",
         "Barcelona",
         "Inter"
+      ]
+    },
+    {
+      "id": "16ea59ef6afc1b",
+      "title": "Gomez unsure why he was asked to leave pitch",
+      "summary": "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull...",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T20:19:36.000Z",
+      "category": "issue",
+      "region": "england",
+      "tags": [
+        "Liverpool"
+      ]
+    },
+    {
+      "id": "6db65755385965",
+      "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
+      "summary": "A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe t...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
+      "publishedAt": "2026-12-26T20:00:30.000Z",
+      "category": "worldcup",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League",
+        "World Cup"
       ]
     }
   ],
