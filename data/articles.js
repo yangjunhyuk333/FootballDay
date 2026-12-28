@@ -1,5 +1,5 @@
 window.FOOTBALLDAY_DATA = {
-  "generatedAt": "2026-12-27T21:59:15.556Z",
+  "generatedAt": "2026-12-28T05:33:51.437Z",
   "windowDays": 7,
   "articles": [
     {
@@ -99,16 +99,128 @@ window.FOOTBALLDAY_DATA = {
       "pinned": true
     },
     {
-      "id": "8c31c4f1a772e3",
-      "title": "Watch: Match of the Day",
-      "summary": "Highlights from three games as the festive Premier League fixtures continue.",
+      "id": "23a12ff02d79cd",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
       "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0035zc4?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T23:01:25.000Z",
-      "category": "league",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T23:56:04.000Z",
+      "category": "ratings",
       "region": "england",
       "tags": [
         "Premier League"
+      ]
+    },
+    {
+      "id": "9637c7acc424c5",
+      "title": "Tony Popovic steps down to leave FA scrambling to find new Socceroos coach",
+      "summary": "Coach was contracted until after now-postponed Asian Cup Socceroos next play in March; World Cup qualifying starts in September Socceroos coach Tony Popovic has quit to...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/28/tony-popovic-socceroos-coach-successor-search-begins-football",
+      "publishedAt": "2026-12-27T23:24:49.000Z",
+      "category": "worldcup",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Soccer",
+        "World Cup"
+      ]
+    },
+    {
+      "id": "1fe5677738f7b3",
+      "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+      "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T23:21:56.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "75d65dd099acf8",
+      "title": "How Rashford gave Man Utd something different in number nine role",
+      "summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T23:21:05.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "0d2407d7159ec5",
+      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T23:01:46.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "54dcef0350f135",
+      "title": "Should Arsenal's goal have been ruled out for handball?",
+      "summary": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T23:01:18.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "6ad17d8488dee4",
+      "title": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
+      "summary": "‘We didn’t defend well enough and they scored’ Frank hits out over Havertz’s controversial opener Mikel Arteta said that Arsenal only had themselves to blame after fail...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+      "publishedAt": "2026-12-27T22:43:46.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League",
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "99e0c76bf23d19",
+      "title": "Keane: 'Complacent' Arsenal slacking and giving teams hope",
+      "summary": "Roy Keane accused Arsenal off \"slacking off\" and \"giving teams hope\" after throwing away their lead in a 1-1 draw at Crystal Palace.",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13627908/arsenal-accused-of-complacency-after-crystal-palace-draw-as-premier-league-lead-cut-to-four-points",
+      "publishedAt": "2026-12-27T22:00:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "7b2506d859e78e",
+      "title": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
+      "summary": "The top stories and transfer rumours from Monday's newspapers...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
+      "publishedAt": "2026-12-27T22:00:00.000Z",
+      "category": "transfer",
+      "region": "italy",
+      "tags": [
+        "Transfer",
+        "Inter",
+        "Milan"
       ]
     },
     {
@@ -219,21 +331,6 @@ window.FOOTBALLDAY_DATA = {
       ]
     },
     {
-      "id": "da2370daf63255",
-      "title": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
-      "summary": "It was easy to wonder where the goal was coming from, the spark to blow open an attritional and physical contest. It was also possible to wonder how this Arsenal team w...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
-      "publishedAt": "2026-12-27T21:25:36.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Premier League",
-        "Arsenal"
-      ]
-    },
-    {
       "id": "9b620646bbfeac",
       "title": "Havertz benefits from Arsenal’s latest VAR helping hand but striker still falls short",
       "summary": "Arsenal got a helping hand from VAR, not for the first time this season, and still didn’t have enough to beat a plucky Crystal Palace.",
@@ -271,128 +368,6 @@ window.FOOTBALLDAY_DATA = {
       "tags": [
         "Premier League",
         "Arsenal"
-      ]
-    },
-    {
-      "id": "7c0c297f1a941e",
-      "title": "Relegation fears remain, but Man United's big win bodes well for survival",
-      "summary": "Manchester United have spent the last few weeks demonstrating why they could get relegated. Against Nottingham Forest, they showed the talent and character they still p...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
-      "publishedAt": "2026-12-27T21:08:58.000Z",
-      "category": "ratings",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "68fe68f1a256fe",
-      "title": "Rashford's first Man United goal in over 2 years helps team out of drop zone",
-      "summary": "Marcus Rashford scored a goal for Manchester United for the first time in more than two years and helped the team move up to 14 points and out of the drop zone.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest",
-      "publishedAt": "2026-12-27T21:08:03.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "5d6ece05e4e11b",
-      "title": "Arsenal drop points as late Palace goal leaves gap to Man City at 4",
-      "summary": "Axel Disasi salvaged a precious point for Crystal Palace in a 1-1 draw at Selhurst Park where Arsenal failed to record a clean sheet for a ninth straight contest across...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/report/_/gameId/401878735",
-      "publishedAt": "2026-12-27T21:08:03.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "89ed6f9bed812e",
-      "title": "Poch: 'Not on the table' for Rashford to leave amid Bayern interest",
-      "summary": "Mauricio Pochettino said he wants Marcus Rashford to stay at Manchester United in January despite interest from Bayern Munich, adding a departure for the club is \"not o...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50893431/pochettino-rashford-man-united-bayern-munich",
-      "publishedAt": "2026-12-27T21:08:03.000Z",
-      "category": "league",
-      "region": "england italy germany",
-      "tags": [
-        "Manchester",
-        "Bayern",
-        "Inter"
-      ]
-    },
-    {
-      "id": "39fb216f0ca6e9",
-      "title": "Xabi Alonso: Wesley Fofana 'needs to apologise' for Coventry error",
-      "summary": "Xabi Alonso said that Wesley Fofana needs to \"explain himself and apologise\" after the defender made an error that led to Chelsea conceding in a 3-1 win over Coventry C...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50892199/xabi-alonso-wesley-fofana-needs-apologise",
-      "publishedAt": "2026-12-27T21:08:03.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Chelsea"
-      ]
-    },
-    {
-      "id": "138bbcc0544649",
-      "title": "Arteta hints at January transfers: 'Risky' to rely on players staying fit",
-      "summary": "Mikel Arteta has hinted that Arsenal will actively look to strengthen in the January transfer market after suggesting it would be \"risky\" to rely on players staying fit...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers",
-      "publishedAt": "2026-12-27T21:08:03.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Transfer",
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "0a9755abfb4f04",
-      "title": "João Pedro nets sublime hat-trick on return to sink Coventry",
-      "summary": "João Pedro marked his return to Chelsea's starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/report/_/gameId/401878736",
-      "publishedAt": "2026-12-27T21:08:03.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Chelsea"
-      ]
-    },
-    {
-      "id": "96eaee0d12e22b",
-      "title": "River Plate top attendance rankings, beat Man United, Bayern, Inter",
-      "summary": "Argentine football team River Plate has topped the global football attendance rankings for a fourth consecutive year with an average of 85,018 spectators per home match.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50886178/river-plate-football-attendance-record",
-      "publishedAt": "2026-12-27T21:08:03.000Z",
-      "category": "league",
-      "region": "italy germany",
-      "tags": [
-        "Football",
-        "Bayern",
-        "Inter"
-      ]
-    },
-    {
-      "id": "452091b9e770aa",
-      "title": "🎖️Ranking USWNT players: Top 50 Americans in the player pool for 2027 World Cup",
-      "summary": "As Women's World Cup gets close, we look deep into the USWNT's player pool and rank the top 50 Americans.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50819818/uswnt-ranked-top-50-americans-2027-womens-world-cup",
-      "publishedAt": "2026-12-27T21:08:03.000Z",
-      "category": "worldcup",
-      "region": "global",
-      "tags": [
-        "World Cup"
       ]
     },
     {
@@ -439,6 +414,22 @@ window.FOOTBALLDAY_DATA = {
       ]
     },
     {
+      "id": "29dc4bff9be6cc",
+      "title": "Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
+      "summary": "‘He is a special player and I am happy to have him here’ Rashford scored in United’s win over Nottingham Forest Mauricio Pochettino has labelled Marcus Rashford a “spec...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich",
+      "publishedAt": "2026-12-27T20:35:27.000Z",
+      "category": "transfer",
+      "region": "england spain italy germany",
+      "tags": [
+        "Football",
+        "Transfer",
+        "Manchester",
+        "Barcelona"
+      ]
+    },
+    {
       "id": "4909f13086234e",
       "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
       "summary": "Fernandes and Rashford among those to show they are up for relegation battle in win against Nottingham Forest When the pitchside announcer declares Old Trafford as “the...",
@@ -451,20 +442,6 @@ window.FOOTBALLDAY_DATA = {
         "Football",
         "Premier League",
         "Manchester"
-      ]
-    },
-    {
-      "id": "ecfc1e9596c39a",
-      "title": "Pochettino says Rashford Man Utd exit 'not on the table'",
-      "summary": "Manchester United boss Mauricio Pochettino has insisted Marcus Rashford's departure is \"not on the table\" amid reports linking the forward with a January move to Bayern...",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/news/12040/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
-      "publishedAt": "2026-12-27T19:36:00.000Z",
-      "category": "transfer",
-      "region": "england germany",
-      "tags": [
-        "Manchester",
-        "Bayern"
       ]
     },
     {
@@ -505,21 +482,6 @@ window.FOOTBALLDAY_DATA = {
       "tags": [
         "Manchester",
         "Bayern"
-      ]
-    },
-    {
-      "id": "b201d11238d0d8",
-      "title": "Manchester United off bottom after Tielemans and Rashford floor Nottingham Forest",
-      "summary": "Marcus Rashford’s first goal for Manchester United in more than two years arrived on 51 minutes, sealed a third league victory of the season, and lifted Mauricio Pochet...",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
-      "publishedAt": "2026-12-27T18:40:31.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Premier League",
-        "Manchester"
       ]
     },
     {
@@ -586,6 +548,48 @@ window.FOOTBALLDAY_DATA = {
       "region": "england",
       "tags": [
         "Chelsea"
+      ]
+    },
+    {
+      "id": "f18ae081277f19",
+      "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+      "summary": "For João Pedro, a hat-trick on his return to the Chelsea starting lineup was somewhat bittersweet. A couple of minutes after scoring his third of the game, the No 9 was...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+      "publishedAt": "2026-12-27T16:07:39.000Z",
+      "category": "issue",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Chelsea"
+      ]
+    },
+    {
+      "id": "7db3cc50af8e59",
+      "title": "Carragher directly tells Arteta signing that can win Arsenal Champions League",
+      "summary": "Jamie Carragher has directly told Mikel Arteta in an interview the final touch in the Arsenal squad which can see them win the Champions League.",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/jamie-carragher-mikel-arteta-arsenal-signing-champions-league",
+      "publishedAt": "2026-12-27T16:00:34.000Z",
+      "category": "transfer",
+      "region": "england italy",
+      "tags": [
+        "Champions League",
+        "Arsenal",
+        "Inter"
+      ]
+    },
+    {
+      "id": "7afac0667b9013",
+      "title": "Fabrizio Romano reveals Man Utd ‘in love’ with £54m ex-Liverpool star",
+      "summary": "Vivell is leading United’s pursuit of a 23-year-old former Liverpool star who is ‘super appreciated’ at Old Trafford, Romano has stated",
+      "source": "Football365",
+      "url": "https://www.football365.com/news/man-utd-transfer-news-jarell-quansah-fabrizio-romano-ex-liverpool-star",
+      "publishedAt": "2026-12-27T16:00:12.000Z",
+      "category": "transfer",
+      "region": "england italy",
+      "tags": [
+        "Liverpool"
       ]
     }
   ],
