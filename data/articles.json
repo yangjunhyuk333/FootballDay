@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:17:00.576Z",
+  "generatedAt": "2026-12-30T05:40:23.031Z",
   "windowDays": 7,
   "articles": [
     {
@@ -99,9 +99,131 @@
       "pinned": true
     },
     {
+      "id": "07527ef7d4fa2a",
+      "title": "Donnarumma benched, replacement Rulli shines in Man City draw at Everton",
+      "summary": "Manchester City boss Enzo Maresca said Gerónimo Rulli has given him a selection dilemma after impressing in place of Gianluigi Donnarumma during Tuesday's draw with Eve...",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
+      "publishedAt": "2026-12-30T03:44:05.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "6cfbc49ece0e57",
+      "title": "Pochettino hints Balogun ban U-turn wasn't due to Trump",
+      "summary": "Former USMNT coach Mauricio Pochettino suggested FIFA's decision to overturn Folarin Balogun's suspension during the World Cup was not caused by an intervention from Pr...",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50909273/mauricio-pochettino-balogun-world-cup",
+      "publishedAt": "2026-12-30T03:44:05.000Z",
+      "category": "worldcup",
+      "region": "italy",
+      "tags": [
+        "World Cup",
+        "Fifa",
+        "Inter"
+      ]
+    },
+    {
+      "id": "6bda99a3db4aab",
+      "title": "Wrexham 'working hard' on January signings to boost push for Premier League",
+      "summary": "Wrexham manager Phil Parkinson said the club were \"working hard\" on making signings in the January transfer window after seeing their promotion hopes suffer a setback.",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50914480/wrexham-january-transfer-window-phil-parkinson-promotion",
+      "publishedAt": "2026-12-30T03:44:05.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Premier League",
+        "Transfer"
+      ]
+    },
+    {
+      "id": "08705e77eb554e",
+      "title": "🧐 Vini Jr. to Barca? Why story isn't what it seems",
+      "summary": "One sensational transfer story in the Catalan press appears to claim that Vinícius Júnior has been offered to Real Madrid's bitter rivals, Barcelona. Surely it's too go...",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50900895/real-madrid-vinicius-junior-barcelona-prank",
+      "publishedAt": "2026-12-30T03:44:05.000Z",
+      "category": "transfer",
+      "region": "spain",
+      "tags": [
+        "Transfer",
+        "Barcelona",
+        "Real Madrid"
+      ]
+    },
+    {
+      "id": "f9124aca78d462",
+      "title": "Seattle signs USWNT's Cooper in record transfer between NWSL clubs",
+      "summary": "The Seattle Reign signed U.S. forward Michelle Cooper from the Kansas City Current for a fee of $1.6 million, making it the largest intra-league transfer in NWSL history.",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50911258/seattle-reign-michelle-cooper-transfer-record-usa-kansas-city",
+      "publishedAt": "2026-12-30T03:44:04.000Z",
+      "category": "transfer",
+      "region": "global",
+      "tags": [
+        "Transfer"
+      ]
+    },
+    {
+      "id": "528443410068ca",
+      "title": "Manchester City need a January fix, but who would join them now?",
+      "summary": "With Manchester City's future uncertain, Enzo Maresca may have to get more from his squad to sustain a title challenge without January signings.",
+      "source": "ESPN Soccer",
+      "url": "https://www.espn.com/soccer/story/_/id/50913390/manchester-city-enzo-maresca-transfers",
+      "publishedAt": "2026-12-29T23:40:18.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "fdad9f9fcb5b57",
+      "title": "Papers: Everton and Man Utd keen on Stones",
+      "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
+      "source": "Sky Sports Football",
+      "url": "https://www.skysports.com/football/news/12040/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk",
+      "publishedAt": "2026-12-29T23:39:00.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Transfer"
+      ]
+    },
+    {
+      "id": "5de69f3db1336c",
+      "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T23:23:18.000Z",
+      "category": "transfer",
+      "region": "england",
+      "tags": [
+        "Football"
+      ]
+    },
+    {
+      "id": "e0370cbbcb474a",
+      "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+      "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T23:12:26.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Premier League"
+      ]
+    },
+    {
       "id": "989d44284ffa90",
       "title": "Everton left to rue missed chances in goalless draw against Man City",
-      "summary": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickenson Stadium, as the Premier Leag...",
+      "summary": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier Leag...",
       "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-29T22:58:30.000Z",
@@ -128,8 +250,8 @@
     },
     {
       "id": "08e711f8d63d62",
-      "title": "Premier League news: Arteta keen to play Dowman more, Pochettino avoids the table",
-      "summary": "Arsenal manager says teen ‘needs to feel important’ as his Manchester United counterpart makes a stark admission Continue reading...",
+      "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+      "summary": "Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission Continue reading...",
       "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
       "publishedAt": "2026-12-29T22:44:54.000Z",
@@ -140,89 +262,6 @@
         "Premier League",
         "Arsenal",
         "Liverpool"
-      ]
-    },
-    {
-      "id": "6cfbc49ece0e57",
-      "title": "Pochettino hints Balogun ban U-turn wasn't due to Trump",
-      "summary": "Former USMNT coach Mauricio Pochettino suggested FIFA's decision to overturn Folarin Balogun's suspension during the World Cup was not caused by an intervention from Pr...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50909273/mauricio-pochettino-balogun-world-cup",
-      "publishedAt": "2026-12-29T22:35:06.000Z",
-      "category": "worldcup",
-      "region": "italy",
-      "tags": [
-        "World Cup",
-        "Fifa",
-        "Inter"
-      ]
-    },
-    {
-      "id": "f9124aca78d462",
-      "title": "Seattle signs USWNT's Cooper in record transfer between NWSL clubs",
-      "summary": "The Seattle Reign signed U.S. forward Michelle Cooper from the Kansas City Current for a fee of $1.6 million, making it the largest intra-league transfer in NWSL history.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50911258/seattle-reign-michelle-cooper-transfer-record-usa-kansas-city",
-      "publishedAt": "2026-12-29T22:35:06.000Z",
-      "category": "transfer",
-      "region": "global",
-      "tags": [
-        "Transfer"
-      ]
-    },
-    {
-      "id": "0d2ada9400ec7e",
-      "title": "Stop criticizing Man United players, Pogba asks club legends",
-      "summary": "Paul Pogba has said that Manchester United legends are harming current players with their high-profile criticism.",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50908816/paul-pogba-man-united-legends-patrice-evra",
-      "publishedAt": "2026-12-29T22:35:06.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Manchester"
-      ]
-    },
-    {
-      "id": "bf3cdc128b0f85",
-      "title": "Fofana apologizes to Chelsea fans: 'I never tried to disrespect the club'",
-      "summary": "Wesley Fofana has apologised to Chelsea supporters after facing an angry backlash to an unauthorised interview in which he appeared to joke about the club's Carabao Cup...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50909494/wesley-fofana-chelsea-zack-nani",
-      "publishedAt": "2026-12-29T22:35:06.000Z",
-      "category": "league",
-      "region": "england italy",
-      "tags": [
-        "Chelsea",
-        "Inter"
-      ]
-    },
-    {
-      "id": "08705e77eb554e",
-      "title": "🧐 Vini Jr. to Barca? Why story isn't what it seems",
-      "summary": "One sensational transfer story in the Catalan press appears to claim that Vinícius Júnior has been offered to Real Madrid's bitter rivals, Barcelona. Surely it's too go...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50900895/real-madrid-vinicius-junior-barcelona-prank",
-      "publishedAt": "2026-12-29T22:35:06.000Z",
-      "category": "transfer",
-      "region": "spain",
-      "tags": [
-        "Transfer",
-        "Barcelona",
-        "Real Madrid"
-      ]
-    },
-    {
-      "id": "07527ef7d4fa2a",
-      "title": "Donnarumma benched after series of errors as Man City draw at Everton",
-      "summary": "Manchester City boss Enzo Maresca said Gerónimo Rulli has given him a selection dilemma after impressing in place of Gianluigi Donnarumma during Tuesday's draw with Eve...",
-      "source": "ESPN Soccer",
-      "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
-      "publishedAt": "2026-12-29T22:35:05.000Z",
-      "category": "league",
-      "region": "england",
-      "tags": [
-        "Manchester"
       ]
     },
     {
@@ -255,7 +294,7 @@
     },
     {
       "id": "9293bea7282323",
-      "title": "Five star Leeds thrash Hull to move into top four",
+      "title": "Five-star Leeds thrash Hull to move into top four",
       "summary": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
       "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
@@ -283,15 +322,16 @@
     {
       "id": "a3b3ea17eeb0b6",
       "title": "Manchester City drop Donnarumma then two points at improved Everton",
-      "summary": "A stalemate suited neither Manchester City’s nor Everton’s immediate aims at opposite ends of the Premier League but, amid the most testing time of his second spell in...",
+      "summary": "Enzo Maresca lamented Manchester City’s toils against an Everton team that “were great defensively” and their inability to close the gap on Arsenal, but there was solac...",
       "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
       "publishedAt": "2026-12-29T22:22:14.000Z",
-      "category": "transfer",
+      "category": "league",
       "region": "england",
       "tags": [
         "Football",
         "Premier League",
+        "Arsenal",
         "Manchester"
       ]
     },
@@ -325,7 +365,7 @@
     {
       "id": "dd8ebc06e2b7f0",
       "title": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City",
-      "summary": "How Everton and Man City players rated following their Premier League match.",
+      "summary": "How Everton and Man City players rated in their Premier League match.",
       "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-29T22:12:39.000Z",
@@ -377,19 +417,6 @@
       ]
     },
     {
-      "id": "ae4a70861b947e",
-      "title": "Leeds score five at Hull in derby demolition to go fourth",
-      "summary": "Leeds United ended Hull City's unbeaten Premier League home record by thrashing their rivals 5-0 in the Yorkshire derby to move up to fourth in the table.",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/report/559619",
-      "publishedAt": "2026-12-29T21:30:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Premier League"
-      ]
-    },
-    {
       "id": "2f30ffca273059",
       "title": "Tottenham tipped to make bold decision to seal £100m striker signing as top priority target",
       "summary": "Tottenham Hotspur have been tipped to wait until this summer to sign their leading striker target in a potential £100m transfer.",
@@ -418,15 +445,15 @@
     },
     {
       "id": "32cfea830e28cf",
-      "title": "Man City's Donnarumma dropped for Everton game",
-      "summary": "Manchester City goalkeeper Gianluigi Donnarumma is dropped for Tuesday's Premier League match at Everton following a string of mistakes.",
+      "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
+      "summary": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at...",
       "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-29T20:00:14.000Z",
       "category": "league",
       "region": "england",
       "tags": [
-        "Premier League",
+        "Arsenal",
         "Manchester"
       ]
     },
@@ -484,20 +511,6 @@
       ]
     },
     {
-      "id": "d22b9ee00080b7",
-      "title": "Man Utd latest: Juventus defender on January transfer shortlist",
-      "summary": "Man Utd latest: Juventus defender on January transfer shortlist",
-      "source": "Sky Sports Football",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "publishedAt": "2026-12-29T18:42:00.000Z",
-      "category": "transfer",
-      "region": "italy",
-      "tags": [
-        "Transfer",
-        "Juventus"
-      ]
-    },
-    {
       "id": "4e5543e590d3f5",
       "title": "Man Utd react to ex-Chelsea star being ‘offered’ to Mauricio Pochettino as shock January signing",
       "summary": "Fabrizio Romano has revealed that Manchester United have been “offered” the chance to sign ex-Chelsea star Fiyayo Tomori in January.",
@@ -526,7 +539,7 @@
     },
     {
       "id": "2c87ccabedcedc",
-      "title": "Why did clubs fail to vote through youth football changes in 2026?",
+      "title": "Why did Scottish clubs fail to vote through youth football changes in 2026?",
       "summary": "Plans were put forward aimed at developing home-grown talent, so what were the stumbling blocks?",
       "source": "BBC Football",
       "url": "https://www.bbc.co.uk/news/articles/cq700ejlgdl8o?at_medium=RSS&at_campaign=rss",
@@ -574,20 +587,6 @@
       "region": "england",
       "tags": [
         "Premier League"
-      ]
-    },
-    {
-      "id": "4467c33ab32118",
-      "title": "Man Utd: Dougie Freedman reaches verdict on joining Red Devils to become new sporting director",
-      "summary": "Ex-Crystal Palace chief Dougie Freedman is reportedly keen to replace Jason Wilcox as Manchester United director of football.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/man-utd-dougie-freedman-reaches-verdict-joining-red-devils-new-sporting-director",
-      "publishedAt": "2026-12-29T16:51:23.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Football",
-        "Manchester"
       ]
     }
   ],
