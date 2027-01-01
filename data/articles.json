@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:17:49.871Z",
+  "generatedAt": "2027-01-01T06:00:13.633Z",
   "windowDays": 7,
   "articles": [
     {
@@ -97,6 +97,38 @@
         "Top 5 leagues"
       ],
       "pinned": true
+    },
+    {
+      "id": "dd21b3e1f4f50b",
+      "title": "Premier League: 10 things to look out for this weekend",
+      "summary": "Gross is still the key man for Brighton, Arsenal eye a rare clean sheet and Arbeloa could be pushed closer to the exit Latest table | Top scorers | Follow us on TikTok...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend",
+      "publishedAt": "2027-01-01T00:00:05.000Z",
+      "category": "league",
+      "region": "england",
+      "tags": [
+        "Football",
+        "Premier League",
+        "Arsenal",
+        "Manchester"
+      ]
+    },
+    {
+      "id": "caf50487939594",
+      "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
+      "summary": "Today’s rumours will take a cup o’ kindness yet Transfer window: all the deals from Europe’s top five leagues Goodbye 2026, hello 2027 – and what a year it’s shaping up...",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+      "publishedAt": "2027-01-01T00:00:05.000Z",
+      "category": "transfer",
+      "region": "england italy germany",
+      "tags": [
+        "Football",
+        "Transfer",
+        "Manchester",
+        "Bayern"
+      ]
     },
     {
       "id": "d00c7b826c81f4",
@@ -582,33 +614,6 @@
         "Football",
         "Fifa",
         "Arsenal"
-      ]
-    },
-    {
-      "id": "1694f8c2269227",
-      "title": "Liverpool: Romano reveals Camara ‘concrete’ update as decision reached amid transfer agreement",
-      "summary": "Fabrizio Romano has confirmed that AS Monaco star Lamine Camara to Liverpool is a “concrete topic” heading into the January transfer window.",
-      "source": "Football365",
-      "url": "https://www.football365.com/news/liverpool-romano-camara-concrete-update-decision-reached-agreement-2027-transfer",
-      "publishedAt": "2026-12-31T12:50:32.000Z",
-      "category": "transfer",
-      "region": "england italy france",
-      "tags": [
-        "Transfer",
-        "Liverpool"
-      ]
-    },
-    {
-      "id": "a35abfb12617f7",
-      "title": "'Make or break' - Championship transfer window preview",
-      "summary": "BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window.",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T12:49:00.000Z",
-      "category": "transfer",
-      "region": "england",
-      "tags": [
-        "Transfer"
       ]
     }
   ],
